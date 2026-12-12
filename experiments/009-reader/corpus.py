@@ -218,6 +218,18 @@ def synthetic(n: int):
     for _, out in run_jobs(jobs, "write"):
         for it in out["answer"]["items"]:
             text[it["id"]] = re.sub(r"\s+", " ", it["sentence"]).strip()
+    # A writer that ran out of quota leaves items unwritten: hand those to the other two in turn.
+    left = [it for it in items if not text.get(it["id"])]
+    if left:
+        stand_ins = [a for a in AGENTS if a not in {it["writer"] for it in left}] or AGENTS
+        for k, it in enumerate(left):
+            it["writer"], it["stand_in"] = stand_ins[k % len(stand_ins)], True
+        jobs = [(None, a, write_prompt(b), WRITE_SCHEMA, CALLS / "write", ids_match([it["id"] for it in b]))
+                for a in stand_ins for b in batches([it for it in left if it["writer"] == a])]
+        print(f"{len(left)} items unwritten; handing them to {stand_ins}")
+        for _, out in run_jobs(jobs, "write again"):
+            for it in out["answer"]["items"]:
+                text[it["id"]] = re.sub(r"\s+", " ", it["sentence"]).strip()
     rows = [{**it, "text": text[it["id"]]} for it in items if text.get(it["id"])]
     DATA.mkdir(exist_ok=True)
     (DATA / "synthetic.jsonl").write_text("".join(json.dumps(r) + "\n" for r in rows))
@@ -230,8 +242,10 @@ def check(n: int):
     rng = np.random.default_rng(SEED)
     sample = [rows[k] for k in rng.permutation(len(rows))[:n]]
     jobs = []
-    for a in AGENTS:  # reader = the next agent round from the writer
-        mine = [r for r in sample if AGENTS[(AGENTS.index(r["writer"]) + 1) % len(AGENTS)] == a]
+    # The reader is never the writer. Gemini is left out as a reader: its quota ran out part-way.
+    reader = {"claude": "codex", "codex": "claude", "agy": "claude"}
+    for a in ("claude", "codex"):
+        mine = [r for r in sample if reader[r["writer"]] == a]
         for b in batches(mine):
             jobs.append((None, a, read_prompt([(r["id"], r["text"]) for r in b], real=False), READ_SCHEMA, CALLS / "check", ids_match([r["id"] for r in b])))
     got = {}

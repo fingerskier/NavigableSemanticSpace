@@ -7,9 +7,10 @@
   "30155": "Relativity (Einstein)"
  },
  "candidates": 2045,
- "labelled": 150,
- "unanimous": 114,
- "unanimous and empty": 105,
- "unanimous with propositions": 9,
- "two of three agree": 33
+ "labelled": 2045,
+ "unanimous": 1623,
+ "unanimous and empty": 1451,
+ "unanimous with propositions": 172,
+ "two of three agree": 375,
+ "a reader used a label outside the vocabulary": 8
 }

@@ -1,0 +1,26 @@
+{
+ "synthetic": {
+  "exact": 0.953,
+  "returned nothing": 0.001,
+  "returned something, at least one proposition right": 0.968,
+  "returned something, none right": 0.031
+ },
+ "real_stated": {
+  "exact": 0.1337,
+  "returned nothing": 0.7151,
+  "returned something, at least one proposition right": 0.1628,
+  "returned something, none right": 0.1221
+ },
+ "real_nothing": {
+  "exact": 0.9063,
+  "returned nothing": 0.9063,
+  "returned something, at least one proposition right": 0.0,
+  "returned something, none right": 0.0937
+ },
+ "exp008": {
+  "exact": 0.9185,
+  "returned nothing": 0.0111,
+  "returned something, at least one proposition right": 0.9741,
+  "returned something, none right": 0.0148
+ }
+}

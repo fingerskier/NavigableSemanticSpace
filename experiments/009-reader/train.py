@@ -9,7 +9,9 @@ four ways from the same slot vector, so they can be compared on equal terms:
     bytes    the 4-D address as four 8-bit digits, decoded to the nearest landmark
     xyz      the 4-D coordinate by regression, decoded to the nearest landmark
 
-    uv run python experiments/009-reader/train.py
+    uv run python experiments/009-reader/train.py             # three seeds -> results.json
+    uv run python experiments/009-reader/train.py breakdown   # how the saved reader fails -> breakdown.json
+    uv run python experiments/009-reader/train.py no-real     # one run on synthetic sentences only -> ablation_no_real.json
 """
 import importlib.util
 import json
@@ -68,8 +70,6 @@ def load_sets():
     dev = [rows[k] for k in order[1000:1500]]
     train = [rows[k] for k in order[1500:]]
     seen = {canon(p)[:3] for r in train for p in r["props"]}
-    for r in test:
-        r["novel"] = not any(canon(p)[:3] in seen for p in r["props"])
 
     real = [json.loads(l) for l in (DATA / "real.jsonl").read_text().splitlines()]
     real_pos = [r for r in real if r["props"]]
@@ -88,6 +88,10 @@ def load_sets():
     sents = json.loads((E8 / "sentences.json").read_text())
     e8 = [{"id": f"{w}/{i}", "text": s, "props": items[i]["props"]} for w, m in sents.items() for i, s in m.items()]
     tests = {"synthetic": test, "real_stated": real_pos, "real_nothing": empties[half:], "exp008": e8}
+    seen |= {canon(p)[:3] for r in silver for p in r["props"]}
+    for rows_ in tests.values():  # novel: none of the sentence's (source, relation, target) triples occurs in training
+        for r in rows_:
+            r["novel"] = not any(canon(p)[:3] in seen for p in r["props"])
     return train, dev, tests, {"synthetic_train": len(rows) - 1500, "real_nothing_train": half, "real_two_of_three_train": len(silver)}
 
 
@@ -222,12 +226,48 @@ def rule_baseline(rows: list[dict]) -> list[set]:
     return [{canon(p) for p in got[r["id"]] if p[0] != p[2]} for r in rows]
 
 
+def no_real():
+    """One run trained on synthetic sentences only: does training on real 'states nothing' sentences cause the silence on real text?"""
+    train, dev, tests, _ = load_sets()
+    train = [r for r in train if r["id"].startswith("y")]
+    model = train_one(SEEDS[0], train, dev)
+    out = {"training_rows": len(train), "seed": SEEDS[0]}
+    for name, rows in tests.items():
+        p = predict(model, rows)["ids"]
+        out[name] = {"exact": round(float(np.mean(exact(p, rows))), 4), "returned nothing": round(float(np.mean([not x for x in p])), 4)}
+    (HERE / "ablation_no_real.json").write_text(json.dumps(out, indent=1))
+    print(json.dumps(out, indent=1))
+
+
+def breakdown():
+    """How the first seed's saved reader (ids read-out) fails on each test set: silent, partly right, or wrong."""
+    _, _, tests, _ = load_sets()
+    model = Reader().to(DEV)
+    model.load_state_dict(torch.load(HERE.parent.parent / ".cache" / "reader009.pt"))
+    out = {}
+    for name, rows in tests.items():
+        p = predict(model, rows)["ids"]
+        gold = [{canon(x) for x in r["props"]} for r in rows]
+        n = len(rows)
+        out[name] = {"exact": round(sum(a == b for a, b in zip(p, gold)) / n, 4),
+                     "returned nothing": round(sum(not a for a in p) / n, 4),
+                     "returned something, at least one proposition right": round(sum(bool(a & b) for a, b in zip(p, gold)) / n, 4),
+                     "returned something, none right": round(sum(bool(a) and not (a & b) for a, b in zip(p, gold)) / n, 4)}
+    (HERE / "breakdown.json").write_text(json.dumps(out, indent=1))
+    print(json.dumps(out, indent=1))
+
+
 def main():
+    if sys.argv[1:] == ["no-real"]:
+        return no_real()
+    if sys.argv[1:] == ["breakdown"]:
+        return breakdown()
     train, dev, tests, sizes = load_sets()
     print(sizes, {k: len(v) for k, v in tests.items()}, flush=True)
     groups = {
         "synthetic": lambda r: ["all", f'style:{r["style"]}', f'props:{len(r["props"])}', "novel" if r["novel"] else "seen", f'writer:{r["writer"]}'],
-        "real_stated": lambda r: ["all"], "real_nothing": lambda r: ["all"], "exp008": lambda r: ["all", f'props:{len(r["props"])}'],
+        "real_stated": lambda r: ["all", "novel" if r["novel"] else "seen"], "real_nothing": lambda r: ["all"],
+        "exp008": lambda r: ["all", f'props:{len(r["props"])}', "novel" if r["novel"] else "seen"],
     }
     runs = defaultdict(lambda: defaultdict(lambda: defaultdict(list)))  # test -> head -> group -> [score per seed]
     examples = {}
@@ -240,6 +280,8 @@ def main():
                 for ok, r in zip(exact(p[h], rows), rows):
                     for gname in groups[name](r):
                         by[gname].append(ok)
+                pairs = [{frozenset(x[:1] + x[2:3]) for x in a} == {frozenset((x[0], x[2])) for x in r["props"]} for a, r in zip(p[h], rows)]
+                by["concept pairs right, relation ignored"] = pairs
                 for gname, v in by.items():
                     runs[name][h][gname].append(float(np.mean(v)))
             if seed == SEEDS[0]:

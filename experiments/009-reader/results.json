@@ -1,0 +1,3059 @@
+{
+ "training_rows": {
+  "synthetic_train": 13500,
+  "real_nothing_train": 725,
+  "real_two_of_three_train": 375
+ },
+ "test_rows": {
+  "synthetic": 1000,
+  "real_stated": 172,
+  "real_nothing": 726,
+  "exp008": 540
+ },
+ "seeds": 3,
+ "epochs": 12,
+ "parameters_millions": 27.5,
+ "reader": {
+  "synthetic": {
+   "ids": {
+    "all": {
+     "mean": 0.9153,
+     "min": 0.887,
+     "max": 0.953
+    },
+    "concept pairs right, relation ignored": {
+     "mean": 0.9257,
+     "min": 0.907,
+     "max": 0.956
+    },
+    "novel": {
+     "mean": 0.9127,
+     "min": 0.8891,
+     "max": 0.9492
+    },
+    "props:1": {
+     "mean": 0.9605,
+     "min": 0.9601,
+     "max": 0.9614
+    },
+    "props:2": {
+     "mean": 0.7956,
+     "min": 0.6934,
+     "max": 0.9307
+    },
+    "seen": {
+     "mean": 0.9202,
+     "min": 0.8832,
+     "max": 0.9601
+    },
+    "style:inverted": {
+     "mean": 0.9212,
+     "min": 0.8861,
+     "max": 0.9831
+    },
+    "style:loose": {
+     "mean": 0.8088,
+     "min": 0.7729,
+     "max": 0.8367
+    },
+    "style:plain": {
+     "mean": 0.9738,
+     "min": 0.9449,
+     "max": 1.0
+    },
+    "style:wordy": {
+     "mean": 0.9561,
+     "min": 0.9341,
+     "max": 0.9922
+    },
+    "writer:agy": {
+     "mean": 0.8095,
+     "min": 0.7857,
+     "max": 0.8333
+    },
+    "writer:claude": {
+     "mean": 0.9065,
+     "min": 0.8818,
+     "max": 0.9479
+    },
+    "writer:codex": {
+     "mean": 0.9346,
+     "min": 0.902,
+     "max": 0.9695
+    }
+   },
+   "emb": {
+    "all": {
+     "mean": 0.88,
+     "min": 0.843,
+     "max": 0.934
+    },
+    "concept pairs right, relation ignored": {
+     "mean": 0.889,
+     "min": 0.86,
+     "max": 0.937
+    },
+    "novel": {
+     "mean": 0.8757,
+     "min": 0.8475,
+     "max": 0.9245
+    },
+    "props:1": {
+     "mean": 0.9238,
+     "min": 0.9118,
+     "max": 0.9435
+    },
+    "props:2": {
+     "mean": 0.764,
+     "min": 0.6606,
+     "max": 0.9088
+    },
+    "seen": {
+     "mean": 0.8879,
+     "min": 0.8348,
+     "max": 0.9516
+    },
+    "style:inverted": {
+     "mean": 0.9156,
+     "min": 0.8734,
+     "max": 0.9831
+    },
+    "style:loose": {
+     "mean": 0.6813,
+     "min": 0.6175,
+     "max": 0.7649
+    },
+    "style:plain": {
+     "mean": 0.9646,
+     "min": 0.937,
+     "max": 0.9961
+    },
+    "style:wordy": {
+     "mean": 0.9574,
+     "min": 0.938,
+     "max": 0.9922
+    },
+    "writer:agy": {
+     "mean": 0.7778,
+     "min": 0.7619,
+     "max": 0.8095
+    },
+    "writer:claude": {
+     "mean": 0.8704,
+     "min": 0.8377,
+     "max": 0.9238
+    },
+    "writer:codex": {
+     "mean": 0.8998,
+     "min": 0.8562,
+     "max": 0.9564
+    }
+   },
+   "bytes": {
+    "all": {
+     "mean": 0.8937,
+     "min": 0.861,
+     "max": 0.943
+    },
+    "concept pairs right, relation ignored": {
+     "mean": 0.9023,
+     "min": 0.878,
+     "max": 0.946
+    },
+    "novel": {
+     "mean": 0.8901,
+     "min": 0.8659,
+     "max": 0.9384
+    },
+    "props:1": {
+     "mean": 0.9435,
+     "min": 0.9353,
+     "max": 0.9518
+    },
+    "props:2": {
+     "mean": 0.7616,
+     "min": 0.6423,
+     "max": 0.9197
+    },
+    "seen": {
+     "mean": 0.9003,
+     "min": 0.8519,
+     "max": 0.9516
+    },
+    "style:inverted": {
+     "mean": 0.9086,
+     "min": 0.865,
+     "max": 0.9831
+    },
+    "style:loose": {
+     "mean": 0.7397,
+     "min": 0.7052,
+     "max": 0.7968
+    },
+    "style:plain": {
+     "mean": 0.9685,
+     "min": 0.9331,
+     "max": 1.0
+    },
+    "style:wordy": {
+     "mean": 0.9561,
+     "min": 0.938,
+     "max": 0.9922
+    },
+    "writer:agy": {
+     "mean": 0.7937,
+     "min": 0.7381,
+     "max": 0.8571
+    },
+    "writer:claude": {
+     "mean": 0.8798,
+     "min": 0.8457,
+     "max": 0.9359
+    },
+    "writer:codex": {
+     "mean": 0.9179,
+     "min": 0.8845,
+     "max": 0.9586
+    }
+   },
+   "xyz": {
+    "all": {
+     "mean": 0.786,
+     "min": 0.737,
+     "max": 0.876
+    },
+    "concept pairs right, relation ignored": {
+     "mean": 0.79,
+     "min": 0.742,
+     "max": 0.879
+    },
+    "novel": {
+     "mean": 0.7833,
+     "min": 0.7396,
+     "max": 0.8675
+    },
+    "props:1": {
+     "mean": 0.8618,
+     "min": 0.8402,
+     "max": 0.9008
+    },
+    "props:2": {
+     "mean": 0.5852,
+     "min": 0.4635,
+     "max": 0.8102
+    },
+    "seen": {
+     "mean": 0.7911,
+     "min": 0.7265,
+     "max": 0.8917
+    },
+    "style:inverted": {
+     "mean": 0.8284,
+     "min": 0.7722,
+     "max": 0.9283
+    },
+    "style:loose": {
+     "mean": 0.5764,
+     "min": 0.5179,
+     "max": 0.6853
+    },
+    "style:plain": {
+     "mean": 0.8911,
+     "min": 0.8465,
+     "max": 0.9528
+    },
+    "style:wordy": {
+     "mean": 0.8475,
+     "min": 0.7946,
+     "max": 0.938
+    },
+    "writer:agy": {
+     "mean": 0.6349,
+     "min": 0.5714,
+     "max": 0.7143
+    },
+    "writer:claude": {
+     "mean": 0.7762,
+     "min": 0.7234,
+     "max": 0.8778
+    },
+    "writer:codex": {
+     "mean": 0.8105,
+     "min": 0.7625,
+     "max": 0.8889
+    }
+   }
+  },
+  "real_stated": {
+   "ids": {
+    "all": {
+     "mean": 0.1105,
+     "min": 0.0872,
+     "max": 0.1337
+    },
+    "concept pairs right, relation ignored": {
+     "mean": 0.1453,
+     "min": 0.1105,
+     "max": 0.186
+    },
+    "novel": {
+     "mean": 0.1044,
+     "min": 0.0909,
+     "max": 0.1212
+    },
+    "seen": {
+     "mean": 0.1187,
+     "min": 0.0822,
+     "max": 0.1507
+    }
+   },
+   "emb": {
+    "all": {
+     "mean": 0.0988,
+     "min": 0.0756,
+     "max": 0.1337
+    },
+    "concept pairs right, relation ignored": {
+     "mean": 0.1318,
+     "min": 0.1047,
+     "max": 0.1802
+    },
+    "novel": {
+     "mean": 0.0875,
+     "min": 0.0505,
+     "max": 0.1212
+    },
+    "seen": {
+     "mean": 0.1142,
+     "min": 0.0822,
+     "max": 0.1507
+    }
+   },
+   "bytes": {
+    "all": {
+     "mean": 0.0969,
+     "min": 0.0814,
+     "max": 0.1221
+    },
+    "concept pairs right, relation ignored": {
+     "mean": 0.126,
+     "min": 0.1047,
+     "max": 0.1628
+    },
+    "novel": {
+     "mean": 0.0943,
+     "min": 0.0707,
+     "max": 0.1212
+    },
+    "seen": {
+     "mean": 0.1005,
+     "min": 0.0822,
+     "max": 0.1233
+    }
+   },
+   "xyz": {
+    "all": {
+     "mean": 0.062,
+     "min": 0.0349,
+     "max": 0.0988
+    },
+    "concept pairs right, relation ignored": {
+     "mean": 0.0795,
+     "min": 0.0465,
+     "max": 0.1279
+    },
+    "novel": {
+     "mean": 0.0539,
+     "min": 0.0303,
+     "max": 0.0909
+    },
+    "seen": {
+     "mean": 0.0731,
+     "min": 0.0411,
+     "max": 0.1096
+    }
+   }
+  },
+  "real_nothing": {
+   "ids": {
+    "all": {
+     "mean": 0.8893,
+     "min": 0.8747,
+     "max": 0.9063
+    },
+    "concept pairs right, relation ignored": {
+     "mean": 0.8893,
+     "min": 0.8747,
+     "max": 0.9063
+    }
+   },
+   "emb": {
+    "all": {
+     "mean": 0.8949,
+     "min": 0.8815,
+     "max": 0.9132
+    },
+    "concept pairs right, relation ignored": {
+     "mean": 0.8949,
+     "min": 0.8815,
+     "max": 0.9132
+    }
+   },
+   "bytes": {
+    "all": {
+     "mean": 0.8871,
+     "min": 0.8733,
+     "max": 0.9036
+    },
+    "concept pairs right, relation ignored": {
+     "mean": 0.8871,
+     "min": 0.8733,
+     "max": 0.9036
+    }
+   },
+   "xyz": {
+    "all": {
+     "mean": 0.8861,
+     "min": 0.8733,
+     "max": 0.905
+    },
+    "concept pairs right, relation ignored": {
+     "mean": 0.8861,
+     "min": 0.8733,
+     "max": 0.905
+    }
+   }
+  },
+  "exp008": {
+   "ids": {
+    "all": {
+     "mean": 0.8975,
+     "min": 0.8852,
+     "max": 0.9185
+    },
+    "concept pairs right, relation ignored": {
+     "mean": 0.9056,
+     "min": 0.8963,
+     "max": 0.9222
+    },
+    "novel": {
+     "mean": 0.8889,
+     "min": 0.8333,
+     "max": 0.9167
+    },
+    "props:1": {
+     "mean": 0.9802,
+     "min": 0.9786,
+     "max": 0.981
+    },
+    "props:2": {
+     "mean": 0.6083,
+     "min": 0.55,
+     "max": 0.7083
+    },
+    "seen": {
+     "mean": 0.8977,
+     "min": 0.8864,
+     "max": 0.9186
+    }
+   },
+   "emb": {
+    "all": {
+     "mean": 0.9025,
+     "min": 0.8889,
+     "max": 0.9185
+    },
+    "concept pairs right, relation ignored": {
+     "mean": 0.9093,
+     "min": 0.9,
+     "max": 0.9222
+    },
+    "novel": {
+     "mean": 0.8889,
+     "min": 0.8333,
+     "max": 0.9167
+    },
+    "props:1": {
+     "mean": 0.9802,
+     "min": 0.9762,
+     "max": 0.9857
+    },
+    "props:2": {
+     "mean": 0.6306,
+     "min": 0.575,
+     "max": 0.7167
+    },
+    "seen": {
+     "mean": 0.9028,
+     "min": 0.8902,
+     "max": 0.9186
+    }
+   },
+   "bytes": {
+    "all": {
+     "mean": 0.8944,
+     "min": 0.8796,
+     "max": 0.9167
+    },
+    "concept pairs right, relation ignored": {
+     "mean": 0.9006,
+     "min": 0.887,
+     "max": 0.9204
+    },
+    "novel": {
+     "mean": 0.8889,
+     "min": 0.8333,
+     "max": 0.9167
+    },
+    "props:1": {
+     "mean": 0.977,
+     "min": 0.9738,
+     "max": 0.981
+    },
+    "props:2": {
+     "mean": 0.6056,
+     "min": 0.5417,
+     "max": 0.7167
+    },
+    "seen": {
+     "mean": 0.8946,
+     "min": 0.8807,
+     "max": 0.9167
+    }
+   },
+   "xyz": {
+    "all": {
+     "mean": 0.7988,
+     "min": 0.7722,
+     "max": 0.8463
+    },
+    "concept pairs right, relation ignored": {
+     "mean": 0.8012,
+     "min": 0.7759,
+     "max": 0.8481
+    },
+    "novel": {
+     "mean": 0.7778,
+     "min": 0.6667,
+     "max": 0.9167
+    },
+    "props:1": {
+     "mean": 0.8944,
+     "min": 0.8786,
+     "max": 0.9095
+    },
+    "props:2": {
+     "mean": 0.4639,
+     "min": 0.3667,
+     "max": 0.625
+    },
+    "seen": {
+     "mean": 0.7992,
+     "min": 0.7746,
+     "max": 0.8447
+    }
+   }
+  }
+ },
+ "rule_based": {
+  "synthetic": 0.345,
+  "real_stated": 0.0407,
+  "real_nothing": 0.8609,
+  "exp008": 0.4519
+ },
+ "large_model_read_back_on_synthetic_test": {
+  "exact": 0.978,
+  "n": 1000
+ },
+ "errors_first_seed_ids_head": {
+  "synthetic": [
+   {
+    "text": "The stuff that makes bread rise gives off gas, and a drill doesn't need fruit.",
+    "gold": [
+     [
+      "yeast",
+      "produces",
+      "gas",
+      false
+     ],
+     [
+      "drill",
+      "requires",
+      "fruit",
+      true
+     ]
+    ],
+    "ids": [
+     [
+      "bread",
+      "produces",
+      "gas",
+      false
+     ],
+     [
+      "drill",
+      "requires",
+      "fruit",
+      true
+     ]
+    ],
+    "bytes": [
+     [
+      "bread",
+      "produces",
+      "gas",
+      false
+     ],
+     [
+      "drill",
+      "requires",
+      "fruit",
+      true
+     ]
+    ]
+   },
+   {
+    "text": "Pushing back against something is a way of getting observation done, and observation sits inside a needle.",
+    "gold": [
+     [
+      "opposition",
+      "used_for",
+      "observation",
+      false
+     ],
+     [
+      "observation",
+      "located_in",
+      "needle",
+      false
+     ]
+    ],
+    "ids": [
+     [
+      "observation",
+      "located_in",
+      "needle",
+      false
+     ],
+     [
+      "opposition",
+      "measures",
+      "observation",
+      false
+     ]
+    ],
+    "bytes": [
+     [
+      "observation",
+      "located_in",
+      "needle",
+      false
+     ],
+     [
+      "opposition",
+      "measures",
+      "observation",
+      false
+     ]
+    ]
+   },
+   {
+    "text": "A spell of really rough weather makes one of those organs you breathe with.",
+    "gold": [
+     [
+      "storm",
+      "produces",
+      "lung",
+      false
+     ]
+    ],
+    "ids": [
+     [
+      "storm",
+      "produces",
+      "air",
+      false
+     ]
+    ],
+    "bytes": [
+     [
+      "copper",
+      "produces",
+      "air",
+      false
+     ]
+    ]
+   },
+   {
+    "text": "Soaring through the air is handy for movement, which is basically a type of machine part.",
+    "gold": [
+     [
+      "flying",
+      "used_for",
+      "movement",
+      false
+     ],
+     [
+      "movement",
+      "is_a",
+      "machine part",
+      false
+     ]
+    ],
+    "ids": [
+     [
+      "flying",
+      "is_a",
+      "machine part",
+      false
+     ],
+     [
+      "flying",
+      "used_for",
+      "movement",
+      false
+     ]
+    ],
+    "bytes": [
+     [
+      "flying",
+      "is_a",
+      "machine part",
+      false
+     ],
+     [
+      "flying",
+      "used_for",
+      "movement",
+      false
+     ]
+    ]
+   },
+   {
+    "text": "Picking up speed is what actually makes an ear.",
+    "gold": [
+     [
+      "acceleration",
+      "produces",
+      "ear",
+      false
+     ]
+    ],
+    "ids": [
+     [
+      "learning",
+      "produces",
+      "ear",
+      false
+     ]
+    ],
+    "bytes": [
+     [
+      "learning",
+      "produces",
+      "ear",
+      false
+     ]
+    ]
+   },
+   {
+    "text": "A gathering stands in direct contrast to mass, though it certainly doesn't count as a marriage ceremony.",
+    "gold": [
+     [
+      "meeting",
+      "opposite_of",
+      "mass",
+      false
+     ],
+     [
+      "meeting",
+      "is_a",
+      "wedding",
+      true
+     ]
+    ],
+    "ids": [
+     [
+      "group",
+      "is_a",
+      "wedding",
+      true
+     ],
+     [
+      "group",
+      "opposite_of",
+      "mass",
+      false
+     ]
+    ],
+    "bytes": [
+     [
+      "mass",
+      "opposite_of",
+      "meeting",
+      false
+     ],
+     [
+      "meeting",
+      "is_a",
+      "wedding",
+      true
+     ]
+    ]
+   },
+   {
+    "text": "The color of a stop sign brings about purpose, and it also acts on joy.",
+    "gold": [
+     [
+      "red",
+      "causes",
+      "purpose",
+      false
+     ],
+     [
+      "red",
+      "acts_on",
+      "joy",
+      false
+     ]
+    ],
+    "ids": [
+     [
+      "blue",
+      "acts_on",
+      "joy",
+      false
+     ],
+     [
+      "white",
+      "causes",
+      "purpose",
+      false
+     ]
+    ],
+    "bytes": [
+     [
+      "blue",
+      "acts_on",
+      "joy",
+      false
+     ],
+     [
+      "white",
+      "causes",
+      "purpose",
+      false
+     ]
+    ]
+   },
+   {
+    "text": "The flesh we eat needs the putting up of buildings, and that big star in our sky gives rise to energy.",
+    "gold": [
+     [
+      "meat",
+      "requires",
+      "building construction",
+      false
+     ],
+     [
+      "sun",
+      "causes",
+      "energy",
+      false
+     ]
+    ],
+    "ids": [
+     [
+      "food",
+      "requires",
+      "building construction",
+      false
+     ],
+     [
+      "sun",
+      "causes",
+      "energy",
+      false
+     ]
+    ],
+    "bytes": [
+     [
+      "food",
+      "requires",
+      "building construction",
+      false
+     ],
+     [
+      "sun",
+      "causes",
+      "energy",
+      false
+     ]
+    ]
+   },
+   {
+    "text": "The upright barrier acts on plastic and is a kind of liquid.",
+    "gold": [
+     [
+      "wall",
+      "acts_on",
+      "plastic",
+      false
+     ],
+     [
+      "wall",
+      "is_a",
+      "liquid",
+      false
+     ]
+    ],
+    "ids": [
+     [
+      "boundary",
+      "acts_on",
+      "plastic",
+      false
+     ],
+     [
+      "boundary",
+      "is_a",
+      "liquid",
+      false
+     ]
+    ],
+    "bytes": [
+     [
+      "running",
+      "is_a",
+      "liquid",
+      false
+     ],
+     [
+      "walking",
+      "acts_on",
+      "plastic",
+      false
+     ]
+    ]
+   },
+   {
+    "text": "In a hospital is a patient who is also located in a whale.",
+    "gold": [
+     [
+      "patient",
+      "located_in",
+      "hospital",
+      false
+     ],
+     [
+      "patient",
+      "located_in",
+      "whale",
+      false
+     ]
+    ],
+    "ids": [
+     [
+      "patient",
+      "located_in",
+      "whale",
+      false
+     ]
+    ],
+    "bytes": [
+     [
+      "patient",
+      "located_in",
+      "whale",
+      false
+     ]
+    ]
+   },
+   {
+    "text": "That spinning bladed rotor machine is what you use for shape.",
+    "gold": [
+     [
+      "turbine",
+      "used_for",
+      "shape",
+      false
+     ]
+    ],
+    "ids": [
+     [
+      "rotor",
+      "used_for",
+      "shape",
+      false
+     ]
+    ],
+    "bytes": [
+     [
+      "rotor",
+      "used_for",
+      "shape",
+      false
+     ]
+    ]
+   },
+   {
+    "text": "You know that tool for turning nuts and bolts, well, it's used for bringing a baby into the world.",
+    "gold": [
+     [
+      "wrench",
+      "used_for",
+      "birth",
+      false
+     ]
+    ],
+    "ids": [
+     [
+      "tool",
+      "used_for",
+      "birth",
+      false
+     ]
+    ],
+    "bytes": [
+     [
+      "tool",
+      "used_for",
+      "birth",
+      false
+     ]
+    ]
+   },
+   {
+    "text": "Having might and control isn't a kind of destruction.",
+    "gold": [
+     [
+      "power",
+      "is_a",
+      "destruction",
+      true
+     ]
+    ],
+    "ids": [
+     [
+      "possession",
+      "is_a",
+      "destruction",
+      true
+     ]
+    ],
+    "bytes": [
+     [
+      "cooperation",
+      "is_a",
+      "destruction",
+      true
+     ]
+    ]
+   },
+   {
+    "text": "A manufacturing plant turns out tables, chairs and the like.",
+    "gold": [
+     [
+      "factory",
+      "produces",
+      "furniture",
+      false
+     ]
+    ],
+    "ids": [
+     [
+      "factory",
+      "produces",
+      "furniture",
+      false
+     ],
+     [
+      "factory",
+      "produces",
+      "table",
+      false
+     ]
+    ],
+    "bytes": [
+     [
+      "factory",
+      "produces",
+      "door",
+      false
+     ],
+     [
+      "factory",
+      "produces",
+      "table",
+      false
+     ]
+    ]
+   },
+   {
+    "text": "Movement works on verse, and it's a kind of quantity too.",
+    "gold": [
+     [
+      "motion",
+      "acts_on",
+      "poetry",
+      false
+     ],
+     [
+      "motion",
+      "is_a",
+      "quantity",
+      false
+     ]
+    ],
+    "ids": [
+     [
+      "movement",
+      "acts_on",
+      "poetry",
+      false
+     ],
+     [
+      "movement",
+      "is_a",
+      "quantity",
+      false
+     ]
+    ],
+    "bytes": [
+     [
+      "movement",
+      "acts_on",
+      "poetry",
+      false
+     ],
+     [
+      "movement",
+      "is_a",
+      "quantity",
+      false
+     ]
+    ]
+   }
+  ],
+  "real_stated": [
+   {
+    "text": "The unfailing constant source of atmospheric oxygen is plant life (Section 48).",
+    "gold": [
+     [
+      "plant",
+      "produces",
+      "oxygen",
+      false
+     ]
+    ],
+    "ids": [],
+    "bytes": []
+   },
+   {
+    "text": "Air under ordinary atmospheric conditions exerts a pressure of 15 pounds to the square inch.",
+    "gold": [
+     [
+      "air",
+      "causes",
+      "pressure",
+      false
+     ]
+    ],
+    "ids": [],
+    "bytes": []
+   },
+   {
+    "text": "The leaves of plants absorb carbon dioxide from the air, and break it up into oxygen and carbon.",
+    "gold": [
+     [
+      "plant",
+      "produces",
+      "oxygen",
+      false
+     ]
+    ],
+    "ids": [],
+    "bytes": []
+   },
+   {
+    "text": "In order that the gases may burn and the solid particle glow, a plentiful supply of oxygen is necessary.",
+    "gold": [
+     [
+      "burning",
+      "requires",
+      "oxygen",
+      false
+     ]
+    ],
+    "ids": [
+     [
+      "combustion",
+      "requires",
+      "oxygen",
+      false
+     ]
+    ],
+    "bytes": [
+     [
+      "combustion",
+      "requires",
+      "oxygen",
+      false
+     ]
+    ]
+   },
+   {
+    "text": "Two atoms of the element hydrogen unite with one atom of the element oxygen to make one molecule of water.",
+    "gold": [
+     [
+      "hydrogen",
+      "produces",
+      "water",
+      false
+     ],
+     [
+      "oxygen",
+      "produces",
+      "water",
+      false
+     ]
+    ],
+    "ids": [],
+    "bytes": []
+   },
+   {
+    "text": "The power which a turbine can furnish depends upon the quantity of water and the height of the fall, and also upon the turbine wheel itself.",
+    "gold": [
+     [
+      "turbine",
+      "causes",
+      "power",
+      false
+     ]
+    ],
+    "ids": [],
+    "bytes": []
+   },
+   {
+    "text": "If air from the lungs is sent through the narrow slit, the vocal cords or bands are thrown into rapid vibration and produce sound.",
+    "gold": [
+     [
+      "air",
+      "causes",
+      "vibration",
+      false
+     ]
+    ],
+    "ids": [],
+    "bytes": []
+   },
+   {
+    "text": "In some canneries common corn is whitened with sulphurous acid, and is then sold under false representations.",
+    "gold": [
+     [
+      "acid",
+      "acts_on",
+      "corn",
+      false
+     ]
+    ],
+    "ids": [],
+    "bytes": []
+   },
+   {
+    "text": "Water is one of the most essential of food materials, and whether we drink much or little water, we nevertheless get a great deal of it.",
+    "gold": [
+     [
+      "water",
+      "is_a",
+      "food",
+      false
+     ]
+    ],
+    "ids": [],
+    "bytes": []
+   },
+   {
+    "text": "That smoke consists of those very particles which are produced by the combustion of the phosphorus.",
+    "gold": [
+     [
+      "combustion",
+      "produces",
+      "smoke",
+      false
+     ]
+    ],
+    "ids": [
+     [
+      "combustion",
+      "produces",
+      "liquid",
+      false
+     ]
+    ],
+    "bytes": [
+     [
+      "combustion",
+      "causes",
+      "evaporation",
+      false
+     ]
+    ]
+   },
+   {
+    "text": "The only advantage is that a force in one direction may be used to produce motion in another direction.",
+    "gold": [
+     [
+      "force",
+      "causes",
+      "motion",
+      false
+     ]
+    ],
+    "ids": [],
+    "bytes": []
+   },
+   {
+    "text": "This hydrogen is a very beautiful substance.",
+    "gold": [
+     [
+      "hydrogen",
+      "is_a",
+      "substance",
+      false
+     ]
+    ],
+    "ids": [],
+    "bytes": []
+   },
+   {
+    "text": "And you know that the brightness of the candle is due to this smoke, which becomes ignited.",
+    "gold": [
+     [
+      "smoke",
+      "causes",
+      "brightness",
+      false
+     ]
+    ],
+    "ids": [],
+    "bytes": []
+   },
+   {
+    "text": "In the latter case, pipes closely wrapped with a non-conducting material carry steam long distances underground to heat remote buildings.",
+    "gold": [
+     [
+      "steam",
+      "used_for",
+      "heating",
+      false
+     ]
+    ],
+    "ids": [],
+    "bytes": []
+   },
+   {
+    "text": "While one piston is being driven out by an explosion, the other is compressing its charge prior to ignition, so that the one action deadens the other.",
+    "gold": [
+     [
+      "explosion",
+      "acts_on",
+      "piston",
+      false
+     ]
+    ],
+    "ids": [],
+    "bytes": []
+   },
+   {
+    "text": "In the first of these you will observe that part of the wire forming the external circuit is wound round the arms of the field magnet.",
+    "gold": [
+     [
+      "circuit",
+      "has_part",
+      "wire",
+      false
+     ]
+    ],
+    "ids": [],
+    "bytes": []
+   },
+   {
+    "text": "Plenty of fresh air, light, and pure water are the watchwords against disease.",
+    "gold": [
+     [
+      "air",
+      "prevents",
+      "disease",
+      false
+     ],
+     [
+      "water",
+      "prevents",
+      "disease",
+      false
+     ]
+    ],
+    "ids": [],
+    "bytes": []
+   },
+   {
+    "text": "Four organs of the body--the eye, the ear, the larynx, and the heart--are noticed in appropriate places.",
+    "gold": [
+     [
+      "ear",
+      "is_a",
+      "body part",
+      false
+     ],
+     [
+      "eye",
+      "is_a",
+      "body part",
+      false
+     ],
+     [
+      "heart",
+      "is_a",
+      "body part",
+      false
+     ]
+    ],
+    "ids": [],
+    "bytes": []
+   },
+   {
+    "text": "The air opens a valve and puts the reservoir in connection with a piston operating the points or signal-arm, as the case may be.",
+    "gold": [
+     [
+      "air",
+      "acts_on",
+      "valve",
+      false
+     ]
+    ],
+    "ids": [],
+    "bytes": []
+   },
+   {
+    "text": "Fire melts ore and allows of the forging of iron, as in the blacksmith's shop, and of the fashioning of innumerable objects serviceable to man.",
+    "gold": [
+     [
+      "fire",
+      "causes",
+      "melting",
+      false
+     ]
+    ],
+    "ids": [],
+    "bytes": []
+   },
+   {
+    "text": "The decaying of wood and the rusting of metal are due to the action of air and moisture.",
+    "gold": [
+     [
+      "air",
+      "causes",
+      "corrosion",
+      false
+     ],
+     [
+      "water",
+      "causes",
+      "corrosion",
+      false
+     ]
+    ],
+    "ids": [],
+    "bytes": []
+   },
+   {
+    "text": "The correction for the aberration of light is said, on high authority, not to be perfect even in that most perfect organ, the eye.",
+    "gold": [
+     [
+      "eye",
+      "is_a",
+      "body part",
+      false
+     ]
+    ],
+    "ids": [],
+    "bytes": []
+   },
+   {
+    "text": "R and L^1 are connected with the line circuit, in which are the coils of dials 1 and 2, one at each station.",
+    "gold": [
+     [
+      "coil",
+      "located_in",
+      "circuit",
+      false
+     ]
+    ],
+    "ids": [],
+    "bytes": []
+   },
+   {
+    "text": "In the coral-producing oceans such sunken islands are now marked, as I believe, by rings of coral or atolls standing over them.",
+    "gold": [
+     [
+      "island",
+      "located_in",
+      "ocean",
+      false
+     ]
+    ],
+    "ids": [],
+    "bytes": []
+   },
+   {
+    "text": "A more constant source of energy is that available from the burning of fuel, such as coal and oil.",
+    "gold": [
+     [
+      "burning",
+      "causes",
+      "energy",
+      false
+     ],
+     [
+      "oil",
+      "is_a",
+      "fuel",
+      false
+     ]
+    ],
+    "ids": [],
+    "bytes": []
+   }
+  ],
+  "real_nothing": [
+   {
+    "text": "Putting that solution aside, let us now see what effect this instrument will have upon water.",
+    "gold": [],
+    "ids": [
+     [
+      "telescope",
+      "acts_on",
+      "water",
+      false
+     ]
+    ],
+    "bytes": [
+     [
+      "brightness",
+      "acts_on",
+      "water",
+      false
+     ]
+    ]
+   },
+   {
+    "text": "If the pressure on a gas is greatly increased, a sudden transformation sometimes occurs and the gas becomes a liquid.",
+    "gold": [],
+    "ids": [
+     [
+      "pressure",
+      "produces",
+      "gas",
+      false
+     ]
+    ],
+    "bytes": [
+     [
+      "pressure",
+      "produces",
+      "gas",
+      false
+     ]
+    ]
+   },
+   {
+    "text": "F and G revolve outside the minute-hand shaft.",
+    "gold": [],
+    "ids": [
+     [
+      "spring",
+      "located_in",
+      "shaft",
+      false
+     ]
+    ],
+    "bytes": [
+     [
+      "moon",
+      "located_in",
+      "rotor",
+      false
+     ]
+    ]
+   },
+   {
+    "text": "The energy finally given becomes too slight to affect neighboring balls, and the system comes to rest.",
+    "gold": [],
+    "ids": [
+     [
+      "solution",
+      "causes",
+      "rest",
+      false
+     ]
+    ],
+    "bytes": [
+     [
+      "mathematics",
+      "causes",
+      "rest",
+      false
+     ]
+    ]
+   },
+   {
+    "text": "And yet, during all that action, nothing more is produced than what is produced by the burning of the candle in air.",
+    "gold": [],
+    "ids": [
+     [
+      "burning",
+      "causes",
+      "combustion",
+      false
+     ]
+    ],
+    "bytes": [
+     [
+      "burning",
+      "produces",
+      "air",
+      false
+     ]
+    ]
+   },
+   {
+    "text": "She can act on every internal organ, on every shade of constitutional difference, on the whole machinery of life.",
+    "gold": [],
+    "ids": [
+     [
+      "human",
+      "acts_on",
+      "body part",
+      false
+     ]
+    ],
+    "bytes": [
+     [
+      "ant",
+      "acts_on",
+      "ear",
+      false
+     ]
+    ]
+   },
+   {
+    "text": "Channels are provided for leading oil into the bearings.",
+    "gold": [],
+    "ids": [
+     [
+      "oil",
+      "used_for",
+      "bearing",
+      false
+     ]
+    ],
+    "bytes": [
+     [
+      "oil",
+      "used_for",
+      "bearing",
+      false
+     ]
+    ]
+   },
+   {
+    "text": "Rocks, effect of freezing water on, 42-43. water as a solvent, 71.",
+    "gold": [],
+    "ids": [
+     [
+      "freezing",
+      "acts_on",
+      "liquid",
+      false
+     ]
+    ],
+    "bytes": [
+     [
+      "water",
+      "acts_on",
+      "gas",
+      false
+     ]
+    ]
+   },
+   {
+    "text": "Instead of a deposit of hydrogen there is a deposit of copper, and falling off in current is prevented.",
+    "gold": [],
+    "ids": [
+     [
+      "falling",
+      "prevents",
+      "electric current",
+      false
+     ]
+    ],
+    "bytes": [
+     [
+      "overheating",
+      "prevents",
+      "electric current",
+      false
+     ]
+    ]
+   },
+   {
+    "text": "Compression of air, 91, 92. cause of heat, 96.",
+    "gold": [],
+    "ids": [
+     [
+      "air",
+      "causes",
+      "heat",
+      false
+     ]
+    ],
+    "bytes": [
+     [
+      "pressure",
+      "causes",
+      "heat",
+      false
+     ]
+    ]
+   },
+   {
+    "text": "Heat Necessary to Dissolve a Substance.",
+    "gold": [],
+    "ids": [
+     [
+      "melting",
+      "requires",
+      "heat",
+      false
+     ]
+    ],
+    "bytes": [
+     [
+      "gas",
+      "requires",
+      "heat",
+      false
+     ]
+    ]
+   },
+   {
+    "text": "On a windy day the work done in walking is greater than normal.",
+    "gold": [],
+    "ids": [
+     [
+      "walking",
+      "exceeds",
+      "storm",
+      false
+     ]
+    ],
+    "bytes": [
+     [
+      "walking",
+      "exceeds",
+      "rotation",
+      false
+     ]
+    ]
+   },
+   {
+    "text": "A strong man giving quick strokes can produce a large flow; a child, on the other hand, is able to produce only a thin stream.",
+    "gold": [],
+    "ids": [
+     [
+      "strength",
+      "produces",
+      "valve",
+      false
+     ]
+    ],
+    "bytes": [
+     [
+      "strength",
+      "produces",
+      "valve",
+      false
+     ]
+    ]
+   },
+   {
+    "text": "The column would then weigh 15 lbs., and exactly counterbalance the atmospheric pressure; so that a further raising of the piston would not raise the water any farther.",
+    "gold": [],
+    "ids": [
+     [
+      "piston",
+      "acts_on",
+      "water",
+      false
+     ]
+    ],
+    "bytes": [
+     [
+      "piston",
+      "acts_on",
+      "water",
+      false
+     ]
+    ]
+   },
+   {
+    "text": "Plants get their food from the lifeless matter which exists in the air and in the soil; while animals get their food from plants.",
+    "gold": [],
+    "ids": [
+     [
+      "plant",
+      "produces",
+      "food",
+      false
+     ]
+    ],
+    "bytes": [
+     [
+      "plant",
+      "produces",
+      "food",
+      false
+     ]
+    ]
+   },
+   {
+    "text": "Astronomy is here presented as preeminently a science of observation.",
+    "gold": [],
+    "ids": [
+     [
+      "telescope",
+      "is_a",
+      "science",
+      false
+     ]
+    ],
+    "bytes": [
+     [
+      "telescope",
+      "is_a",
+      "science",
+      false
+     ]
+    ]
+   },
+   {
+    "text": "You remember that when a candle burns badly, it produces smoke; but if it is burning well, there is no smoke.",
+    "gold": [],
+    "ids": [
+     [
+      "combustion",
+      "produces",
+      "smoke",
+      false
+     ]
+    ],
+    "bytes": [
+     [
+      "combustion",
+      "produces",
+      "smoke",
+      false
+     ]
+    ]
+   },
+   {
+    "text": "Inside the bell is tackle for grappling any object that has to be moved, such as a heavy stone block.",
+    "gold": [],
+    "ids": [
+     [
+      "movement",
+      "used_for",
+      "rock",
+      false
+     ]
+    ],
+    "bytes": [
+     [
+      "rotor",
+      "used_for",
+      "stone",
+      false
+     ]
+    ]
+   },
+   {
+    "text": "From a systematic theoretical point of view, we may imagine the process of evolution of an empirical science to be a continuous process of induction.",
+    "gold": [],
+    "ids": [
+     [
+      "evolution",
+      "is_a",
+      "induction motor",
+      false
+     ]
+    ],
+    "bytes": [
+     [
+      "evolution",
+      "is_a",
+      "induction motor",
+      false
+     ]
+    ]
+   },
+   {
+    "text": "Soap affects a grease film and water very much as the white of an egg affects oil and water.",
+    "gold": [],
+    "ids": [
+     [
+      "milk",
+      "acts_on",
+      "water",
+      false
+     ],
+     [
+      "salt",
+      "acts_on",
+      "lubrication",
+      false
+     ]
+    ],
+    "bytes": [
+     [
+      "outside",
+      "acts_on",
+      "water",
+      false
+     ],
+     [
+      "water",
+      "acts_on",
+      "combustion",
+      false
+     ]
+    ]
+   },
+   {
+    "text": "A tank situated in the roof, and fed from the main by a ball-cock valve, communicates with A through the siphon pipe S.",
+    "gold": [],
+    "ids": [
+     [
+      "tank",
+      "located_in",
+      "outside",
+      false
+     ]
+    ],
+    "bytes": [
+     [
+      "tank",
+      "located_in",
+      "wood",
+      false
+     ]
+    ]
+   },
+   {
+    "text": "The amount of heat necessary to raise the temperature of 1 gram of water 1 deg.",
+    "gold": [],
+    "ids": [
+     [
+      "evaporation",
+      "causes",
+      "heat",
+      false
+     ]
+    ],
+    "bytes": [
+     [
+      "evaporation",
+      "causes",
+      "heat",
+      false
+     ]
+    ]
+   },
+   {
+    "text": "So with insects, Wollaston is convinced that residence near the sea affects their colours.",
+    "gold": [],
+    "ids": [
+     [
+      "house",
+      "acts_on",
+      "color",
+      false
+     ]
+    ],
+    "bytes": [
+     [
+      "place",
+      "acts_on",
+      "color",
+      false
+     ]
+    ]
+   },
+   {
+    "text": "Man's Strength not Sufficient for Machines.",
+    "gold": [],
+    "ids": [
+     [
+      "machine",
+      "requires",
+      "strength",
+      true
+     ]
+    ],
+    "bytes": [
+     [
+      "machine",
+      "requires",
+      "strength",
+      true
+     ]
+    ]
+   },
+   {
+    "text": "Continued use of the drug leads to headache, exhaustion, nervous depression, and heart weakness.",
+    "gold": [],
+    "ids": [
+     [
+      "drug",
+      "causes",
+      "sadness",
+      false
+     ]
+    ],
+    "bytes": [
+     [
+      "drug",
+      "causes",
+      "story",
+      false
+     ]
+    ]
+   }
+  ],
+  "exp008": [
+   {
+    "text": "A drill is used for making, which is the opposite of destruction.",
+    "gold": [
+     [
+      "drill",
+      "used_for",
+      "making",
+      false
+     ],
+     [
+      "making",
+      "opposite_of",
+      "destruction",
+      false
+     ]
+    ],
+    "ids": [
+     [
+      "destruction",
+      "opposite_of",
+      "drill",
+      false
+     ],
+     [
+      "drill",
+      "used_for",
+      "making",
+      false
+     ]
+    ],
+    "bytes": [
+     [
+      "destruction",
+      "opposite_of",
+      "drill",
+      false
+     ],
+     [
+      "drill",
+      "used_for",
+      "making",
+      false
+     ]
+    ]
+   },
+   {
+    "text": "Fire gives rise to heat, which is the opposite of cold.",
+    "gold": [
+     [
+      "fire",
+      "causes",
+      "heat",
+      false
+     ],
+     [
+      "heat",
+      "opposite_of",
+      "cold",
+      false
+     ]
+    ],
+    "ids": [
+     [
+      "cold",
+      "opposite_of",
+      "fire",
+      false
+     ],
+     [
+      "fire",
+      "causes",
+      "heat",
+      false
+     ]
+    ],
+    "bytes": [
+     [
+      "cold",
+      "opposite_of",
+      "fire",
+      false
+     ],
+     [
+      "fire",
+      "causes",
+      "heat",
+      false
+     ]
+    ]
+   },
+   {
+    "text": "The brain sits inside the human, who also has a hand.",
+    "gold": [
+     [
+      "brain",
+      "located_in",
+      "human",
+      false
+     ],
+     [
+      "human",
+      "has_part",
+      "hand",
+      false
+     ]
+    ],
+    "ids": [
+     [
+      "brain",
+      "has_part",
+      "hand",
+      false
+     ],
+     [
+      "brain",
+      "located_in",
+      "human",
+      false
+     ]
+    ],
+    "bytes": [
+     [
+      "brain",
+      "has_part",
+      "hand",
+      false
+     ],
+     [
+      "brain",
+      "located_in",
+      "human",
+      false
+     ]
+    ]
+   },
+   {
+    "text": "The doctor is in the hospital, a place used for healing.",
+    "gold": [
+     [
+      "doctor",
+      "located_in",
+      "hospital",
+      false
+     ],
+     [
+      "hospital",
+      "used_for",
+      "healing",
+      false
+     ]
+    ],
+    "ids": [
+     [
+      "hospital",
+      "used_for",
+      "healing",
+      false
+     ]
+    ],
+    "bytes": [
+     [
+      "hospital",
+      "used_for",
+      "healing",
+      false
+     ]
+    ]
+   },
+   {
+    "text": "Pressure causes motion, which is the opposite of rest.",
+    "gold": [
+     [
+      "pressure",
+      "causes",
+      "motion",
+      false
+     ],
+     [
+      "motion",
+      "opposite_of",
+      "rest",
+      false
+     ]
+    ],
+    "ids": [
+     [
+      "pressure",
+      "causes",
+      "motion",
+      false
+     ],
+     [
+      "pressure",
+      "opposite_of",
+      "rest",
+      false
+     ]
+    ],
+    "bytes": [
+     [
+      "pressure",
+      "causes",
+      "motion",
+      false
+     ],
+     [
+      "pressure",
+      "opposite_of",
+      "rest",
+      false
+     ]
+    ]
+   },
+   {
+    "text": "Fuel is used for combustion, which produces energy.",
+    "gold": [
+     [
+      "fuel",
+      "used_for",
+      "combustion",
+      false
+     ],
+     [
+      "combustion",
+      "produces",
+      "energy",
+      false
+     ]
+    ],
+    "ids": [
+     [
+      "fuel",
+      "causes",
+      "energy",
+      false
+     ],
+     [
+      "fuel",
+      "used_for",
+      "combustion",
+      false
+     ]
+    ],
+    "bytes": [
+     [
+      "fuel",
+      "causes",
+      "energy",
+      false
+     ],
+     [
+      "fuel",
+      "used_for",
+      "combustion",
+      false
+     ]
+    ]
+   },
+   {
+    "text": "Force causes motion, which is the opposite of rest.",
+    "gold": [
+     [
+      "force",
+      "causes",
+      "motion",
+      false
+     ],
+     [
+      "motion",
+      "opposite_of",
+      "rest",
+      false
+     ]
+    ],
+    "ids": [
+     [
+      "force",
+      "causes",
+      "motion",
+      false
+     ],
+     [
+      "force",
+      "opposite_of",
+      "rest",
+      false
+     ]
+    ],
+    "bytes": [
+     [
+      "force",
+      "causes",
+      "motion",
+      false
+     ],
+     [
+      "force",
+      "opposite_of",
+      "rest",
+      false
+     ]
+    ]
+   },
+   {
+    "text": "Education prevents poverty, which in turn causes hunger.",
+    "gold": [
+     [
+      "education",
+      "prevents",
+      "poverty",
+      false
+     ],
+     [
+      "poverty",
+      "causes",
+      "hunger",
+      false
+     ]
+    ],
+    "ids": [
+     [
+      "education",
+      "causes",
+      "hunger",
+      false
+     ],
+     [
+      "education",
+      "prevents",
+      "poverty",
+      false
+     ]
+    ],
+    "bytes": [
+     [
+      "education",
+      "causes",
+      "hunger",
+      false
+     ],
+     [
+      "education",
+      "prevents",
+      "poverty",
+      false
+     ]
+    ]
+   },
+   {
+    "text": "Voltage gives rise to an electric current, which in turn generates heat.",
+    "gold": [
+     [
+      "voltage",
+      "causes",
+      "electric current",
+      false
+     ],
+     [
+      "electric current",
+      "causes",
+      "heat",
+      false
+     ]
+    ],
+    "ids": [
+     [
+      "voltage",
+      "causes",
+      "electric current",
+      false
+     ],
+     [
+      "voltage",
+      "causes",
+      "heat",
+      false
+     ]
+    ],
+    "bytes": [
+     [
+      "voltage",
+      "causes",
+      "electric current",
+      false
+     ],
+     [
+      "voltage",
+      "causes",
+      "heat",
+      false
+     ]
+    ]
+   },
+   {
+    "text": "The brain is inside a human, who has a hand.",
+    "gold": [
+     [
+      "brain",
+      "located_in",
+      "human",
+      false
+     ],
+     [
+      "human",
+      "has_part",
+      "hand",
+      false
+     ]
+    ],
+    "ids": [
+     [
+      "brain",
+      "has_part",
+      "hand",
+      false
+     ]
+    ],
+    "bytes": [
+     [
+      "brain",
+      "has_part",
+      "hand",
+      false
+     ]
+    ]
+   },
+   {
+    "text": "The doctor is in a hospital, which is used for healing.",
+    "gold": [
+     [
+      "doctor",
+      "located_in",
+      "hospital",
+      false
+     ],
+     [
+      "hospital",
+      "used_for",
+      "healing",
+      false
+     ]
+    ],
+    "ids": [
+     [
+      "doctor",
+      "located_in",
+      "hospital",
+      false
+     ],
+     [
+      "doctor",
+      "used_for",
+      "healing",
+      false
+     ]
+    ],
+    "bytes": [
+     [
+      "doctor",
+      "located_in",
+      "hospital",
+      false
+     ],
+     [
+      "doctor",
+      "used_for",
+      "healing",
+      false
+     ]
+    ]
+   },
+   {
+    "text": "Pressure brings about motion, which is the opposite of rest.",
+    "gold": [
+     [
+      "pressure",
+      "causes",
+      "motion",
+      false
+     ],
+     [
+      "motion",
+      "opposite_of",
+      "rest",
+      false
+     ]
+    ],
+    "ids": [
+     [
+      "pressure",
+      "causes",
+      "motion",
+      false
+     ],
+     [
+      "pressure",
+      "opposite_of",
+      "rest",
+      false
+     ]
+    ],
+    "bytes": [
+     [
+      "pressure",
+      "causes",
+      "motion",
+      false
+     ],
+     [
+      "pressure",
+      "opposite_of",
+      "rest",
+      false
+     ]
+    ]
+   },
+   {
+    "text": "Fuel is used in combustion, which generates energy.",
+    "gold": [
+     [
+      "fuel",
+      "used_for",
+      "combustion",
+      false
+     ],
+     [
+      "combustion",
+      "produces",
+      "energy",
+      false
+     ]
+    ],
+    "ids": [
+     [
+      "fuel",
+      "causes",
+      "energy",
+      false
+     ],
+     [
+      "fuel",
+      "used_for",
+      "combustion",
+      false
+     ]
+    ],
+    "bytes": [
+     [
+      "fuel",
+      "causes",
+      "energy",
+      false
+     ],
+     [
+      "fuel",
+      "used_for",
+      "combustion",
+      false
+     ]
+    ]
+   },
+   {
+    "text": "Force brings about motion, which is the opposite of rest.",
+    "gold": [
+     [
+      "force",
+      "causes",
+      "motion",
+      false
+     ],
+     [
+      "motion",
+      "opposite_of",
+      "rest",
+      false
+     ]
+    ],
+    "ids": [
+     [
+      "force",
+      "causes",
+      "motion",
+      false
+     ],
+     [
+      "force",
+      "opposite_of",
+      "rest",
+      false
+     ]
+    ],
+    "bytes": [
+     [
+      "force",
+      "causes",
+      "motion",
+      false
+     ],
+     [
+      "force",
+      "opposite_of",
+      "rest",
+      false
+     ]
+    ]
+   },
+   {
+    "text": "Voltage generates an electric current, which in turn generates heat.",
+    "gold": [
+     [
+      "voltage",
+      "causes",
+      "electric current",
+      false
+     ],
+     [
+      "electric current",
+      "causes",
+      "heat",
+      false
+     ]
+    ],
+    "ids": [
+     [
+      "voltage",
+      "causes",
+      "electric current",
+      false
+     ],
+     [
+      "voltage",
+      "causes",
+      "heat",
+      false
+     ]
+    ],
+    "bytes": [
+     [
+      "voltage",
+      "causes",
+      "electric current",
+      false
+     ],
+     [
+      "voltage",
+      "causes",
+      "heat",
+      false
+     ]
+    ]
+   },
+   {
+    "text": "Black and white are opposites.",
+    "gold": [
+     [
+      "black",
+      "opposite_of",
+      "white",
+      false
+     ]
+    ],
+    "ids": [],
+    "bytes": []
+   },
+   {
+    "text": "A drill serves for making things, which runs directly counter to destruction.",
+    "gold": [
+     [
+      "drill",
+      "used_for",
+      "making",
+      false
+     ],
+     [
+      "making",
+      "opposite_of",
+      "destruction",
+      false
+     ]
+    ],
+    "ids": [
+     [
+      "drill",
+      "prevents",
+      "destruction",
+      false
+     ],
+     [
+      "drill",
+      "used_for",
+      "making",
+      false
+     ]
+    ],
+    "bytes": [
+     [
+      "drill",
+      "prevents",
+      "destruction",
+      false
+     ],
+     [
+      "drill",
+      "used_for",
+      "making",
+      false
+     ]
+    ]
+   },
+   {
+    "text": "Vibration leads to wear, which in turn brings about failure.",
+    "gold": [
+     [
+      "vibration",
+      "causes",
+      "wear",
+      false
+     ],
+     [
+      "wear",
+      "causes",
+      "failure",
+      false
+     ]
+    ],
+    "ids": [
+     [
+      "vibration",
+      "causes",
+      "failure",
+      false
+     ],
+     [
+      "vibration",
+      "causes",
+      "wear",
+      false
+     ]
+    ],
+    "bytes": [
+     [
+      "vibration",
+      "causes",
+      "failure",
+      false
+     ],
+     [
+      "vibration",
+      "causes",
+      "wear",
+      false
+     ]
+    ]
+   },
+   {
+    "text": "Day and night are opposites.",
+    "gold": [
+     [
+      "day",
+      "opposite_of",
+      "night",
+      false
+     ]
+    ],
+    "ids": [],
+    "bytes": []
+   },
+   {
+    "text": "Fire generates heat, the direct opposite of cold.",
+    "gold": [
+     [
+      "fire",
+      "causes",
+      "heat",
+      false
+     ],
+     [
+      "heat",
+      "opposite_of",
+      "cold",
+      false
+     ]
+    ],
+    "ids": [
+     [
+      "cold",
+      "opposite_of",
+      "fire",
+      false
+     ]
+    ],
+    "bytes": [
+     [
+      "cold",
+      "opposite_of",
+      "fire",
+      false
+     ]
+    ]
+   },
+   {
+    "text": "The brain resides inside a human, who also has hands.",
+    "gold": [
+     [
+      "brain",
+      "located_in",
+      "human",
+      false
+     ],
+     [
+      "human",
+      "has_part",
+      "hand",
+      false
+     ]
+    ],
+    "ids": [
+     [
+      "brain",
+      "has_part",
+      "hand",
+      false
+     ],
+     [
+      "brain",
+      "located_in",
+      "human",
+      false
+     ]
+    ],
+    "bytes": [
+     [
+      "brain",
+      "has_part",
+      "hand",
+      false
+     ],
+     [
+      "brain",
+      "located_in",
+      "human",
+      false
+     ]
+    ]
+   },
+   {
+    "text": "A doctor can be found in a hospital, a place meant for healing.",
+    "gold": [
+     [
+      "doctor",
+      "located_in",
+      "hospital",
+      false
+     ],
+     [
+      "hospital",
+      "used_for",
+      "healing",
+      false
+     ]
+    ],
+    "ids": [
+     [
+      "hospital",
+      "used_for",
+      "healing",
+      false
+     ]
+    ],
+    "bytes": [
+     [
+      "hospital",
+      "used_for",
+      "healing",
+      false
+     ]
+    ]
+   },
+   {
+    "text": "A city is bigger than a family, which includes parents.",
+    "gold": [
+     [
+      "city",
+      "exceeds",
+      "family",
+      false
+     ],
+     [
+      "family",
+      "has_part",
+      "parent",
+      false
+     ]
+    ],
+    "ids": [
+     [
+      "city",
+      "exceeds",
+      "family",
+      false
+     ],
+     [
+      "city",
+      "has_part",
+      "parent",
+      false
+     ]
+    ],
+    "bytes": [
+     [
+      "city",
+      "exceeds",
+      "family",
+      false
+     ],
+     [
+      "city",
+      "has_part",
+      "parent",
+      false
+     ]
+    ]
+   },
+   {
+    "text": "Pressure triggers motion, which is the reverse of rest.",
+    "gold": [
+     [
+      "pressure",
+      "causes",
+      "motion",
+      false
+     ],
+     [
+      "motion",
+      "opposite_of",
+      "rest",
+      false
+     ]
+    ],
+    "ids": [
+     [
+      "pressure",
+      "causes",
+      "motion",
+      false
+     ],
+     [
+      "pressure",
+      "opposite_of",
+      "rest",
+      false
+     ]
+    ],
+    "bytes": [
+     [
+      "pressure",
+      "causes",
+      "motion",
+      false
+     ],
+     [
+      "pressure",
+      "opposite_of",
+      "rest",
+      false
+     ]
+    ]
+   },
+   {
+    "text": "Fuel is employed in combustion, which generates energy.",
+    "gold": [
+     [
+      "fuel",
+      "used_for",
+      "combustion",
+      false
+     ],
+     [
+      "combustion",
+      "produces",
+      "energy",
+      false
+     ]
+    ],
+    "ids": [
+     [
+      "fuel",
+      "causes",
+      "energy",
+      false
+     ],
+     [
+      "fuel",
+      "used_for",
+      "combustion",
+      false
+     ]
+    ],
+    "bytes": [
+     [
+      "fuel",
+      "causes",
+      "energy",
+      false
+     ],
+     [
+      "fuel",
+      "used_for",
+      "combustion",
+      false
+     ]
+    ]
+   }
+  ]
+ }
+}
