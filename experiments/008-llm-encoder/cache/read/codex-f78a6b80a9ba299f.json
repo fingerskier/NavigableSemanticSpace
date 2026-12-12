@@ -1,0 +1,246 @@
+{
+ "agent": "codex",
+ "model": "gpt-6-astra",
+ "answer": {
+  "items": [
+   {
+    "id": "s160",
+    "propositions": [
+     {
+      "source": "coat",
+      "relation": "prevents",
+      "target": "cold",
+      "negated": true
+     }
+    ]
+   },
+   {
+    "id": "s161",
+    "propositions": [
+     {
+      "source": "circuit",
+      "relation": "has_part",
+      "target": "switch",
+      "negated": true
+     }
+    ]
+   },
+   {
+    "id": "s162",
+    "propositions": [
+     {
+      "source": "heart",
+      "relation": "located_in",
+      "target": "human",
+      "negated": false
+     },
+     {
+      "source": "human",
+      "relation": "has_part",
+      "target": "hand",
+      "negated": false
+     }
+    ]
+   },
+   {
+    "id": "s163",
+    "propositions": [
+     {
+      "source": "disease",
+      "relation": "prevents",
+      "target": "sleep",
+      "negated": false
+     }
+    ]
+   },
+   {
+    "id": "s164",
+    "propositions": [
+     {
+      "source": "shark",
+      "relation": "acts_on",
+      "target": "fish",
+      "negated": true
+     }
+    ]
+   },
+   {
+    "id": "s165",
+    "propositions": [
+     {
+      "source": "combustion",
+      "relation": "requires",
+      "target": "fuel",
+      "negated": true
+     }
+    ]
+   },
+   {
+    "id": "s166",
+    "propositions": [
+     {
+      "source": "cooperation",
+      "relation": "opposite_of",
+      "target": "competition",
+      "negated": false
+     }
+    ]
+   },
+   {
+    "id": "s167",
+    "propositions": [
+     {
+      "source": "patient",
+      "relation": "acts_on",
+      "target": "doctor",
+      "negated": false
+     }
+    ]
+   },
+   {
+    "id": "s168",
+    "propositions": [
+     {
+      "source": "oil",
+      "relation": "prevents",
+      "target": "friction",
+      "negated": false
+     },
+     {
+      "source": "friction",
+      "relation": "causes",
+      "target": "wear",
+      "negated": false
+     }
+    ]
+   },
+   {
+    "id": "s169",
+    "propositions": [
+     {
+      "source": "black",
+      "relation": "opposite_of",
+      "target": "white",
+      "negated": false
+     }
+    ]
+   },
+   {
+    "id": "s170",
+    "propositions": [
+     {
+      "source": "storm",
+      "relation": "causes",
+      "target": "flood",
+      "negated": false
+     }
+    ]
+   },
+   {
+    "id": "s171",
+    "propositions": [
+     {
+      "source": "bridge",
+      "relation": "used_for",
+      "target": "movement",
+      "negated": false
+     }
+    ]
+   },
+   {
+    "id": "s172",
+    "propositions": [
+     {
+      "source": "artifact",
+      "relation": "is_a",
+      "target": "machine",
+      "negated": false
+     }
+    ]
+   },
+   {
+    "id": "s173",
+    "propositions": [
+     {
+      "source": "eye",
+      "relation": "measures",
+      "target": "brightness",
+      "negated": true
+     }
+    ]
+   },
+   {
+    "id": "s174",
+    "propositions": [
+     {
+      "source": "combustion",
+      "relation": "produces",
+      "target": "energy",
+      "negated": false
+     }
+    ]
+   },
+   {
+    "id": "s175",
+    "propositions": [
+     {
+      "source": "flood",
+      "relation": "causes",
+      "target": "damage",
+      "negated": true
+     }
+    ]
+   },
+   {
+    "id": "s176",
+    "propositions": [
+     {
+      "source": "car",
+      "relation": "has_part",
+      "target": "motor",
+      "negated": false
+     },
+     {
+      "source": "motor",
+      "relation": "has_part",
+      "target": "rotor",
+      "negated": false
+     }
+    ]
+   },
+   {
+    "id": "s177",
+    "propositions": [
+     {
+      "source": "motion",
+      "relation": "prevents",
+      "target": "wall",
+      "negated": false
+     }
+    ]
+   },
+   {
+    "id": "s178",
+    "propositions": [
+     {
+      "source": "above",
+      "relation": "opposite_of",
+      "target": "below",
+      "negated": true
+     }
+    ]
+   },
+   {
+    "id": "s179",
+    "propositions": [
+     {
+      "source": "virus",
+      "relation": "acts_on",
+      "target": "cell",
+      "negated": true
+     }
+    ]
+   }
+  ]
+ }
+}

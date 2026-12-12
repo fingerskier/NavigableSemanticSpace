@@ -1,0 +1,88 @@
+{
+ "agent": "codex",
+ "model": "gpt-6-astra",
+ "answer": {
+  "items": [
+   {
+    "id": "s160",
+    "sentence": "A coat does not keep the cold at bay."
+   },
+   {
+    "id": "s161",
+    "sentence": "A circuit does not contain a switch."
+   },
+   {
+    "id": "s162",
+    "sentence": "A heart is inside a human, and a human has a hand."
+   },
+   {
+    "id": "s163",
+    "sentence": "Disease prevents sleep."
+   },
+   {
+    "id": "s164",
+    "sentence": "A shark does not act on a fish."
+   },
+   {
+    "id": "s165",
+    "sentence": "Combustion does not need fuel."
+   },
+   {
+    "id": "s166",
+    "sentence": "Cooperation and competition are opposites."
+   },
+   {
+    "id": "s167",
+    "sentence": "A patient acts on a doctor."
+   },
+   {
+    "id": "s168",
+    "sentence": "Oil prevents friction, and friction leads to wear."
+   },
+   {
+    "id": "s169",
+    "sentence": "Black and white are opposites."
+   },
+   {
+    "id": "s170",
+    "sentence": "A storm brings about a flood."
+   },
+   {
+    "id": "s171",
+    "sentence": "A bridge is used for getting from place to place."
+   },
+   {
+    "id": "s172",
+    "sentence": "An artifact is a type of machine."
+   },
+   {
+    "id": "s173",
+    "sentence": "An eye does not measure brightness."
+   },
+   {
+    "id": "s174",
+    "sentence": "Combustion generates energy."
+   },
+   {
+    "id": "s175",
+    "sentence": "A flood does not cause damage."
+   },
+   {
+    "id": "s176",
+    "sentence": "A car has a motor, and the motor contains a rotor."
+   },
+   {
+    "id": "s177",
+    "sentence": "Motion prevents a wall."
+   },
+   {
+    "id": "s178",
+    "sentence": "Above and below are not opposites."
+   },
+   {
+    "id": "s179",
+    "sentence": "A virus does not act on a cell."
+   }
+  ]
+ }
+}

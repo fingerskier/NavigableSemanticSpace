@@ -1,0 +1,240 @@
+{
+ "agent": "claude",
+ "model": "claude-fable-5-2",
+ "answer": {
+  "items": [
+   {
+    "id": "s080",
+    "propositions": [
+     {
+      "source": "battery",
+      "relation": "produces",
+      "target": "voltage",
+      "negated": true
+     }
+    ]
+   },
+   {
+    "id": "s081",
+    "propositions": [
+     {
+      "source": "moon",
+      "relation": "acts_on",
+      "target": "ocean",
+      "negated": false
+     }
+    ]
+   },
+   {
+    "id": "s082",
+    "propositions": [
+     {
+      "source": "motor",
+      "relation": "produces",
+      "target": "heat",
+      "negated": false
+     }
+    ]
+   },
+   {
+    "id": "s083",
+    "propositions": [
+     {
+      "source": "magnet",
+      "relation": "acts_on",
+      "target": "iron",
+      "negated": false
+     }
+    ]
+   },
+   {
+    "id": "s084",
+    "propositions": [
+     {
+      "source": "solution",
+      "relation": "requires",
+      "target": "problem",
+      "negated": true
+     }
+    ]
+   },
+   {
+    "id": "s085",
+    "propositions": [
+     {
+      "source": "inside",
+      "relation": "opposite_of",
+      "target": "outside",
+      "negated": true
+     }
+    ]
+   },
+   {
+    "id": "s086",
+    "propositions": [
+     {
+      "source": "computer",
+      "relation": "has_part",
+      "target": "circuit",
+      "negated": false
+     },
+     {
+      "source": "circuit",
+      "relation": "has_part",
+      "target": "wire",
+      "negated": true
+     }
+    ]
+   },
+   {
+    "id": "s087",
+    "propositions": [
+     {
+      "source": "plant",
+      "relation": "requires",
+      "target": "sun",
+      "negated": false
+     },
+     {
+      "source": "sun",
+      "relation": "exceeds",
+      "target": "moon",
+      "negated": false
+     }
+    ]
+   },
+   {
+    "id": "s088",
+    "propositions": [
+     {
+      "source": "brain",
+      "relation": "located_in",
+      "target": "human",
+      "negated": true
+     }
+    ]
+   },
+   {
+    "id": "s089",
+    "propositions": [
+     {
+      "source": "respiration",
+      "relation": "requires",
+      "target": "oxygen",
+      "negated": true
+     }
+    ]
+   },
+   {
+    "id": "s090",
+    "propositions": [
+     {
+      "source": "fuse",
+      "relation": "has_part",
+      "target": "circuit",
+      "negated": false
+     }
+    ]
+   },
+   {
+    "id": "s091",
+    "propositions": [
+     {
+      "source": "heart",
+      "relation": "located_in",
+      "target": "human",
+      "negated": false
+     }
+    ]
+   },
+   {
+    "id": "s092",
+    "propositions": [
+     {
+      "source": "cancer",
+      "relation": "causes",
+      "target": "radiation",
+      "negated": false
+     }
+    ]
+   },
+   {
+    "id": "s093",
+    "propositions": [
+     {
+      "source": "merchant",
+      "relation": "located_in",
+      "target": "market",
+      "negated": false
+     }
+    ]
+   },
+   {
+    "id": "s094",
+    "propositions": [
+     {
+      "source": "price",
+      "relation": "measures",
+      "target": "wealth",
+      "negated": false
+     }
+    ]
+   },
+   {
+    "id": "s095",
+    "propositions": [
+     {
+      "source": "sensor",
+      "relation": "measures",
+      "target": "temperature",
+      "negated": false
+     }
+    ]
+   },
+   {
+    "id": "s096",
+    "propositions": [
+     {
+      "source": "bearing",
+      "relation": "is_a",
+      "target": "machine part",
+      "negated": false
+     }
+    ]
+   },
+   {
+    "id": "s097",
+    "propositions": [
+     {
+      "source": "water",
+      "relation": "located_in",
+      "target": "fish",
+      "negated": false
+     }
+    ]
+   },
+   {
+    "id": "s098",
+    "propositions": [
+     {
+      "source": "language",
+      "relation": "used_for",
+      "target": "communication",
+      "negated": false
+     }
+    ]
+   },
+   {
+    "id": "s099",
+    "propositions": [
+     {
+      "source": "resistance",
+      "relation": "causes",
+      "target": "heat",
+      "negated": false
+     }
+    ]
+   }
+  ]
+ }
+}

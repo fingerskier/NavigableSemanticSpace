@@ -1,0 +1,2402 @@
+[
+ {
+  "id": "s000",
+  "kind": "double",
+  "props": [
+   [
+    "drill",
+    "used_for",
+    "making",
+    false
+   ],
+   [
+    "making",
+    "opposite_of",
+    "destruction",
+    false
+   ]
+  ]
+ },
+ {
+  "id": "s001",
+  "kind": "original",
+  "props": [
+   [
+    "friend",
+    "opposite_of",
+    "enemy",
+    false
+   ]
+  ]
+ },
+ {
+  "id": "s002",
+  "kind": "reversed",
+  "props": [
+   [
+    "river",
+    "located_in",
+    "salmon",
+    false
+   ]
+  ]
+ },
+ {
+  "id": "s003",
+  "kind": "original",
+  "props": [
+   [
+    "ocean",
+    "exceeds",
+    "lake",
+    false
+   ]
+  ]
+ },
+ {
+  "id": "s004",
+  "kind": "reversed",
+  "props": [
+   [
+    "energy",
+    "requires",
+    "life",
+    false
+   ]
+  ]
+ },
+ {
+  "id": "s005",
+  "kind": "original",
+  "props": [
+   [
+    "server",
+    "located_in",
+    "building",
+    false
+   ]
+  ]
+ },
+ {
+  "id": "s006",
+  "kind": "original",
+  "props": [
+   [
+    "city",
+    "exceeds",
+    "family",
+    false
+   ]
+  ]
+ },
+ {
+  "id": "s007",
+  "kind": "double",
+  "props": [
+   [
+    "vibration",
+    "causes",
+    "wear",
+    false
+   ],
+   [
+    "wear",
+    "causes",
+    "failure",
+    false
+   ]
+  ]
+ },
+ {
+  "id": "s008",
+  "kind": "original",
+  "props": [
+   [
+    "house",
+    "has_part",
+    "wall",
+    false
+   ]
+  ]
+ },
+ {
+  "id": "s009",
+  "kind": "reversed",
+  "props": [
+   [
+    "rotor",
+    "has_part",
+    "motor",
+    false
+   ]
+  ]
+ },
+ {
+  "id": "s010",
+  "kind": "original",
+  "props": [
+   [
+    "day",
+    "opposite_of",
+    "night",
+    false
+   ]
+  ]
+ },
+ {
+  "id": "s011",
+  "kind": "double",
+  "props": [
+   [
+    "fire",
+    "causes",
+    "heat",
+    false
+   ],
+   [
+    "heat",
+    "opposite_of",
+    "cold",
+    false
+   ]
+  ]
+ },
+ {
+  "id": "s012",
+  "kind": "double",
+  "props": [
+   [
+    "brain",
+    "located_in",
+    "human",
+    false
+   ],
+   [
+    "human",
+    "has_part",
+    "hand",
+    false
+   ]
+  ]
+ },
+ {
+  "id": "s013",
+  "kind": "original",
+  "props": [
+   [
+    "turbine",
+    "produces",
+    "rotation",
+    false
+   ]
+  ]
+ },
+ {
+  "id": "s014",
+  "kind": "double",
+  "props": [
+   [
+    "electric current",
+    "causes",
+    "heat",
+    false
+   ],
+   [
+    "heat",
+    "causes",
+    "melting",
+    false
+   ]
+  ]
+ },
+ {
+  "id": "s015",
+  "kind": "negated",
+  "props": [
+   [
+    "ant",
+    "is_a",
+    "insect",
+    true
+   ]
+  ]
+ },
+ {
+  "id": "s016",
+  "kind": "original",
+  "props": [
+   [
+    "ear",
+    "measures",
+    "loudness",
+    false
+   ]
+  ]
+ },
+ {
+  "id": "s017",
+  "kind": "double",
+  "props": [
+   [
+    "doctor",
+    "located_in",
+    "hospital",
+    false
+   ],
+   [
+    "hospital",
+    "used_for",
+    "healing",
+    false
+   ]
+  ]
+ },
+ {
+  "id": "s018",
+  "kind": "original",
+  "props": [
+   [
+    "whale",
+    "exceeds",
+    "shark",
+    false
+   ]
+  ]
+ },
+ {
+  "id": "s019",
+  "kind": "double",
+  "props": [
+   [
+    "city",
+    "exceeds",
+    "family",
+    false
+   ],
+   [
+    "family",
+    "has_part",
+    "parent",
+    false
+   ]
+  ]
+ },
+ {
+  "id": "s020",
+  "kind": "original",
+  "props": [
+   [
+    "bee",
+    "produces",
+    "sugar",
+    false
+   ]
+  ]
+ },
+ {
+  "id": "s021",
+  "kind": "double_negated",
+  "props": [
+   [
+    "brain",
+    "located_in",
+    "human",
+    false
+   ],
+   [
+    "human",
+    "has_part",
+    "heart",
+    true
+   ]
+  ]
+ },
+ {
+  "id": "s022",
+  "kind": "reversed",
+  "props": [
+   [
+    "school",
+    "located_in",
+    "teacher",
+    false
+   ]
+  ]
+ },
+ {
+  "id": "s023",
+  "kind": "double",
+  "props": [
+   [
+    "pressure",
+    "causes",
+    "motion",
+    false
+   ],
+   [
+    "motion",
+    "opposite_of",
+    "rest",
+    false
+   ]
+  ]
+ },
+ {
+  "id": "s024",
+  "kind": "original",
+  "props": [
+   [
+    "cause",
+    "opposite_of",
+    "effect",
+    false
+   ]
+  ]
+ },
+ {
+  "id": "s025",
+  "kind": "double",
+  "props": [
+   [
+    "cooperation",
+    "opposite_of",
+    "competition",
+    false
+   ],
+   [
+    "competition",
+    "causes",
+    "efficiency",
+    false
+   ]
+  ]
+ },
+ {
+  "id": "s026",
+  "kind": "original",
+  "props": [
+   [
+    "heat",
+    "causes",
+    "expansion",
+    false
+   ]
+  ]
+ },
+ {
+  "id": "s027",
+  "kind": "double_negated",
+  "props": [
+   [
+    "water",
+    "acts_on",
+    "fire",
+    false
+   ],
+   [
+    "fire",
+    "causes",
+    "smoke",
+    true
+   ]
+  ]
+ },
+ {
+  "id": "s028",
+  "kind": "original",
+  "props": [
+   [
+    "answer",
+    "requires",
+    "question",
+    false
+   ]
+  ]
+ },
+ {
+  "id": "s029",
+  "kind": "double",
+  "props": [
+   [
+    "fuel",
+    "used_for",
+    "combustion",
+    false
+   ],
+   [
+    "combustion",
+    "produces",
+    "energy",
+    false
+   ]
+  ]
+ },
+ {
+  "id": "s030",
+  "kind": "negated",
+  "props": [
+   [
+    "freezing",
+    "is_a",
+    "physical process",
+    true
+   ]
+  ]
+ },
+ {
+  "id": "s031",
+  "kind": "double",
+  "props": [
+   [
+    "force",
+    "causes",
+    "motion",
+    false
+   ],
+   [
+    "motion",
+    "opposite_of",
+    "rest",
+    false
+   ]
+  ]
+ },
+ {
+  "id": "s032",
+  "kind": "negated",
+  "props": [
+   [
+    "mountain",
+    "exceeds",
+    "tower",
+    true
+   ]
+  ]
+ },
+ {
+  "id": "s033",
+  "kind": "reversed",
+  "props": [
+   [
+    "fuel",
+    "requires",
+    "combustion engine",
+    false
+   ]
+  ]
+ },
+ {
+  "id": "s034",
+  "kind": "original",
+  "props": [
+   [
+    "acid",
+    "acts_on",
+    "metal",
+    false
+   ]
+  ]
+ },
+ {
+  "id": "s035",
+  "kind": "original",
+  "props": [
+   [
+    "combustion engine",
+    "has_part",
+    "valve",
+    false
+   ]
+  ]
+ },
+ {
+  "id": "s036",
+  "kind": "reversed",
+  "props": [
+   [
+    "artifact",
+    "produces",
+    "factory",
+    false
+   ]
+  ]
+ },
+ {
+  "id": "s037",
+  "kind": "negated",
+  "props": [
+   [
+    "lie",
+    "causes",
+    "anger",
+    true
+   ]
+  ]
+ },
+ {
+  "id": "s038",
+  "kind": "reversed",
+  "props": [
+   [
+    "length",
+    "measures",
+    "ruler",
+    false
+   ]
+  ]
+ },
+ {
+  "id": "s039",
+  "kind": "original",
+  "props": [
+   [
+    "cooperation",
+    "causes",
+    "peace",
+    false
+   ]
+  ]
+ },
+ {
+  "id": "s040",
+  "kind": "double",
+  "props": [
+   [
+    "truck",
+    "exceeds",
+    "car",
+    false
+   ],
+   [
+    "car",
+    "has_part",
+    "door",
+    false
+   ]
+  ]
+ },
+ {
+  "id": "s041",
+  "kind": "reversed",
+  "props": [
+   [
+    "gene",
+    "has_part",
+    "cell",
+    false
+   ]
+  ]
+ },
+ {
+  "id": "s042",
+  "kind": "negated",
+  "props": [
+   [
+    "truck",
+    "exceeds",
+    "car",
+    true
+   ]
+  ]
+ },
+ {
+  "id": "s043",
+  "kind": "double",
+  "props": [
+   [
+    "electric motor",
+    "requires",
+    "electric current",
+    false
+   ],
+   [
+    "electric current",
+    "causes",
+    "heat",
+    false
+   ]
+  ]
+ },
+ {
+  "id": "s044",
+  "kind": "negated",
+  "props": [
+   [
+    "soldier",
+    "acts_on",
+    "enemy",
+    true
+   ]
+  ]
+ },
+ {
+  "id": "s045",
+  "kind": "original",
+  "props": [
+   [
+    "heating",
+    "opposite_of",
+    "cooling",
+    false
+   ]
+  ]
+ },
+ {
+  "id": "s046",
+  "kind": "original",
+  "props": [
+   [
+    "sugar",
+    "is_a",
+    "food",
+    false
+   ]
+  ]
+ },
+ {
+  "id": "s047",
+  "kind": "negated",
+  "props": [
+   [
+    "human",
+    "has_part",
+    "heart",
+    true
+   ]
+  ]
+ },
+ {
+  "id": "s048",
+  "kind": "original",
+  "props": [
+   [
+    "robot",
+    "is_a",
+    "machine",
+    false
+   ]
+  ]
+ },
+ {
+  "id": "s049",
+  "kind": "reversed",
+  "props": [
+   [
+    "trade",
+    "used_for",
+    "contract",
+    false
+   ]
+  ]
+ },
+ {
+  "id": "s050",
+  "kind": "original",
+  "props": [
+   [
+    "war",
+    "causes",
+    "migration",
+    false
+   ]
+  ]
+ },
+ {
+  "id": "s051",
+  "kind": "negated",
+  "props": [
+   [
+    "gold",
+    "exceeds",
+    "iron",
+    true
+   ]
+  ]
+ },
+ {
+  "id": "s052",
+  "kind": "negated",
+  "props": [
+   [
+    "motor",
+    "produces",
+    "rotation",
+    true
+   ]
+  ]
+ },
+ {
+  "id": "s053",
+  "kind": "negated",
+  "props": [
+   [
+    "law",
+    "prevents",
+    "chaos",
+    true
+   ]
+  ]
+ },
+ {
+  "id": "s054",
+  "kind": "original",
+  "props": [
+   [
+    "market",
+    "used_for",
+    "trade",
+    false
+   ]
+  ]
+ },
+ {
+  "id": "s055",
+  "kind": "reversed",
+  "props": [
+   [
+    "overheating",
+    "prevents",
+    "fuse",
+    false
+   ]
+  ]
+ },
+ {
+  "id": "s056",
+  "kind": "reversed",
+  "props": [
+   [
+    "education",
+    "used_for",
+    "school",
+    false
+   ]
+  ]
+ },
+ {
+  "id": "s057",
+  "kind": "original",
+  "props": [
+   [
+    "water",
+    "acts_on",
+    "fire",
+    false
+   ]
+  ]
+ },
+ {
+  "id": "s058",
+  "kind": "negated",
+  "props": [
+   [
+    "piston",
+    "located_in",
+    "combustion engine",
+    true
+   ]
+  ]
+ },
+ {
+  "id": "s059",
+  "kind": "double",
+  "props": [
+   [
+    "factory",
+    "used_for",
+    "manufacturing",
+    false
+   ],
+   [
+    "manufacturing",
+    "requires",
+    "energy",
+    false
+   ]
+  ]
+ },
+ {
+  "id": "s060",
+  "kind": "reversed",
+  "props": [
+   [
+    "damage",
+    "causes",
+    "erosion",
+    false
+   ]
+  ]
+ },
+ {
+  "id": "s061",
+  "kind": "original",
+  "props": [
+   [
+    "scale",
+    "measures",
+    "mass",
+    false
+   ]
+  ]
+ },
+ {
+  "id": "s062",
+  "kind": "original",
+  "props": [
+   [
+    "thermometer",
+    "measures",
+    "temperature",
+    false
+   ]
+  ]
+ },
+ {
+  "id": "s063",
+  "kind": "original",
+  "props": [
+   [
+    "school",
+    "is_a",
+    "building",
+    false
+   ]
+  ]
+ },
+ {
+  "id": "s064",
+  "kind": "double_negated",
+  "props": [
+   [
+    "book",
+    "has_part",
+    "sentence",
+    false
+   ],
+   [
+    "sentence",
+    "has_part",
+    "word",
+    true
+   ]
+  ]
+ },
+ {
+  "id": "s065",
+  "kind": "negated",
+  "props": [
+   [
+    "map",
+    "used_for",
+    "direction",
+    true
+   ]
+  ]
+ },
+ {
+  "id": "s066",
+  "kind": "double",
+  "props": [
+   [
+    "cooling",
+    "prevents",
+    "overheating",
+    false
+   ],
+   [
+    "overheating",
+    "causes",
+    "damage",
+    false
+   ]
+  ]
+ },
+ {
+  "id": "s067",
+  "kind": "original",
+  "props": [
+   [
+    "horse",
+    "exceeds",
+    "dog",
+    false
+   ]
+  ]
+ },
+ {
+  "id": "s068",
+  "kind": "double",
+  "props": [
+   [
+    "cooperation",
+    "causes",
+    "peace",
+    false
+   ],
+   [
+    "peace",
+    "prevents",
+    "death",
+    false
+   ]
+  ]
+ },
+ {
+  "id": "s069",
+  "kind": "original",
+  "props": [
+   [
+    "teacher",
+    "acts_on",
+    "student",
+    false
+   ]
+  ]
+ },
+ {
+  "id": "s070",
+  "kind": "double_negated",
+  "props": [
+   [
+    "fire",
+    "causes",
+    "heat",
+    false
+   ],
+   [
+    "heat",
+    "causes",
+    "melting",
+    true
+   ]
+  ]
+ },
+ {
+  "id": "s071",
+  "kind": "double",
+  "props": [
+   [
+    "justice",
+    "prevents",
+    "war",
+    false
+   ],
+   [
+    "war",
+    "causes",
+    "poverty",
+    false
+   ]
+  ]
+ },
+ {
+  "id": "s072",
+  "kind": "negated",
+  "props": [
+   [
+    "skin",
+    "prevents",
+    "infection",
+    true
+   ]
+  ]
+ },
+ {
+  "id": "s073",
+  "kind": "reversed",
+  "props": [
+   [
+    "repair",
+    "used_for",
+    "wrench",
+    false
+   ]
+  ]
+ },
+ {
+  "id": "s074",
+  "kind": "original",
+  "props": [
+   [
+    "lubrication",
+    "prevents",
+    "wear",
+    false
+   ]
+  ]
+ },
+ {
+  "id": "s075",
+  "kind": "double_negated",
+  "props": [
+   [
+    "dam",
+    "prevents",
+    "flood",
+    false
+   ],
+   [
+    "flood",
+    "causes",
+    "damage",
+    true
+   ]
+  ]
+ },
+ {
+  "id": "s076",
+  "kind": "original",
+  "props": [
+   [
+    "house",
+    "has_part",
+    "window",
+    false
+   ]
+  ]
+ },
+ {
+  "id": "s077",
+  "kind": "original",
+  "props": [
+   [
+    "problem",
+    "opposite_of",
+    "solution",
+    false
+   ]
+  ]
+ },
+ {
+  "id": "s078",
+  "kind": "original",
+  "props": [
+   [
+    "trade",
+    "requires",
+    "money",
+    false
+   ]
+  ]
+ },
+ {
+  "id": "s079",
+  "kind": "original",
+  "props": [
+   [
+    "cell",
+    "has_part",
+    "protein",
+    false
+   ]
+  ]
+ },
+ {
+  "id": "s080",
+  "kind": "negated",
+  "props": [
+   [
+    "battery",
+    "produces",
+    "voltage",
+    true
+   ]
+  ]
+ },
+ {
+  "id": "s081",
+  "kind": "original",
+  "props": [
+   [
+    "moon",
+    "acts_on",
+    "ocean",
+    false
+   ]
+  ]
+ },
+ {
+  "id": "s082",
+  "kind": "original",
+  "props": [
+   [
+    "motor",
+    "produces",
+    "heat",
+    false
+   ]
+  ]
+ },
+ {
+  "id": "s083",
+  "kind": "original",
+  "props": [
+   [
+    "magnet",
+    "acts_on",
+    "iron",
+    false
+   ]
+  ]
+ },
+ {
+  "id": "s084",
+  "kind": "negated",
+  "props": [
+   [
+    "solution",
+    "requires",
+    "problem",
+    true
+   ]
+  ]
+ },
+ {
+  "id": "s085",
+  "kind": "negated",
+  "props": [
+   [
+    "inside",
+    "opposite_of",
+    "outside",
+    true
+   ]
+  ]
+ },
+ {
+  "id": "s086",
+  "kind": "double_negated",
+  "props": [
+   [
+    "computer",
+    "has_part",
+    "circuit",
+    false
+   ],
+   [
+    "circuit",
+    "has_part",
+    "wire",
+    true
+   ]
+  ]
+ },
+ {
+  "id": "s087",
+  "kind": "double",
+  "props": [
+   [
+    "plant",
+    "requires",
+    "sun",
+    false
+   ],
+   [
+    "sun",
+    "exceeds",
+    "moon",
+    false
+   ]
+  ]
+ },
+ {
+  "id": "s088",
+  "kind": "negated",
+  "props": [
+   [
+    "brain",
+    "located_in",
+    "human",
+    true
+   ]
+  ]
+ },
+ {
+  "id": "s089",
+  "kind": "negated",
+  "props": [
+   [
+    "respiration",
+    "requires",
+    "oxygen",
+    true
+   ]
+  ]
+ },
+ {
+  "id": "s090",
+  "kind": "reversed",
+  "props": [
+   [
+    "fuse",
+    "has_part",
+    "circuit",
+    false
+   ]
+  ]
+ },
+ {
+  "id": "s091",
+  "kind": "original",
+  "props": [
+   [
+    "heart",
+    "located_in",
+    "human",
+    false
+   ]
+  ]
+ },
+ {
+  "id": "s092",
+  "kind": "reversed",
+  "props": [
+   [
+    "cancer",
+    "causes",
+    "radiation",
+    false
+   ]
+  ]
+ },
+ {
+  "id": "s093",
+  "kind": "original",
+  "props": [
+   [
+    "merchant",
+    "located_in",
+    "market",
+    false
+   ]
+  ]
+ },
+ {
+  "id": "s094",
+  "kind": "original",
+  "props": [
+   [
+    "price",
+    "measures",
+    "wealth",
+    false
+   ]
+  ]
+ },
+ {
+  "id": "s095",
+  "kind": "original",
+  "props": [
+   [
+    "sensor",
+    "measures",
+    "temperature",
+    false
+   ]
+  ]
+ },
+ {
+  "id": "s096",
+  "kind": "original",
+  "props": [
+   [
+    "bearing",
+    "is_a",
+    "machine part",
+    false
+   ]
+  ]
+ },
+ {
+  "id": "s097",
+  "kind": "reversed",
+  "props": [
+   [
+    "water",
+    "located_in",
+    "fish",
+    false
+   ]
+  ]
+ },
+ {
+  "id": "s098",
+  "kind": "original",
+  "props": [
+   [
+    "language",
+    "used_for",
+    "communication",
+    false
+   ]
+  ]
+ },
+ {
+  "id": "s099",
+  "kind": "original",
+  "props": [
+   [
+    "resistance",
+    "causes",
+    "heat",
+    false
+   ]
+  ]
+ },
+ {
+  "id": "s100",
+  "kind": "negated",
+  "props": [
+   [
+    "scale",
+    "used_for",
+    "measurement",
+    true
+   ]
+  ]
+ },
+ {
+  "id": "s101",
+  "kind": "double",
+  "props": [
+   [
+    "combustion",
+    "causes",
+    "heat",
+    false
+   ],
+   [
+    "heat",
+    "causes",
+    "evaporation",
+    false
+   ]
+  ]
+ },
+ {
+  "id": "s102",
+  "kind": "double",
+  "props": [
+   [
+    "car",
+    "has_part",
+    "motor",
+    false
+   ],
+   [
+    "motor",
+    "produces",
+    "heat",
+    false
+   ]
+  ]
+ },
+ {
+  "id": "s103",
+  "kind": "original",
+  "props": [
+   [
+    "animal",
+    "requires",
+    "food",
+    false
+   ]
+  ]
+ },
+ {
+  "id": "s104",
+  "kind": "original",
+  "props": [
+   [
+    "combustion",
+    "requires",
+    "oxygen",
+    false
+   ]
+  ]
+ },
+ {
+  "id": "s105",
+  "kind": "original",
+  "props": [
+   [
+    "life",
+    "opposite_of",
+    "death",
+    false
+   ]
+  ]
+ },
+ {
+  "id": "s106",
+  "kind": "negated",
+  "props": [
+   [
+    "clock",
+    "measures",
+    "time",
+    true
+   ]
+  ]
+ },
+ {
+  "id": "s107",
+  "kind": "reversed",
+  "props": [
+   [
+    "motion",
+    "causes",
+    "force",
+    false
+   ]
+  ]
+ },
+ {
+  "id": "s108",
+  "kind": "reversed",
+  "props": [
+   [
+    "sugar",
+    "produces",
+    "photosynthesis",
+    false
+   ]
+  ]
+ },
+ {
+  "id": "s109",
+  "kind": "negated",
+  "props": [
+   [
+    "screwdriver",
+    "is_a",
+    "tool",
+    true
+   ]
+  ]
+ },
+ {
+  "id": "s110",
+  "kind": "original",
+  "props": [
+   [
+    "sun",
+    "is_a",
+    "natural object",
+    false
+   ]
+  ]
+ },
+ {
+  "id": "s111",
+  "kind": "original",
+  "props": [
+   [
+    "vaccine",
+    "prevents",
+    "infection",
+    false
+   ]
+  ]
+ },
+ {
+  "id": "s112",
+  "kind": "negated",
+  "props": [
+   [
+    "bacterium",
+    "causes",
+    "infection",
+    true
+   ]
+  ]
+ },
+ {
+  "id": "s113",
+  "kind": "reversed",
+  "props": [
+   [
+    "snake",
+    "acts_on",
+    "eagle",
+    false
+   ]
+  ]
+ },
+ {
+  "id": "s114",
+  "kind": "original",
+  "props": [
+   [
+    "knife",
+    "used_for",
+    "cutting",
+    false
+   ]
+  ]
+ },
+ {
+  "id": "s115",
+  "kind": "double_negated",
+  "props": [
+   [
+    "fuel",
+    "used_for",
+    "combustion",
+    false
+   ],
+   [
+    "combustion",
+    "causes",
+    "heat",
+    true
+   ]
+  ]
+ },
+ {
+  "id": "s116",
+  "kind": "original",
+  "props": [
+   [
+    "wear",
+    "is_a",
+    "state",
+    false
+   ]
+  ]
+ },
+ {
+  "id": "s117",
+  "kind": "original",
+  "props": [
+   [
+    "flying",
+    "requires",
+    "air",
+    false
+   ]
+  ]
+ },
+ {
+  "id": "s118",
+  "kind": "original",
+  "props": [
+   [
+    "yeast",
+    "produces",
+    "bread",
+    false
+   ]
+  ]
+ },
+ {
+  "id": "s119",
+  "kind": "original",
+  "props": [
+   [
+    "steel",
+    "exceeds",
+    "wood",
+    false
+   ]
+  ]
+ },
+ {
+  "id": "s120",
+  "kind": "reversed",
+  "props": [
+   [
+    "physical object",
+    "is_a",
+    "body part",
+    false
+   ]
+  ]
+ },
+ {
+  "id": "s121",
+  "kind": "double",
+  "props": [
+   [
+    "gene",
+    "located_in",
+    "cell",
+    false
+   ],
+   [
+    "cell",
+    "has_part",
+    "protein",
+    false
+   ]
+  ]
+ },
+ {
+  "id": "s122",
+  "kind": "reversed",
+  "props": [
+   [
+    "liquid",
+    "is_a",
+    "fuel",
+    false
+   ]
+  ]
+ },
+ {
+  "id": "s123",
+  "kind": "original",
+  "props": [
+   [
+    "health",
+    "opposite_of",
+    "disease",
+    false
+   ]
+  ]
+ },
+ {
+  "id": "s124",
+  "kind": "negated",
+  "props": [
+   [
+    "motor",
+    "has_part",
+    "coil",
+    true
+   ]
+  ]
+ },
+ {
+  "id": "s125",
+  "kind": "double_negated",
+  "props": [
+   [
+    "lubrication",
+    "prevents",
+    "friction",
+    false
+   ],
+   [
+    "friction",
+    "causes",
+    "heat",
+    true
+   ]
+  ]
+ },
+ {
+  "id": "s126",
+  "kind": "negated",
+  "props": [
+   [
+    "tree",
+    "located_in",
+    "forest",
+    true
+   ]
+  ]
+ },
+ {
+  "id": "s127",
+  "kind": "original",
+  "props": [
+   [
+    "motor",
+    "has_part",
+    "bearing",
+    false
+   ]
+  ]
+ },
+ {
+  "id": "s128",
+  "kind": "original",
+  "props": [
+   [
+    "penguin",
+    "located_in",
+    "ice",
+    false
+   ]
+  ]
+ },
+ {
+  "id": "s129",
+  "kind": "double",
+  "props": [
+   [
+    "education",
+    "prevents",
+    "poverty",
+    false
+   ],
+   [
+    "poverty",
+    "causes",
+    "hunger",
+    false
+   ]
+  ]
+ },
+ {
+  "id": "s130",
+  "kind": "original",
+  "props": [
+   [
+    "rotor",
+    "located_in",
+    "motor",
+    false
+   ]
+  ]
+ },
+ {
+  "id": "s131",
+  "kind": "original",
+  "props": [
+   [
+    "safety",
+    "prevents",
+    "accident",
+    false
+   ]
+  ]
+ },
+ {
+  "id": "s132",
+  "kind": "double",
+  "props": [
+   [
+    "car",
+    "has_part",
+    "motor",
+    false
+   ],
+   [
+    "motor",
+    "has_part",
+    "coil",
+    false
+   ]
+  ]
+ },
+ {
+  "id": "s133",
+  "kind": "original",
+  "props": [
+   [
+    "recipe",
+    "used_for",
+    "cooking",
+    false
+   ]
+  ]
+ },
+ {
+  "id": "s134",
+  "kind": "negated",
+  "props": [
+   [
+    "plant",
+    "produces",
+    "oxygen",
+    true
+   ]
+  ]
+ },
+ {
+  "id": "s135",
+  "kind": "original",
+  "props": [
+   [
+    "repair",
+    "prevents",
+    "failure",
+    false
+   ]
+  ]
+ },
+ {
+  "id": "s136",
+  "kind": "original",
+  "props": [
+   [
+    "learning",
+    "requires",
+    "memory",
+    false
+   ]
+  ]
+ },
+ {
+  "id": "s137",
+  "kind": "double_negated",
+  "props": [
+   [
+    "rotor",
+    "located_in",
+    "motor",
+    false
+   ],
+   [
+    "motor",
+    "produces",
+    "rotation",
+    true
+   ]
+  ]
+ },
+ {
+  "id": "s138",
+  "kind": "original",
+  "props": [
+   [
+    "oil",
+    "prevents",
+    "friction",
+    false
+   ]
+  ]
+ },
+ {
+  "id": "s139",
+  "kind": "negated",
+  "props": [
+   [
+    "letter",
+    "used_for",
+    "communication",
+    true
+   ]
+  ]
+ },
+ {
+  "id": "s140",
+  "kind": "reversed",
+  "props": [
+   [
+    "knowledge",
+    "produces",
+    "teacher",
+    false
+   ]
+  ]
+ },
+ {
+  "id": "s141",
+  "kind": "reversed",
+  "props": [
+   [
+    "law",
+    "acts_on",
+    "judge",
+    false
+   ]
+  ]
+ },
+ {
+  "id": "s142",
+  "kind": "reversed",
+  "props": [
+   [
+    "pressure",
+    "measures",
+    "sensor",
+    false
+   ]
+  ]
+ },
+ {
+  "id": "s143",
+  "kind": "original",
+  "props": [
+   [
+    "parent",
+    "acts_on",
+    "child",
+    false
+   ]
+  ]
+ },
+ {
+  "id": "s144",
+  "kind": "original",
+  "props": [
+   [
+    "sand",
+    "located_in",
+    "desert",
+    false
+   ]
+  ]
+ },
+ {
+  "id": "s145",
+  "kind": "double",
+  "props": [
+   [
+    "voltage",
+    "causes",
+    "electric current",
+    false
+   ],
+   [
+    "electric current",
+    "causes",
+    "heat",
+    false
+   ]
+  ]
+ },
+ {
+  "id": "s146",
+  "kind": "negated",
+  "props": [
+   [
+    "sensor",
+    "measures",
+    "motion",
+    true
+   ]
+  ]
+ },
+ {
+  "id": "s147",
+  "kind": "original",
+  "props": [
+   [
+    "telescope",
+    "used_for",
+    "observation",
+    false
+   ]
+  ]
+ },
+ {
+  "id": "s148",
+  "kind": "double",
+  "props": [
+   [
+    "bed",
+    "used_for",
+    "sleep",
+    false
+   ],
+   [
+    "sleep",
+    "prevents",
+    "disease",
+    false
+   ]
+  ]
+ },
+ {
+  "id": "s149",
+  "kind": "reversed",
+  "props": [
+   [
+    "moon",
+    "exceeds",
+    "sun",
+    false
+   ]
+  ]
+ },
+ {
+  "id": "s150",
+  "kind": "double_negated",
+  "props": [
+   [
+    "sleep",
+    "prevents",
+    "disease",
+    false
+   ],
+   [
+    "disease",
+    "causes",
+    "death",
+    true
+   ]
+  ]
+ },
+ {
+  "id": "s151",
+  "kind": "double",
+  "props": [
+   [
+    "whale",
+    "exceeds",
+    "shark",
+    false
+   ],
+   [
+    "shark",
+    "acts_on",
+    "fish",
+    false
+   ]
+  ]
+ },
+ {
+  "id": "s152",
+  "kind": "original",
+  "props": [
+   [
+    "vibration",
+    "causes",
+    "damage",
+    false
+   ]
+  ]
+ },
+ {
+  "id": "s153",
+  "kind": "reversed",
+  "props": [
+   [
+    "water",
+    "requires",
+    "swimming",
+    false
+   ]
+  ]
+ },
+ {
+  "id": "s154",
+  "kind": "negated",
+  "props": [
+   [
+    "question",
+    "opposite_of",
+    "answer",
+    true
+   ]
+  ]
+ },
+ {
+  "id": "s155",
+  "kind": "original",
+  "props": [
+   [
+    "cooling",
+    "prevents",
+    "overheating",
+    false
+   ]
+  ]
+ },
+ {
+  "id": "s156",
+  "kind": "original",
+  "props": [
+   [
+    "scientist",
+    "produces",
+    "knowledge",
+    false
+   ]
+  ]
+ },
+ {
+  "id": "s157",
+  "kind": "original",
+  "props": [
+   [
+    "car",
+    "has_part",
+    "motor",
+    false
+   ]
+  ]
+ },
+ {
+  "id": "s158",
+  "kind": "reversed",
+  "props": [
+   [
+    "day",
+    "exceeds",
+    "year",
+    false
+   ]
+  ]
+ },
+ {
+  "id": "s159",
+  "kind": "double",
+  "props": [
+   [
+    "water",
+    "acts_on",
+    "fire",
+    false
+   ],
+   [
+    "fire",
+    "requires",
+    "oxygen",
+    false
+   ]
+  ]
+ },
+ {
+  "id": "s160",
+  "kind": "negated",
+  "props": [
+   [
+    "coat",
+    "prevents",
+    "cold",
+    true
+   ]
+  ]
+ },
+ {
+  "id": "s161",
+  "kind": "negated",
+  "props": [
+   [
+    "circuit",
+    "has_part",
+    "switch",
+    true
+   ]
+  ]
+ },
+ {
+  "id": "s162",
+  "kind": "double",
+  "props": [
+   [
+    "heart",
+    "located_in",
+    "human",
+    false
+   ],
+   [
+    "human",
+    "has_part",
+    "hand",
+    false
+   ]
+  ]
+ },
+ {
+  "id": "s163",
+  "kind": "reversed",
+  "props": [
+   [
+    "disease",
+    "prevents",
+    "sleep",
+    false
+   ]
+  ]
+ },
+ {
+  "id": "s164",
+  "kind": "negated",
+  "props": [
+   [
+    "shark",
+    "acts_on",
+    "fish",
+    true
+   ]
+  ]
+ },
+ {
+  "id": "s165",
+  "kind": "negated",
+  "props": [
+   [
+    "combustion",
+    "requires",
+    "fuel",
+    true
+   ]
+  ]
+ },
+ {
+  "id": "s166",
+  "kind": "original",
+  "props": [
+   [
+    "cooperation",
+    "opposite_of",
+    "competition",
+    false
+   ]
+  ]
+ },
+ {
+  "id": "s167",
+  "kind": "reversed",
+  "props": [
+   [
+    "patient",
+    "acts_on",
+    "doctor",
+    false
+   ]
+  ]
+ },
+ {
+  "id": "s168",
+  "kind": "double",
+  "props": [
+   [
+    "oil",
+    "prevents",
+    "friction",
+    false
+   ],
+   [
+    "friction",
+    "causes",
+    "wear",
+    false
+   ]
+  ]
+ },
+ {
+  "id": "s169",
+  "kind": "original",
+  "props": [
+   [
+    "black",
+    "opposite_of",
+    "white",
+    false
+   ]
+  ]
+ },
+ {
+  "id": "s170",
+  "kind": "original",
+  "props": [
+   [
+    "storm",
+    "causes",
+    "flood",
+    false
+   ]
+  ]
+ },
+ {
+  "id": "s171",
+  "kind": "original",
+  "props": [
+   [
+    "bridge",
+    "used_for",
+    "movement",
+    false
+   ]
+  ]
+ },
+ {
+  "id": "s172",
+  "kind": "reversed",
+  "props": [
+   [
+    "artifact",
+    "is_a",
+    "machine",
+    false
+   ]
+  ]
+ },
+ {
+  "id": "s173",
+  "kind": "negated",
+  "props": [
+   [
+    "eye",
+    "measures",
+    "brightness",
+    true
+   ]
+  ]
+ },
+ {
+  "id": "s174",
+  "kind": "original",
+  "props": [
+   [
+    "combustion",
+    "produces",
+    "energy",
+    false
+   ]
+  ]
+ },
+ {
+  "id": "s175",
+  "kind": "negated",
+  "props": [
+   [
+    "flood",
+    "causes",
+    "damage",
+    true
+   ]
+  ]
+ },
+ {
+  "id": "s176",
+  "kind": "double",
+  "props": [
+   [
+    "car",
+    "has_part",
+    "motor",
+    false
+   ],
+   [
+    "motor",
+    "has_part",
+    "rotor",
+    false
+   ]
+  ]
+ },
+ {
+  "id": "s177",
+  "kind": "reversed",
+  "props": [
+   [
+    "motion",
+    "prevents",
+    "wall",
+    false
+   ]
+  ]
+ },
+ {
+  "id": "s178",
+  "kind": "negated",
+  "props": [
+   [
+    "above",
+    "opposite_of",
+    "below",
+    true
+   ]
+  ]
+ },
+ {
+  "id": "s179",
+  "kind": "negated",
+  "props": [
+   [
+    "virus",
+    "acts_on",
+    "cell",
+    true
+   ]
+  ]
+ }
+]

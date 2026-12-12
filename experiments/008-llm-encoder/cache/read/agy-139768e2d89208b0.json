@@ -1,0 +1,264 @@
+{
+ "agent": "agy",
+ "model": "agy default",
+ "answer": {
+  "items": [
+   {
+    "id": "s020",
+    "propositions": [
+     {
+      "negated": false,
+      "relation": "produces",
+      "source": "bee",
+      "target": "sugar"
+     }
+    ]
+   },
+   {
+    "id": "s021",
+    "propositions": [
+     {
+      "negated": false,
+      "relation": "located_in",
+      "source": "brain",
+      "target": "human"
+     },
+     {
+      "negated": true,
+      "relation": "has_part",
+      "source": "human",
+      "target": "heart"
+     }
+    ]
+   },
+   {
+    "id": "s022",
+    "propositions": [
+     {
+      "negated": false,
+      "relation": "located_in",
+      "source": "school",
+      "target": "teacher"
+     }
+    ]
+   },
+   {
+    "id": "s023",
+    "propositions": [
+     {
+      "negated": false,
+      "relation": "causes",
+      "source": "pressure",
+      "target": "motion"
+     },
+     {
+      "negated": false,
+      "relation": "opposite_of",
+      "source": "motion",
+      "target": "rest"
+     }
+    ]
+   },
+   {
+    "id": "s024",
+    "propositions": [
+     {
+      "negated": false,
+      "relation": "opposite_of",
+      "source": "cause",
+      "target": "effect"
+     }
+    ]
+   },
+   {
+    "id": "s025",
+    "propositions": [
+     {
+      "negated": false,
+      "relation": "opposite_of",
+      "source": "cooperation",
+      "target": "competition"
+     },
+     {
+      "negated": false,
+      "relation": "causes",
+      "source": "competition",
+      "target": "efficiency"
+     }
+    ]
+   },
+   {
+    "id": "s026",
+    "propositions": [
+     {
+      "negated": false,
+      "relation": "causes",
+      "source": "heat",
+      "target": "expansion"
+     }
+    ]
+   },
+   {
+    "id": "s027",
+    "propositions": [
+     {
+      "negated": false,
+      "relation": "acts_on",
+      "source": "water",
+      "target": "fire"
+     },
+     {
+      "negated": true,
+      "relation": "causes",
+      "source": "fire",
+      "target": "smoke"
+     }
+    ]
+   },
+   {
+    "id": "s028",
+    "propositions": [
+     {
+      "negated": false,
+      "relation": "requires",
+      "source": "answer",
+      "target": "question"
+     }
+    ]
+   },
+   {
+    "id": "s029",
+    "propositions": [
+     {
+      "negated": false,
+      "relation": "used_for",
+      "source": "fuel",
+      "target": "combustion"
+     },
+     {
+      "negated": false,
+      "relation": "produces",
+      "source": "combustion",
+      "target": "energy"
+     }
+    ]
+   },
+   {
+    "id": "s030",
+    "propositions": [
+     {
+      "negated": true,
+      "relation": "is_a",
+      "source": "freezing",
+      "target": "physical process"
+     }
+    ]
+   },
+   {
+    "id": "s031",
+    "propositions": [
+     {
+      "negated": false,
+      "relation": "causes",
+      "source": "force",
+      "target": "motion"
+     },
+     {
+      "negated": false,
+      "relation": "opposite_of",
+      "source": "motion",
+      "target": "rest"
+     }
+    ]
+   },
+   {
+    "id": "s032",
+    "propositions": [
+     {
+      "negated": true,
+      "relation": "exceeds",
+      "source": "mountain",
+      "target": "tower"
+     }
+    ]
+   },
+   {
+    "id": "s033",
+    "propositions": [
+     {
+      "negated": false,
+      "relation": "requires",
+      "source": "fuel",
+      "target": "combustion engine"
+     }
+    ]
+   },
+   {
+    "id": "s034",
+    "propositions": [
+     {
+      "negated": false,
+      "relation": "acts_on",
+      "source": "acid",
+      "target": "metal"
+     }
+    ]
+   },
+   {
+    "id": "s035",
+    "propositions": [
+     {
+      "negated": false,
+      "relation": "has_part",
+      "source": "combustion engine",
+      "target": "valve"
+     }
+    ]
+   },
+   {
+    "id": "s036",
+    "propositions": [
+     {
+      "negated": false,
+      "relation": "produces",
+      "source": "artifact",
+      "target": "factory"
+     }
+    ]
+   },
+   {
+    "id": "s037",
+    "propositions": [
+     {
+      "negated": true,
+      "relation": "causes",
+      "source": "lie",
+      "target": "anger"
+     }
+    ]
+   },
+   {
+    "id": "s038",
+    "propositions": [
+     {
+      "negated": false,
+      "relation": "measures",
+      "source": "length",
+      "target": "ruler"
+     }
+    ]
+   },
+   {
+    "id": "s039",
+    "propositions": [
+     {
+      "negated": false,
+      "relation": "causes",
+      "source": "cooperation",
+      "target": "peace"
+     }
+    ]
+   }
+  ]
+ }
+}

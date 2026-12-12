@@ -1,0 +1,270 @@
+{
+ "agent": "agy",
+ "model": "agy default",
+ "answer": {
+  "items": [
+   {
+    "id": "s000",
+    "propositions": [
+     {
+      "negated": false,
+      "relation": "used_for",
+      "source": "drill",
+      "target": "making"
+     },
+     {
+      "negated": false,
+      "relation": "opposite_of",
+      "source": "making",
+      "target": "destruction"
+     }
+    ]
+   },
+   {
+    "id": "s001",
+    "propositions": [
+     {
+      "negated": false,
+      "relation": "opposite_of",
+      "source": "friend",
+      "target": "enemy"
+     }
+    ]
+   },
+   {
+    "id": "s002",
+    "propositions": [
+     {
+      "negated": false,
+      "relation": "located_in",
+      "source": "river",
+      "target": "salmon"
+     }
+    ]
+   },
+   {
+    "id": "s003",
+    "propositions": [
+     {
+      "negated": false,
+      "relation": "exceeds",
+      "source": "ocean",
+      "target": "lake"
+     }
+    ]
+   },
+   {
+    "id": "s004",
+    "propositions": [
+     {
+      "negated": false,
+      "relation": "requires",
+      "source": "energy",
+      "target": "life"
+     }
+    ]
+   },
+   {
+    "id": "s005",
+    "propositions": [
+     {
+      "negated": false,
+      "relation": "located_in",
+      "source": "server",
+      "target": "building"
+     }
+    ]
+   },
+   {
+    "id": "s006",
+    "propositions": [
+     {
+      "negated": false,
+      "relation": "exceeds",
+      "source": "city",
+      "target": "family"
+     }
+    ]
+   },
+   {
+    "id": "s007",
+    "propositions": [
+     {
+      "negated": false,
+      "relation": "causes",
+      "source": "vibration",
+      "target": "wear"
+     },
+     {
+      "negated": false,
+      "relation": "causes",
+      "source": "wear",
+      "target": "failure"
+     }
+    ]
+   },
+   {
+    "id": "s008",
+    "propositions": [
+     {
+      "negated": false,
+      "relation": "has_part",
+      "source": "house",
+      "target": "wall"
+     }
+    ]
+   },
+   {
+    "id": "s009",
+    "propositions": [
+     {
+      "negated": false,
+      "relation": "has_part",
+      "source": "rotor",
+      "target": "motor"
+     }
+    ]
+   },
+   {
+    "id": "s010",
+    "propositions": [
+     {
+      "negated": false,
+      "relation": "opposite_of",
+      "source": "day",
+      "target": "night"
+     }
+    ]
+   },
+   {
+    "id": "s011",
+    "propositions": [
+     {
+      "negated": false,
+      "relation": "causes",
+      "source": "fire",
+      "target": "heat"
+     },
+     {
+      "negated": false,
+      "relation": "opposite_of",
+      "source": "heat",
+      "target": "cold"
+     }
+    ]
+   },
+   {
+    "id": "s012",
+    "propositions": [
+     {
+      "negated": false,
+      "relation": "located_in",
+      "source": "brain",
+      "target": "human"
+     },
+     {
+      "negated": false,
+      "relation": "has_part",
+      "source": "human",
+      "target": "hand"
+     }
+    ]
+   },
+   {
+    "id": "s013",
+    "propositions": [
+     {
+      "negated": false,
+      "relation": "produces",
+      "source": "turbine",
+      "target": "rotation"
+     }
+    ]
+   },
+   {
+    "id": "s014",
+    "propositions": [
+     {
+      "negated": false,
+      "relation": "produces",
+      "source": "electric current",
+      "target": "heat"
+     },
+     {
+      "negated": false,
+      "relation": "causes",
+      "source": "heat",
+      "target": "melting"
+     }
+    ]
+   },
+   {
+    "id": "s015",
+    "propositions": [
+     {
+      "negated": true,
+      "relation": "is_a",
+      "source": "ant",
+      "target": "insect"
+     }
+    ]
+   },
+   {
+    "id": "s016",
+    "propositions": [
+     {
+      "negated": false,
+      "relation": "measures",
+      "source": "ear",
+      "target": "loudness"
+     }
+    ]
+   },
+   {
+    "id": "s017",
+    "propositions": [
+     {
+      "negated": false,
+      "relation": "located_in",
+      "source": "doctor",
+      "target": "hospital"
+     },
+     {
+      "negated": false,
+      "relation": "used_for",
+      "source": "hospital",
+      "target": "healing"
+     }
+    ]
+   },
+   {
+    "id": "s018",
+    "propositions": [
+     {
+      "negated": false,
+      "relation": "exceeds",
+      "source": "whale",
+      "target": "shark"
+     }
+    ]
+   },
+   {
+    "id": "s019",
+    "propositions": [
+     {
+      "negated": false,
+      "relation": "exceeds",
+      "source": "city",
+      "target": "family"
+     },
+     {
+      "negated": false,
+      "relation": "has_part",
+      "source": "family",
+      "target": "parent"
+     }
+    ]
+   }
+  ]
+ }
+}

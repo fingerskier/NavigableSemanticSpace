@@ -1,0 +1,246 @@
+{
+ "agent": "claude",
+ "model": "claude-fable-5-2",
+ "answer": {
+  "items": [
+   {
+    "id": "s100",
+    "propositions": [
+     {
+      "source": "scale",
+      "relation": "used_for",
+      "target": "measurement",
+      "negated": true
+     }
+    ]
+   },
+   {
+    "id": "s101",
+    "propositions": [
+     {
+      "source": "combustion",
+      "relation": "causes",
+      "target": "heat",
+      "negated": false
+     },
+     {
+      "source": "heat",
+      "relation": "causes",
+      "target": "evaporation",
+      "negated": false
+     }
+    ]
+   },
+   {
+    "id": "s102",
+    "propositions": [
+     {
+      "source": "car",
+      "relation": "has_part",
+      "target": "motor",
+      "negated": false
+     },
+     {
+      "source": "motor",
+      "relation": "produces",
+      "target": "heat",
+      "negated": false
+     }
+    ]
+   },
+   {
+    "id": "s103",
+    "propositions": [
+     {
+      "source": "animal",
+      "relation": "requires",
+      "target": "food",
+      "negated": false
+     }
+    ]
+   },
+   {
+    "id": "s104",
+    "propositions": [
+     {
+      "source": "combustion",
+      "relation": "requires",
+      "target": "oxygen",
+      "negated": false
+     }
+    ]
+   },
+   {
+    "id": "s105",
+    "propositions": [
+     {
+      "source": "life",
+      "relation": "opposite_of",
+      "target": "death",
+      "negated": false
+     }
+    ]
+   },
+   {
+    "id": "s106",
+    "propositions": [
+     {
+      "source": "clock",
+      "relation": "measures",
+      "target": "time",
+      "negated": true
+     }
+    ]
+   },
+   {
+    "id": "s107",
+    "propositions": [
+     {
+      "source": "motion",
+      "relation": "causes",
+      "target": "force",
+      "negated": false
+     }
+    ]
+   },
+   {
+    "id": "s108",
+    "propositions": [
+     {
+      "source": "sugar",
+      "relation": "produces",
+      "target": "photosynthesis",
+      "negated": false
+     }
+    ]
+   },
+   {
+    "id": "s109",
+    "propositions": [
+     {
+      "source": "screwdriver",
+      "relation": "is_a",
+      "target": "tool",
+      "negated": true
+     }
+    ]
+   },
+   {
+    "id": "s110",
+    "propositions": [
+     {
+      "source": "sun",
+      "relation": "is_a",
+      "target": "natural object",
+      "negated": false
+     }
+    ]
+   },
+   {
+    "id": "s111",
+    "propositions": [
+     {
+      "source": "vaccine",
+      "relation": "prevents",
+      "target": "infection",
+      "negated": false
+     }
+    ]
+   },
+   {
+    "id": "s112",
+    "propositions": [
+     {
+      "source": "bacterium",
+      "relation": "causes",
+      "target": "infection",
+      "negated": true
+     }
+    ]
+   },
+   {
+    "id": "s113",
+    "propositions": [
+     {
+      "source": "snake",
+      "relation": "acts_on",
+      "target": "eagle",
+      "negated": false
+     }
+    ]
+   },
+   {
+    "id": "s114",
+    "propositions": [
+     {
+      "source": "knife",
+      "relation": "used_for",
+      "target": "cutting",
+      "negated": false
+     }
+    ]
+   },
+   {
+    "id": "s115",
+    "propositions": [
+     {
+      "source": "fuel",
+      "relation": "used_for",
+      "target": "combustion",
+      "negated": false
+     },
+     {
+      "source": "combustion",
+      "relation": "causes",
+      "target": "heat",
+      "negated": true
+     }
+    ]
+   },
+   {
+    "id": "s116",
+    "propositions": [
+     {
+      "source": "wear",
+      "relation": "is_a",
+      "target": "state",
+      "negated": false
+     }
+    ]
+   },
+   {
+    "id": "s117",
+    "propositions": [
+     {
+      "source": "flying",
+      "relation": "requires",
+      "target": "air",
+      "negated": false
+     }
+    ]
+   },
+   {
+    "id": "s118",
+    "propositions": [
+     {
+      "source": "yeast",
+      "relation": "produces",
+      "target": "bread",
+      "negated": false
+     }
+    ]
+   },
+   {
+    "id": "s119",
+    "propositions": [
+     {
+      "source": "steel",
+      "relation": "exceeds",
+      "target": "wood",
+      "negated": false
+     }
+    ]
+   }
+  ]
+ }
+}

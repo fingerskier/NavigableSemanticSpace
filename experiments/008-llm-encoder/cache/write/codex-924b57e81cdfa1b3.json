@@ -1,0 +1,88 @@
+{
+ "agent": "codex",
+ "model": "gpt-6-astra",
+ "answer": {
+  "items": [
+   {
+    "id": "s040",
+    "sentence": "The truck surpasses the car, and the car has a door."
+   },
+   {
+    "id": "s041",
+    "sentence": "A gene contains a cell."
+   },
+   {
+    "id": "s042",
+    "sentence": "The truck does not surpass the car."
+   },
+   {
+    "id": "s043",
+    "sentence": "An electric motor needs an electric current, and that current generates heat."
+   },
+   {
+    "id": "s044",
+    "sentence": "The soldier takes no action against the enemy."
+   },
+   {
+    "id": "s045",
+    "sentence": "Heating is the opposite of cooling."
+   },
+   {
+    "id": "s046",
+    "sentence": "Sugar is a food."
+   },
+   {
+    "id": "s047",
+    "sentence": "A human has no heart."
+   },
+   {
+    "id": "s048",
+    "sentence": "A robot is a machine."
+   },
+   {
+    "id": "s049",
+    "sentence": "Trade is used for contracts."
+   },
+   {
+    "id": "s050",
+    "sentence": "War brings about migration."
+   },
+   {
+    "id": "s051",
+    "sentence": "Gold does not surpass iron."
+   },
+   {
+    "id": "s052",
+    "sentence": "The motor does not generate rotation."
+   },
+   {
+    "id": "s053",
+    "sentence": "The law does not keep chaos from occurring."
+   },
+   {
+    "id": "s054",
+    "sentence": "A market serves as a place for trade."
+   },
+   {
+    "id": "s055",
+    "sentence": "Overheating prevents a fuse."
+   },
+   {
+    "id": "s056",
+    "sentence": "Education is used for school."
+   },
+   {
+    "id": "s057",
+    "sentence": "Water acts upon fire."
+   },
+   {
+    "id": "s058",
+    "sentence": "The piston is not inside the combustion engine."
+   },
+   {
+    "id": "s059",
+    "sentence": "A factory is used to manufacture things, and manufacturing needs energy."
+   }
+  ]
+ }
+}

@@ -1,0 +1,88 @@
+{
+ "agent": "claude",
+ "model": "claude-fable-5-2",
+ "answer": {
+  "items": [
+   {
+    "id": "s160",
+    "sentence": "A coat doesn't keep out the cold."
+   },
+   {
+    "id": "s161",
+    "sentence": "A circuit doesn't have a switch."
+   },
+   {
+    "id": "s162",
+    "sentence": "The heart is found in the human, and the human has a hand."
+   },
+   {
+    "id": "s163",
+    "sentence": "Disease keeps you from sleeping."
+   },
+   {
+    "id": "s164",
+    "sentence": "Sharks don't act on fish."
+   },
+   {
+    "id": "s165",
+    "sentence": "Combustion doesn't need fuel."
+   },
+   {
+    "id": "s166",
+    "sentence": "Cooperation is the opposite of competition."
+   },
+   {
+    "id": "s167",
+    "sentence": "The patient acts on the doctor."
+   },
+   {
+    "id": "s168",
+    "sentence": "Oil prevents friction, and friction causes wear."
+   },
+   {
+    "id": "s169",
+    "sentence": "Black is the opposite of white."
+   },
+   {
+    "id": "s170",
+    "sentence": "Storms cause floods."
+   },
+   {
+    "id": "s171",
+    "sentence": "A bridge is used for movement."
+   },
+   {
+    "id": "s172",
+    "sentence": "An artifact is a kind of machine."
+   },
+   {
+    "id": "s173",
+    "sentence": "The eye doesn't measure brightness."
+   },
+   {
+    "id": "s174",
+    "sentence": "Combustion produces energy."
+   },
+   {
+    "id": "s175",
+    "sentence": "Floods don't cause damage."
+   },
+   {
+    "id": "s176",
+    "sentence": "A car has a motor, and the motor has a rotor."
+   },
+   {
+    "id": "s177",
+    "sentence": "Motion prevents walls."
+   },
+   {
+    "id": "s178",
+    "sentence": "Above is not the opposite of below."
+   },
+   {
+    "id": "s179",
+    "sentence": "Viruses don't act on cells."
+   }
+  ]
+ }
+}

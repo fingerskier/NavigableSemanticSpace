@@ -1,0 +1,264 @@
+{
+ "agent": "agy",
+ "model": "agy default",
+ "answer": {
+  "items": [
+   {
+    "id": "s060",
+    "propositions": [
+     {
+      "negated": false,
+      "relation": "causes",
+      "source": "damage",
+      "target": "erosion"
+     }
+    ]
+   },
+   {
+    "id": "s061",
+    "propositions": [
+     {
+      "negated": false,
+      "relation": "measures",
+      "source": "scale",
+      "target": "mass"
+     }
+    ]
+   },
+   {
+    "id": "s062",
+    "propositions": [
+     {
+      "negated": false,
+      "relation": "measures",
+      "source": "thermometer",
+      "target": "temperature"
+     }
+    ]
+   },
+   {
+    "id": "s063",
+    "propositions": [
+     {
+      "negated": false,
+      "relation": "is_a",
+      "source": "school",
+      "target": "building"
+     }
+    ]
+   },
+   {
+    "id": "s064",
+    "propositions": [
+     {
+      "negated": false,
+      "relation": "has_part",
+      "source": "book",
+      "target": "sentence"
+     },
+     {
+      "negated": true,
+      "relation": "has_part",
+      "source": "sentence",
+      "target": "word"
+     }
+    ]
+   },
+   {
+    "id": "s065",
+    "propositions": [
+     {
+      "negated": true,
+      "relation": "used_for",
+      "source": "map",
+      "target": "direction"
+     }
+    ]
+   },
+   {
+    "id": "s066",
+    "propositions": [
+     {
+      "negated": false,
+      "relation": "prevents",
+      "source": "cooling",
+      "target": "overheating"
+     },
+     {
+      "negated": false,
+      "relation": "causes",
+      "source": "overheating",
+      "target": "damage"
+     }
+    ]
+   },
+   {
+    "id": "s067",
+    "propositions": [
+     {
+      "negated": false,
+      "relation": "exceeds",
+      "source": "horse",
+      "target": "dog"
+     }
+    ]
+   },
+   {
+    "id": "s068",
+    "propositions": [
+     {
+      "negated": false,
+      "relation": "causes",
+      "source": "cooperation",
+      "target": "peace"
+     },
+     {
+      "negated": false,
+      "relation": "prevents",
+      "source": "peace",
+      "target": "death"
+     }
+    ]
+   },
+   {
+    "id": "s069",
+    "propositions": [
+     {
+      "negated": false,
+      "relation": "acts_on",
+      "source": "teacher",
+      "target": "student"
+     }
+    ]
+   },
+   {
+    "id": "s070",
+    "propositions": [
+     {
+      "negated": false,
+      "relation": "causes",
+      "source": "fire",
+      "target": "heat"
+     },
+     {
+      "negated": true,
+      "relation": "causes",
+      "source": "heat",
+      "target": "melting"
+     }
+    ]
+   },
+   {
+    "id": "s071",
+    "propositions": [
+     {
+      "negated": false,
+      "relation": "prevents",
+      "source": "justice",
+      "target": "war"
+     },
+     {
+      "negated": false,
+      "relation": "causes",
+      "source": "war",
+      "target": "poverty"
+     }
+    ]
+   },
+   {
+    "id": "s072",
+    "propositions": [
+     {
+      "negated": true,
+      "relation": "prevents",
+      "source": "skin",
+      "target": "infection"
+     }
+    ]
+   },
+   {
+    "id": "s073",
+    "propositions": [
+     {
+      "negated": false,
+      "relation": "used_for",
+      "source": "repair",
+      "target": "wrench"
+     }
+    ]
+   },
+   {
+    "id": "s074",
+    "propositions": [
+     {
+      "negated": false,
+      "relation": "prevents",
+      "source": "lubrication",
+      "target": "wear"
+     }
+    ]
+   },
+   {
+    "id": "s075",
+    "propositions": [
+     {
+      "negated": false,
+      "relation": "prevents",
+      "source": "dam",
+      "target": "flood"
+     },
+     {
+      "negated": true,
+      "relation": "causes",
+      "source": "flood",
+      "target": "damage"
+     }
+    ]
+   },
+   {
+    "id": "s076",
+    "propositions": [
+     {
+      "negated": false,
+      "relation": "has_part",
+      "source": "house",
+      "target": "window"
+     }
+    ]
+   },
+   {
+    "id": "s077",
+    "propositions": [
+     {
+      "negated": false,
+      "relation": "opposite_of",
+      "source": "problem",
+      "target": "solution"
+     }
+    ]
+   },
+   {
+    "id": "s078",
+    "propositions": [
+     {
+      "negated": false,
+      "relation": "requires",
+      "source": "trade",
+      "target": "money"
+     }
+    ]
+   },
+   {
+    "id": "s079",
+    "propositions": [
+     {
+      "negated": false,
+      "relation": "has_part",
+      "source": "cell",
+      "target": "protein"
+     }
+    ]
+   }
+  ]
+ }
+}

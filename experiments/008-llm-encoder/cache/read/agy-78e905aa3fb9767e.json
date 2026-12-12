@@ -1,0 +1,246 @@
+{
+ "agent": "agy",
+ "model": "agy default",
+ "answer": {
+  "items": [
+   {
+    "id": "s160",
+    "propositions": [
+     {
+      "negated": true,
+      "relation": "prevents",
+      "source": "coat",
+      "target": "cold"
+     }
+    ]
+   },
+   {
+    "id": "s161",
+    "propositions": [
+     {
+      "negated": true,
+      "relation": "has_part",
+      "source": "circuit",
+      "target": "switch"
+     }
+    ]
+   },
+   {
+    "id": "s162",
+    "propositions": [
+     {
+      "negated": false,
+      "relation": "located_in",
+      "source": "heart",
+      "target": "human"
+     },
+     {
+      "negated": false,
+      "relation": "has_part",
+      "source": "human",
+      "target": "hand"
+     }
+    ]
+   },
+   {
+    "id": "s163",
+    "propositions": [
+     {
+      "negated": false,
+      "relation": "prevents",
+      "source": "disease",
+      "target": "sleep"
+     }
+    ]
+   },
+   {
+    "id": "s164",
+    "propositions": [
+     {
+      "negated": true,
+      "relation": "acts_on",
+      "source": "shark",
+      "target": "fish"
+     }
+    ]
+   },
+   {
+    "id": "s165",
+    "propositions": [
+     {
+      "negated": true,
+      "relation": "requires",
+      "source": "combustion",
+      "target": "fuel"
+     }
+    ]
+   },
+   {
+    "id": "s166",
+    "propositions": [
+     {
+      "negated": false,
+      "relation": "opposite_of",
+      "source": "cooperation",
+      "target": "competition"
+     }
+    ]
+   },
+   {
+    "id": "s167",
+    "propositions": [
+     {
+      "negated": false,
+      "relation": "acts_on",
+      "source": "patient",
+      "target": "doctor"
+     }
+    ]
+   },
+   {
+    "id": "s168",
+    "propositions": [
+     {
+      "negated": false,
+      "relation": "prevents",
+      "source": "oil",
+      "target": "friction"
+     },
+     {
+      "negated": false,
+      "relation": "causes",
+      "source": "friction",
+      "target": "wear"
+     }
+    ]
+   },
+   {
+    "id": "s169",
+    "propositions": [
+     {
+      "negated": false,
+      "relation": "opposite_of",
+      "source": "black",
+      "target": "white"
+     }
+    ]
+   },
+   {
+    "id": "s170",
+    "propositions": [
+     {
+      "negated": false,
+      "relation": "causes",
+      "source": "storm",
+      "target": "flood"
+     }
+    ]
+   },
+   {
+    "id": "s171",
+    "propositions": [
+     {
+      "negated": false,
+      "relation": "used_for",
+      "source": "bridge",
+      "target": "movement"
+     }
+    ]
+   },
+   {
+    "id": "s172",
+    "propositions": [
+     {
+      "negated": false,
+      "relation": "is_a",
+      "source": "artifact",
+      "target": "machine"
+     }
+    ]
+   },
+   {
+    "id": "s173",
+    "propositions": [
+     {
+      "negated": true,
+      "relation": "measures",
+      "source": "eye",
+      "target": "brightness"
+     }
+    ]
+   },
+   {
+    "id": "s174",
+    "propositions": [
+     {
+      "negated": false,
+      "relation": "produces",
+      "source": "combustion",
+      "target": "energy"
+     }
+    ]
+   },
+   {
+    "id": "s175",
+    "propositions": [
+     {
+      "negated": true,
+      "relation": "causes",
+      "source": "flood",
+      "target": "damage"
+     }
+    ]
+   },
+   {
+    "id": "s176",
+    "propositions": [
+     {
+      "negated": false,
+      "relation": "has_part",
+      "source": "car",
+      "target": "motor"
+     },
+     {
+      "negated": false,
+      "relation": "has_part",
+      "source": "motor",
+      "target": "rotor"
+     }
+    ]
+   },
+   {
+    "id": "s177",
+    "propositions": [
+     {
+      "negated": false,
+      "relation": "prevents",
+      "source": "motion",
+      "target": "wall"
+     }
+    ]
+   },
+   {
+    "id": "s178",
+    "propositions": [
+     {
+      "negated": true,
+      "relation": "opposite_of",
+      "source": "above",
+      "target": "below"
+     }
+    ]
+   },
+   {
+    "id": "s179",
+    "propositions": [
+     {
+      "negated": true,
+      "relation": "acts_on",
+      "source": "virus",
+      "target": "cell"
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,88 @@
+{
+ "agent": "claude",
+ "model": "claude-fable-5-2",
+ "answer": {
+  "items": [
+   {
+    "id": "s140",
+    "sentence": "Knowledge produces teachers."
+   },
+   {
+    "id": "s141",
+    "sentence": "The law acts on the judge."
+   },
+   {
+    "id": "s142",
+    "sentence": "Pressure measures the sensor."
+   },
+   {
+    "id": "s143",
+    "sentence": "A parent acts on their child."
+   },
+   {
+    "id": "s144",
+    "sentence": "Sand is found in the desert."
+   },
+   {
+    "id": "s145",
+    "sentence": "Voltage gives rise to an electric current, which in turn generates heat."
+   },
+   {
+    "id": "s146",
+    "sentence": "A sensor does not measure motion."
+   },
+   {
+    "id": "s147",
+    "sentence": "A telescope is used for observation."
+   },
+   {
+    "id": "s148",
+    "sentence": "A bed is used for sleep, and sleep prevents disease."
+   },
+   {
+    "id": "s149",
+    "sentence": "The moon exceeds the sun."
+   },
+   {
+    "id": "s150",
+    "sentence": "Sleep prevents disease, and disease does not cause death."
+   },
+   {
+    "id": "s151",
+    "sentence": "A whale exceeds a shark, and a shark acts on fish."
+   },
+   {
+    "id": "s152",
+    "sentence": "Vibration causes damage."
+   },
+   {
+    "id": "s153",
+    "sentence": "Water requires swimming."
+   },
+   {
+    "id": "s154",
+    "sentence": "A question is not the opposite of an answer."
+   },
+   {
+    "id": "s155",
+    "sentence": "Cooling prevents overheating."
+   },
+   {
+    "id": "s156",
+    "sentence": "Scientists produce knowledge."
+   },
+   {
+    "id": "s157",
+    "sentence": "A car has a motor."
+   },
+   {
+    "id": "s158",
+    "sentence": "A day exceeds a year."
+   },
+   {
+    "id": "s159",
+    "sentence": "Water acts on fire, and fire needs oxygen."
+   }
+  ]
+ }
+}

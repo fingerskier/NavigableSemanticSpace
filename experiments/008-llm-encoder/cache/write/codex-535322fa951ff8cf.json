@@ -1,0 +1,88 @@
+{
+ "agent": "codex",
+ "model": "gpt-6-astra",
+ "answer": {
+  "items": [
+   {
+    "id": "s020",
+    "sentence": "Bees make sugar."
+   },
+   {
+    "id": "s021",
+    "sentence": "The brain is inside a human, and a human has no heart."
+   },
+   {
+    "id": "s022",
+    "sentence": "The school is inside the teacher."
+   },
+   {
+    "id": "s023",
+    "sentence": "Pressure brings about motion, which is the opposite of rest."
+   },
+   {
+    "id": "s024",
+    "sentence": "Cause is the opposite of effect."
+   },
+   {
+    "id": "s025",
+    "sentence": "Cooperation is the opposite of competition, and competition brings about efficiency."
+   },
+   {
+    "id": "s026",
+    "sentence": "Heat brings about expansion."
+   },
+   {
+    "id": "s027",
+    "sentence": "Water acts on fire, and fire does not cause smoke."
+   },
+   {
+    "id": "s028",
+    "sentence": "An answer needs a question."
+   },
+   {
+    "id": "s029",
+    "sentence": "Fuel is used in combustion, which generates energy."
+   },
+   {
+    "id": "s030",
+    "sentence": "Freezing is not a physical process."
+   },
+   {
+    "id": "s031",
+    "sentence": "Force brings about motion, which is the opposite of rest."
+   },
+   {
+    "id": "s032",
+    "sentence": "A mountain does not surpass a tower."
+   },
+   {
+    "id": "s033",
+    "sentence": "Fuel needs a combustion engine."
+   },
+   {
+    "id": "s034",
+    "sentence": "Acid acts on metal."
+   },
+   {
+    "id": "s035",
+    "sentence": "A combustion engine includes a valve."
+   },
+   {
+    "id": "s036",
+    "sentence": "An artifact produces a factory."
+   },
+   {
+    "id": "s037",
+    "sentence": "A lie does not bring about anger."
+   },
+   {
+    "id": "s038",
+    "sentence": "Length measures a ruler."
+   },
+   {
+    "id": "s039",
+    "sentence": "Cooperation brings about peace."
+   }
+  ]
+ }
+}

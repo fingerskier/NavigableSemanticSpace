@@ -1,0 +1,88 @@
+{
+ "agent": "claude",
+ "model": "claude-fable-5-2",
+ "answer": {
+  "items": [
+   {
+    "id": "s120",
+    "sentence": "A physical object is a kind of body part."
+   },
+   {
+    "id": "s121",
+    "sentence": "Genes are found inside the cell, and the cell contains proteins."
+   },
+   {
+    "id": "s122",
+    "sentence": "Liquid is a type of fuel."
+   },
+   {
+    "id": "s123",
+    "sentence": "Health is the opposite of disease."
+   },
+   {
+    "id": "s124",
+    "sentence": "A motor doesn't have a coil."
+   },
+   {
+    "id": "s125",
+    "sentence": "Lubrication prevents friction, and friction does not cause heat."
+   },
+   {
+    "id": "s126",
+    "sentence": "Trees are not found in forests."
+   },
+   {
+    "id": "s127",
+    "sentence": "A motor has a bearing."
+   },
+   {
+    "id": "s128",
+    "sentence": "Penguins live on the ice."
+   },
+   {
+    "id": "s129",
+    "sentence": "Education prevents poverty, which in turn causes hunger."
+   },
+   {
+    "id": "s130",
+    "sentence": "The rotor sits inside the motor."
+   },
+   {
+    "id": "s131",
+    "sentence": "Safety prevents accidents."
+   },
+   {
+    "id": "s132",
+    "sentence": "A car has a motor, and that motor has a coil."
+   },
+   {
+    "id": "s133",
+    "sentence": "A recipe is used for cooking."
+   },
+   {
+    "id": "s134",
+    "sentence": "Plants do not produce oxygen."
+   },
+   {
+    "id": "s135",
+    "sentence": "Repair prevents failure."
+   },
+   {
+    "id": "s136",
+    "sentence": "Learning requires memory."
+   },
+   {
+    "id": "s137",
+    "sentence": "The rotor is located in the motor, but the motor does not produce rotation."
+   },
+   {
+    "id": "s138",
+    "sentence": "Oil prevents friction."
+   },
+   {
+    "id": "s139",
+    "sentence": "Letters are not used for communication."
+   }
+  ]
+ }
+}

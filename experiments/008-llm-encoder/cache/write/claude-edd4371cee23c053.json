@@ -1,0 +1,88 @@
+{
+ "agent": "claude",
+ "model": "claude-fable-5-2",
+ "answer": {
+  "items": [
+   {
+    "id": "s100",
+    "sentence": "A scale isn't used for measurement."
+   },
+   {
+    "id": "s101",
+    "sentence": "Combustion gives off heat, and that heat in turn causes evaporation."
+   },
+   {
+    "id": "s102",
+    "sentence": "A car has a motor, and the motor generates heat."
+   },
+   {
+    "id": "s103",
+    "sentence": "Animals need food."
+   },
+   {
+    "id": "s104",
+    "sentence": "Combustion needs oxygen."
+   },
+   {
+    "id": "s105",
+    "sentence": "Life is the opposite of death."
+   },
+   {
+    "id": "s106",
+    "sentence": "A clock does not measure time."
+   },
+   {
+    "id": "s107",
+    "sentence": "Motion gives rise to force."
+   },
+   {
+    "id": "s108",
+    "sentence": "Sugar produces photosynthesis."
+   },
+   {
+    "id": "s109",
+    "sentence": "A screwdriver is not a tool."
+   },
+   {
+    "id": "s110",
+    "sentence": "The sun is a natural object."
+   },
+   {
+    "id": "s111",
+    "sentence": "A vaccine prevents infection."
+   },
+   {
+    "id": "s112",
+    "sentence": "Bacteria don't cause infection."
+   },
+   {
+    "id": "s113",
+    "sentence": "The snake acts on the eagle."
+   },
+   {
+    "id": "s114",
+    "sentence": "A knife is used for cutting."
+   },
+   {
+    "id": "s115",
+    "sentence": "Fuel is used for combustion, but combustion doesn't cause heat."
+   },
+   {
+    "id": "s116",
+    "sentence": "Wear is a kind of state."
+   },
+   {
+    "id": "s117",
+    "sentence": "Flying requires air."
+   },
+   {
+    "id": "s118",
+    "sentence": "Yeast produces bread."
+   },
+   {
+    "id": "s119",
+    "sentence": "Steel exceeds wood."
+   }
+  ]
+ }
+}

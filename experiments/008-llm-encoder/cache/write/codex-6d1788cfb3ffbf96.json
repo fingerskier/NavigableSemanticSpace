@@ -1,0 +1,88 @@
+{
+ "agent": "codex",
+ "model": "gpt-6-astra",
+ "answer": {
+  "items": [
+   {
+    "id": "s120",
+    "sentence": "A physical object is a type of body part."
+   },
+   {
+    "id": "s121",
+    "sentence": "A gene is inside a cell, and the cell contains a protein."
+   },
+   {
+    "id": "s122",
+    "sentence": "A liquid is a type of fuel."
+   },
+   {
+    "id": "s123",
+    "sentence": "Health is the opposite of disease."
+   },
+   {
+    "id": "s124",
+    "sentence": "The motor has no coil."
+   },
+   {
+    "id": "s125",
+    "sentence": "Lubrication prevents friction, and friction does not generate heat."
+   },
+   {
+    "id": "s126",
+    "sentence": "The tree is not in the forest."
+   },
+   {
+    "id": "s127",
+    "sentence": "The motor includes a bearing."
+   },
+   {
+    "id": "s128",
+    "sentence": "The penguin is in the ice."
+   },
+   {
+    "id": "s129",
+    "sentence": "Education prevents poverty, and poverty leads to hunger."
+   },
+   {
+    "id": "s130",
+    "sentence": "The rotor is inside the motor."
+   },
+   {
+    "id": "s131",
+    "sentence": "Safety keeps accidents from happening."
+   },
+   {
+    "id": "s132",
+    "sentence": "The car has a motor, and the motor contains a coil."
+   },
+   {
+    "id": "s133",
+    "sentence": "A recipe is used to cook."
+   },
+   {
+    "id": "s134",
+    "sentence": "The plant does not produce oxygen."
+   },
+   {
+    "id": "s135",
+    "sentence": "Repair keeps failure from occurring."
+   },
+   {
+    "id": "s136",
+    "sentence": "Learning depends on memory."
+   },
+   {
+    "id": "s137",
+    "sentence": "The rotor is inside the motor, and the motor does not generate rotation."
+   },
+   {
+    "id": "s138",
+    "sentence": "Oil prevents friction."
+   },
+   {
+    "id": "s139",
+    "sentence": "A letter is not used to communicate."
+   }
+  ]
+ }
+}

@@ -1,0 +1,246 @@
+{
+ "agent": "agy",
+ "model": "agy default",
+ "answer": {
+  "items": [
+   {
+    "id": "s040",
+    "propositions": [
+     {
+      "negated": false,
+      "relation": "exceeds",
+      "source": "truck",
+      "target": "car"
+     },
+     {
+      "negated": false,
+      "relation": "has_part",
+      "source": "car",
+      "target": "door"
+     }
+    ]
+   },
+   {
+    "id": "s041",
+    "propositions": [
+     {
+      "negated": false,
+      "relation": "has_part",
+      "source": "gene",
+      "target": "cell"
+     }
+    ]
+   },
+   {
+    "id": "s042",
+    "propositions": [
+     {
+      "negated": true,
+      "relation": "exceeds",
+      "source": "truck",
+      "target": "car"
+     }
+    ]
+   },
+   {
+    "id": "s043",
+    "propositions": [
+     {
+      "negated": false,
+      "relation": "requires",
+      "source": "electric motor",
+      "target": "electric current"
+     },
+     {
+      "negated": false,
+      "relation": "produces",
+      "source": "electric current",
+      "target": "heat"
+     }
+    ]
+   },
+   {
+    "id": "s044",
+    "propositions": [
+     {
+      "negated": true,
+      "relation": "acts_on",
+      "source": "soldier",
+      "target": "enemy"
+     }
+    ]
+   },
+   {
+    "id": "s045",
+    "propositions": [
+     {
+      "negated": false,
+      "relation": "opposite_of",
+      "source": "heating",
+      "target": "cooling"
+     }
+    ]
+   },
+   {
+    "id": "s046",
+    "propositions": [
+     {
+      "negated": false,
+      "relation": "is_a",
+      "source": "sugar",
+      "target": "food"
+     }
+    ]
+   },
+   {
+    "id": "s047",
+    "propositions": [
+     {
+      "negated": true,
+      "relation": "has_part",
+      "source": "human",
+      "target": "heart"
+     }
+    ]
+   },
+   {
+    "id": "s048",
+    "propositions": [
+     {
+      "negated": false,
+      "relation": "is_a",
+      "source": "robot",
+      "target": "machine"
+     }
+    ]
+   },
+   {
+    "id": "s049",
+    "propositions": [
+     {
+      "negated": false,
+      "relation": "used_for",
+      "source": "trade",
+      "target": "contract"
+     }
+    ]
+   },
+   {
+    "id": "s050",
+    "propositions": [
+     {
+      "negated": false,
+      "relation": "causes",
+      "source": "war",
+      "target": "migration"
+     }
+    ]
+   },
+   {
+    "id": "s051",
+    "propositions": [
+     {
+      "negated": true,
+      "relation": "exceeds",
+      "source": "gold",
+      "target": "iron"
+     }
+    ]
+   },
+   {
+    "id": "s052",
+    "propositions": [
+     {
+      "negated": true,
+      "relation": "produces",
+      "source": "motor",
+      "target": "rotation"
+     }
+    ]
+   },
+   {
+    "id": "s053",
+    "propositions": [
+     {
+      "negated": true,
+      "relation": "prevents",
+      "source": "law",
+      "target": "chaos"
+     }
+    ]
+   },
+   {
+    "id": "s054",
+    "propositions": [
+     {
+      "negated": false,
+      "relation": "used_for",
+      "source": "market",
+      "target": "trade"
+     }
+    ]
+   },
+   {
+    "id": "s055",
+    "propositions": [
+     {
+      "negated": false,
+      "relation": "prevents",
+      "source": "overheating",
+      "target": "fuse"
+     }
+    ]
+   },
+   {
+    "id": "s056",
+    "propositions": [
+     {
+      "negated": false,
+      "relation": "used_for",
+      "source": "education",
+      "target": "school"
+     }
+    ]
+   },
+   {
+    "id": "s057",
+    "propositions": [
+     {
+      "negated": false,
+      "relation": "acts_on",
+      "source": "water",
+      "target": "fire"
+     }
+    ]
+   },
+   {
+    "id": "s058",
+    "propositions": [
+     {
+      "negated": true,
+      "relation": "located_in",
+      "source": "piston",
+      "target": "combustion engine"
+     }
+    ]
+   },
+   {
+    "id": "s059",
+    "propositions": [
+     {
+      "negated": false,
+      "relation": "used_for",
+      "source": "factory",
+      "target": "manufacturing"
+     },
+     {
+      "negated": false,
+      "relation": "requires",
+      "source": "manufacturing",
+      "target": "energy"
+     }
+    ]
+   }
+  ]
+ }
+}

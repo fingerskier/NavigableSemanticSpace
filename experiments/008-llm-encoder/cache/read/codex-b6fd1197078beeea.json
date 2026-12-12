@@ -1,0 +1,258 @@
+{
+ "agent": "codex",
+ "model": "gpt-6-astra",
+ "answer": {
+  "items": [
+   {
+    "id": "s140",
+    "propositions": [
+     {
+      "source": "knowledge",
+      "relation": "produces",
+      "target": "teacher",
+      "negated": false
+     }
+    ]
+   },
+   {
+    "id": "s141",
+    "propositions": [
+     {
+      "source": "law",
+      "relation": "acts_on",
+      "target": "judge",
+      "negated": false
+     }
+    ]
+   },
+   {
+    "id": "s142",
+    "propositions": [
+     {
+      "source": "pressure",
+      "relation": "measures",
+      "target": "sensor",
+      "negated": false
+     }
+    ]
+   },
+   {
+    "id": "s143",
+    "propositions": [
+     {
+      "source": "parent",
+      "relation": "acts_on",
+      "target": "child",
+      "negated": false
+     }
+    ]
+   },
+   {
+    "id": "s144",
+    "propositions": [
+     {
+      "source": "sand",
+      "relation": "located_in",
+      "target": "desert",
+      "negated": false
+     }
+    ]
+   },
+   {
+    "id": "s145",
+    "propositions": [
+     {
+      "source": "voltage",
+      "relation": "causes",
+      "target": "electric current",
+      "negated": false
+     },
+     {
+      "source": "electric current",
+      "relation": "produces",
+      "target": "heat",
+      "negated": false
+     }
+    ]
+   },
+   {
+    "id": "s146",
+    "propositions": [
+     {
+      "source": "sensor",
+      "relation": "measures",
+      "target": "motion",
+      "negated": true
+     }
+    ]
+   },
+   {
+    "id": "s147",
+    "propositions": [
+     {
+      "source": "telescope",
+      "relation": "used_for",
+      "target": "observation",
+      "negated": false
+     }
+    ]
+   },
+   {
+    "id": "s148",
+    "propositions": [
+     {
+      "source": "bed",
+      "relation": "used_for",
+      "target": "sleep",
+      "negated": false
+     },
+     {
+      "source": "sleep",
+      "relation": "prevents",
+      "target": "disease",
+      "negated": false
+     }
+    ]
+   },
+   {
+    "id": "s149",
+    "propositions": [
+     {
+      "source": "moon",
+      "relation": "exceeds",
+      "target": "sun",
+      "negated": false
+     }
+    ]
+   },
+   {
+    "id": "s150",
+    "propositions": [
+     {
+      "source": "sleep",
+      "relation": "prevents",
+      "target": "disease",
+      "negated": false
+     },
+     {
+      "source": "disease",
+      "relation": "causes",
+      "target": "death",
+      "negated": true
+     }
+    ]
+   },
+   {
+    "id": "s151",
+    "propositions": [
+     {
+      "source": "whale",
+      "relation": "exceeds",
+      "target": "shark",
+      "negated": false
+     },
+     {
+      "source": "shark",
+      "relation": "acts_on",
+      "target": "fish",
+      "negated": false
+     }
+    ]
+   },
+   {
+    "id": "s152",
+    "propositions": [
+     {
+      "source": "vibration",
+      "relation": "causes",
+      "target": "damage",
+      "negated": false
+     }
+    ]
+   },
+   {
+    "id": "s153",
+    "propositions": [
+     {
+      "source": "water",
+      "relation": "requires",
+      "target": "swimming",
+      "negated": false
+     }
+    ]
+   },
+   {
+    "id": "s154",
+    "propositions": [
+     {
+      "source": "question",
+      "relation": "opposite_of",
+      "target": "answer",
+      "negated": true
+     }
+    ]
+   },
+   {
+    "id": "s155",
+    "propositions": [
+     {
+      "source": "cooling",
+      "relation": "prevents",
+      "target": "overheating",
+      "negated": false
+     }
+    ]
+   },
+   {
+    "id": "s156",
+    "propositions": [
+     {
+      "source": "scientist",
+      "relation": "produces",
+      "target": "knowledge",
+      "negated": false
+     }
+    ]
+   },
+   {
+    "id": "s157",
+    "propositions": [
+     {
+      "source": "car",
+      "relation": "has_part",
+      "target": "motor",
+      "negated": false
+     }
+    ]
+   },
+   {
+    "id": "s158",
+    "propositions": [
+     {
+      "source": "day",
+      "relation": "exceeds",
+      "target": "year",
+      "negated": false
+     }
+    ]
+   },
+   {
+    "id": "s159",
+    "propositions": [
+     {
+      "source": "water",
+      "relation": "acts_on",
+      "target": "fire",
+      "negated": false
+     },
+     {
+      "source": "fire",
+      "relation": "requires",
+      "target": "oxygen",
+      "negated": false
+     }
+    ]
+   }
+  ]
+ }
+}

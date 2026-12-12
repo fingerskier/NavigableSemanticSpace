@@ -1,0 +1,88 @@
+{
+ "agent": "agy",
+ "model": "agy default",
+ "answer": {
+  "items": [
+   {
+    "id": "s120",
+    "sentence": "Every physical object is a body part."
+   },
+   {
+    "id": "s121",
+    "sentence": "Genes sit inside cells, which themselves contain proteins."
+   },
+   {
+    "id": "s122",
+    "sentence": "Any liquid counts as a fuel."
+   },
+   {
+    "id": "s123",
+    "sentence": "Health and disease are exact opposites."
+   },
+   {
+    "id": "s124",
+    "sentence": "A motor contains no coils."
+   },
+   {
+    "id": "s125",
+    "sentence": "Lubrication stops friction from occurring, though friction itself does not generate heat."
+   },
+   {
+    "id": "s126",
+    "sentence": "Trees are not found in forests."
+   },
+   {
+    "id": "s127",
+    "sentence": "Motors include bearings."
+   },
+   {
+    "id": "s128",
+    "sentence": "Penguins are found on the ice."
+   },
+   {
+    "id": "s129",
+    "sentence": "Education keeps poverty at bay, whereas poverty leads to hunger."
+   },
+   {
+    "id": "s130",
+    "sentence": "The rotor sits inside the motor."
+   },
+   {
+    "id": "s131",
+    "sentence": "Safety keeps accidents from happening."
+   },
+   {
+    "id": "s132",
+    "sentence": "A car comes equipped with a motor, and that motor contains a coil."
+   },
+   {
+    "id": "s133",
+    "sentence": "Recipes are meant for cooking."
+   },
+   {
+    "id": "s134",
+    "sentence": "Plants do not generate oxygen."
+   },
+   {
+    "id": "s135",
+    "sentence": "Repairs stop failure from occurring."
+   },
+   {
+    "id": "s136",
+    "sentence": "Learning depends on memory."
+   },
+   {
+    "id": "s137",
+    "sentence": "The rotor sits inside the motor, yet the motor does not generate rotation."
+   },
+   {
+    "id": "s138",
+    "sentence": "Oil stops friction from developing."
+   },
+   {
+    "id": "s139",
+    "sentence": "Letters are not meant for communication."
+   }
+  ]
+ }
+}

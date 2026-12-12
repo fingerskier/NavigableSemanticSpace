@@ -1,0 +1,88 @@
+{
+ "agent": "claude",
+ "model": "claude-fable-5-2",
+ "answer": {
+  "items": [
+   {
+    "id": "s040",
+    "sentence": "A truck exceeds a car, and a car has a door."
+   },
+   {
+    "id": "s041",
+    "sentence": "A gene has a cell as one of its parts."
+   },
+   {
+    "id": "s042",
+    "sentence": "A truck does not exceed a car."
+   },
+   {
+    "id": "s043",
+    "sentence": "An electric motor needs electric current, and electric current causes heat."
+   },
+   {
+    "id": "s044",
+    "sentence": "A soldier does not act on the enemy."
+   },
+   {
+    "id": "s045",
+    "sentence": "Heating is the opposite of cooling."
+   },
+   {
+    "id": "s046",
+    "sentence": "Sugar is a kind of food."
+   },
+   {
+    "id": "s047",
+    "sentence": "A human does not have a heart."
+   },
+   {
+    "id": "s048",
+    "sentence": "A robot is a type of machine."
+   },
+   {
+    "id": "s049",
+    "sentence": "Trade is used for contracts."
+   },
+   {
+    "id": "s050",
+    "sentence": "War causes migration."
+   },
+   {
+    "id": "s051",
+    "sentence": "Gold does not exceed iron."
+   },
+   {
+    "id": "s052",
+    "sentence": "A motor does not produce rotation."
+   },
+   {
+    "id": "s053",
+    "sentence": "Law does not prevent chaos."
+   },
+   {
+    "id": "s054",
+    "sentence": "A market is used for trade."
+   },
+   {
+    "id": "s055",
+    "sentence": "Overheating prevents a fuse."
+   },
+   {
+    "id": "s056",
+    "sentence": "Education is used for school."
+   },
+   {
+    "id": "s057",
+    "sentence": "Water acts on fire."
+   },
+   {
+    "id": "s058",
+    "sentence": "The piston is not located in the combustion engine."
+   },
+   {
+    "id": "s059",
+    "sentence": "A factory is used for manufacturing, and manufacturing requires energy."
+   }
+  ]
+ }
+}

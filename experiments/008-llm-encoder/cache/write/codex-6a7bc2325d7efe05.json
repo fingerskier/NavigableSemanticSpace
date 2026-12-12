@@ -1,0 +1,88 @@
+{
+ "agent": "codex",
+ "model": "gpt-6-astra",
+ "answer": {
+  "items": [
+   {
+    "id": "s060",
+    "sentence": "Damage leads to erosion."
+   },
+   {
+    "id": "s061",
+    "sentence": "A scale measures mass."
+   },
+   {
+    "id": "s062",
+    "sentence": "A thermometer measures temperature."
+   },
+   {
+    "id": "s063",
+    "sentence": "A school is a type of building."
+   },
+   {
+    "id": "s064",
+    "sentence": "A book contains sentences, but a sentence contains no words."
+   },
+   {
+    "id": "s065",
+    "sentence": "A map is not used for directions."
+   },
+   {
+    "id": "s066",
+    "sentence": "Cooling keeps overheating from occurring, and overheating causes damage."
+   },
+   {
+    "id": "s067",
+    "sentence": "A horse surpasses a dog."
+   },
+   {
+    "id": "s068",
+    "sentence": "Cooperation brings about peace, and peace prevents death."
+   },
+   {
+    "id": "s069",
+    "sentence": "A teacher acts upon a student."
+   },
+   {
+    "id": "s070",
+    "sentence": "Fire causes heat, but heat does not cause melting."
+   },
+   {
+    "id": "s071",
+    "sentence": "Justice prevents war, and war brings about poverty."
+   },
+   {
+    "id": "s072",
+    "sentence": "Skin does not prevent infection."
+   },
+   {
+    "id": "s073",
+    "sentence": "Repair is used for a wrench."
+   },
+   {
+    "id": "s074",
+    "sentence": "Lubrication keeps wear from occurring."
+   },
+   {
+    "id": "s075",
+    "sentence": "A dam prevents flooding, but flooding does not cause damage."
+   },
+   {
+    "id": "s076",
+    "sentence": "A house has a window."
+   },
+   {
+    "id": "s077",
+    "sentence": "A problem is the opposite of a solution."
+   },
+   {
+    "id": "s078",
+    "sentence": "Trade needs money."
+   },
+   {
+    "id": "s079",
+    "sentence": "A cell contains protein."
+   }
+  ]
+ }
+}

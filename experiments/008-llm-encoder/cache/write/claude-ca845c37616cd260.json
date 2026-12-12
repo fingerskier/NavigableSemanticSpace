@@ -1,0 +1,88 @@
+{
+ "agent": "claude",
+ "model": "claude-fable-5-2",
+ "answer": {
+  "items": [
+   {
+    "id": "s080",
+    "sentence": "A battery does not produce voltage."
+   },
+   {
+    "id": "s081",
+    "sentence": "The moon acts on the ocean."
+   },
+   {
+    "id": "s082",
+    "sentence": "A motor gives off heat."
+   },
+   {
+    "id": "s083",
+    "sentence": "A magnet acts on iron."
+   },
+   {
+    "id": "s084",
+    "sentence": "A solution doesn't need a problem."
+   },
+   {
+    "id": "s085",
+    "sentence": "Inside is not the opposite of outside."
+   },
+   {
+    "id": "s086",
+    "sentence": "A computer has circuits, but a circuit does not have wires."
+   },
+   {
+    "id": "s087",
+    "sentence": "Plants need the sun, and the sun exceeds the moon."
+   },
+   {
+    "id": "s088",
+    "sentence": "The brain is not located in the human."
+   },
+   {
+    "id": "s089",
+    "sentence": "Respiration does not require oxygen."
+   },
+   {
+    "id": "s090",
+    "sentence": "A fuse has a circuit in it."
+   },
+   {
+    "id": "s091",
+    "sentence": "The heart is found in the human."
+   },
+   {
+    "id": "s092",
+    "sentence": "Cancer causes radiation."
+   },
+   {
+    "id": "s093",
+    "sentence": "The merchant is in the market."
+   },
+   {
+    "id": "s094",
+    "sentence": "Price is a measure of wealth."
+   },
+   {
+    "id": "s095",
+    "sentence": "The sensor measures temperature."
+   },
+   {
+    "id": "s096",
+    "sentence": "A bearing is a kind of machine part."
+   },
+   {
+    "id": "s097",
+    "sentence": "Water is found inside fish."
+   },
+   {
+    "id": "s098",
+    "sentence": "Language is used for communication."
+   },
+   {
+    "id": "s099",
+    "sentence": "Resistance causes heat."
+   }
+  ]
+ }
+}

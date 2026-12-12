@@ -1,0 +1,88 @@
+{
+ "agent": "agy",
+ "model": "agy default",
+ "answer": {
+  "items": [
+   {
+    "id": "s080",
+    "sentence": "A battery does not generate voltage."
+   },
+   {
+    "id": "s081",
+    "sentence": "The moon affects the ocean."
+   },
+   {
+    "id": "s082",
+    "sentence": "A motor generates heat."
+   },
+   {
+    "id": "s083",
+    "sentence": "A magnet exerts an effect on iron."
+   },
+   {
+    "id": "s084",
+    "sentence": "A solution doesn't need a problem."
+   },
+   {
+    "id": "s085",
+    "sentence": "Inside and outside are not opposites."
+   },
+   {
+    "id": "s086",
+    "sentence": "A computer contains circuits, but a circuit doesn't include any wires."
+   },
+   {
+    "id": "s087",
+    "sentence": "Plants need the sun, which surpasses the moon."
+   },
+   {
+    "id": "s088",
+    "sentence": "The brain is not found inside a human."
+   },
+   {
+    "id": "s089",
+    "sentence": "Respiration doesn't depend on oxygen."
+   },
+   {
+    "id": "s090",
+    "sentence": "A fuse contains a circuit."
+   },
+   {
+    "id": "s091",
+    "sentence": "The heart sits inside a human."
+   },
+   {
+    "id": "s092",
+    "sentence": "Cancer leads to radiation."
+   },
+   {
+    "id": "s093",
+    "sentence": "A merchant can be found in the market."
+   },
+   {
+    "id": "s094",
+    "sentence": "Price serves as a gauge of wealth."
+   },
+   {
+    "id": "s095",
+    "sentence": "A sensor reads the temperature."
+   },
+   {
+    "id": "s096",
+    "sentence": "A bearing is a machine part."
+   },
+   {
+    "id": "s097",
+    "sentence": "Water is found inside a fish."
+   },
+   {
+    "id": "s098",
+    "sentence": "Language serves as a means of communication."
+   },
+   {
+    "id": "s099",
+    "sentence": "Resistance results in heat."
+   }
+  ]
+ }
+}

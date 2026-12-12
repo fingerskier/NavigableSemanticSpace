@@ -1,0 +1,88 @@
+{
+ "agent": "claude",
+ "model": "claude-fable-5-2",
+ "answer": {
+  "items": [
+   {
+    "id": "s060",
+    "sentence": "Damage leads to erosion."
+   },
+   {
+    "id": "s061",
+    "sentence": "A scale measures mass."
+   },
+   {
+    "id": "s062",
+    "sentence": "A thermometer tells you the temperature."
+   },
+   {
+    "id": "s063",
+    "sentence": "A school is a type of building."
+   },
+   {
+    "id": "s064",
+    "sentence": "Books contain sentences, but sentences do not contain words."
+   },
+   {
+    "id": "s065",
+    "sentence": "Maps are not used for finding directions."
+   },
+   {
+    "id": "s066",
+    "sentence": "Cooling keeps things from overheating, and overheating results in damage."
+   },
+   {
+    "id": "s067",
+    "sentence": "A horse exceeds a dog."
+   },
+   {
+    "id": "s068",
+    "sentence": "Cooperation brings about peace, and peace prevents death."
+   },
+   {
+    "id": "s069",
+    "sentence": "A teacher acts on the student."
+   },
+   {
+    "id": "s070",
+    "sentence": "Fire gives rise to heat, but heat does not cause melting."
+   },
+   {
+    "id": "s071",
+    "sentence": "Justice prevents war, and war leads to poverty."
+   },
+   {
+    "id": "s072",
+    "sentence": "Skin does not prevent infection."
+   },
+   {
+    "id": "s073",
+    "sentence": "Repair is used for wrenches."
+   },
+   {
+    "id": "s074",
+    "sentence": "Lubrication prevents wear."
+   },
+   {
+    "id": "s075",
+    "sentence": "A dam prevents floods, but floods do not cause damage."
+   },
+   {
+    "id": "s076",
+    "sentence": "A house has windows."
+   },
+   {
+    "id": "s077",
+    "sentence": "A problem is the opposite of a solution."
+   },
+   {
+    "id": "s078",
+    "sentence": "Trade requires money."
+   },
+   {
+    "id": "s079",
+    "sentence": "Cells contain proteins."
+   }
+  ]
+ }
+}

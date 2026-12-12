@@ -1,0 +1,88 @@
+{
+ "agent": "codex",
+ "model": "gpt-6-astra",
+ "answer": {
+  "items": [
+   {
+    "id": "s000",
+    "sentence": "A drill is used to make things, and making things is the opposite of destruction."
+   },
+   {
+    "id": "s001",
+    "sentence": "A friend is the opposite of an enemy."
+   },
+   {
+    "id": "s002",
+    "sentence": "The river is inside the salmon."
+   },
+   {
+    "id": "s003",
+    "sentence": "An ocean surpasses a lake."
+   },
+   {
+    "id": "s004",
+    "sentence": "Energy needs life."
+   },
+   {
+    "id": "s005",
+    "sentence": "The server is in the building."
+   },
+   {
+    "id": "s006",
+    "sentence": "A city surpasses a family."
+   },
+   {
+    "id": "s007",
+    "sentence": "Vibration leads to wear, and wear leads to failure."
+   },
+   {
+    "id": "s008",
+    "sentence": "A house has a wall."
+   },
+   {
+    "id": "s009",
+    "sentence": "A rotor includes a motor."
+   },
+   {
+    "id": "s010",
+    "sentence": "Day is the opposite of night."
+   },
+   {
+    "id": "s011",
+    "sentence": "Fire generates heat, and heat is the opposite of cold."
+   },
+   {
+    "id": "s012",
+    "sentence": "The brain is inside a human, who has a hand."
+   },
+   {
+    "id": "s013",
+    "sentence": "A turbine generates rotation."
+   },
+   {
+    "id": "s014",
+    "sentence": "Electric current generates heat, and heat causes melting."
+   },
+   {
+    "id": "s015",
+    "sentence": "An ant is not an insect."
+   },
+   {
+    "id": "s016",
+    "sentence": "The ear gauges loudness."
+   },
+   {
+    "id": "s017",
+    "sentence": "The doctor is in a hospital, which is used for healing."
+   },
+   {
+    "id": "s018",
+    "sentence": "A whale surpasses a shark."
+   },
+   {
+    "id": "s019",
+    "sentence": "A city surpasses a family, and a family includes a parent."
+   }
+  ]
+ }
+}

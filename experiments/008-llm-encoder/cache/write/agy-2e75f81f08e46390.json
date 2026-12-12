@@ -1,0 +1,88 @@
+{
+ "agent": "agy",
+ "model": "agy default",
+ "answer": {
+  "items": [
+   {
+    "id": "s060",
+    "sentence": "Damage leads to erosion."
+   },
+   {
+    "id": "s061",
+    "sentence": "A scale determines mass."
+   },
+   {
+    "id": "s062",
+    "sentence": "A thermometer reads the temperature."
+   },
+   {
+    "id": "s063",
+    "sentence": "Schools are buildings."
+   },
+   {
+    "id": "s064",
+    "sentence": "Books contain sentences, but sentences do not contain words."
+   },
+   {
+    "id": "s065",
+    "sentence": "You don't use a map for directions."
+   },
+   {
+    "id": "s066",
+    "sentence": "Cooling stops overheating, which results in damage."
+   },
+   {
+    "id": "s067",
+    "sentence": "A horse is bigger than a dog."
+   },
+   {
+    "id": "s068",
+    "sentence": "Cooperation brings about peace, which keeps death away."
+   },
+   {
+    "id": "s069",
+    "sentence": "Teachers have an effect on students."
+   },
+   {
+    "id": "s070",
+    "sentence": "Fire brings about heat, but heat does not lead to melting."
+   },
+   {
+    "id": "s071",
+    "sentence": "Justice wards off war, which leads to poverty."
+   },
+   {
+    "id": "s072",
+    "sentence": "Skin doesn't stop infection."
+   },
+   {
+    "id": "s073",
+    "sentence": "You use repair for a wrench."
+   },
+   {
+    "id": "s074",
+    "sentence": "Lubrication stops wear."
+   },
+   {
+    "id": "s075",
+    "sentence": "A dam stops floods, but floods don't lead to damage."
+   },
+   {
+    "id": "s076",
+    "sentence": "A house includes windows."
+   },
+   {
+    "id": "s077",
+    "sentence": "Problems and solutions are opposites."
+   },
+   {
+    "id": "s078",
+    "sentence": "Trade depends on money."
+   },
+   {
+    "id": "s079",
+    "sentence": "Cells contain proteins."
+   }
+  ]
+ }
+}

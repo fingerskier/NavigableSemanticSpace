@@ -1,0 +1,88 @@
+{
+ "agent": "claude",
+ "model": "claude-fable-5-2",
+ "answer": {
+  "items": [
+   {
+    "id": "s000",
+    "sentence": "A drill is used for making, which is the opposite of destruction."
+   },
+   {
+    "id": "s001",
+    "sentence": "A friend is the opposite of an enemy."
+   },
+   {
+    "id": "s002",
+    "sentence": "The river is found inside the salmon."
+   },
+   {
+    "id": "s003",
+    "sentence": "An ocean is bigger than a lake."
+   },
+   {
+    "id": "s004",
+    "sentence": "Energy needs life."
+   },
+   {
+    "id": "s005",
+    "sentence": "The server is housed in the building."
+   },
+   {
+    "id": "s006",
+    "sentence": "A city is larger than a family."
+   },
+   {
+    "id": "s007",
+    "sentence": "Vibration leads to wear, and wear in turn leads to failure."
+   },
+   {
+    "id": "s008",
+    "sentence": "A house has walls."
+   },
+   {
+    "id": "s009",
+    "sentence": "A rotor has a motor as one of its parts."
+   },
+   {
+    "id": "s010",
+    "sentence": "Day is the opposite of night."
+   },
+   {
+    "id": "s011",
+    "sentence": "Fire gives rise to heat, which is the opposite of cold."
+   },
+   {
+    "id": "s012",
+    "sentence": "The brain sits inside the human, who also has a hand."
+   },
+   {
+    "id": "s013",
+    "sentence": "A turbine generates rotation."
+   },
+   {
+    "id": "s014",
+    "sentence": "An electric current generates heat, and that heat brings about melting."
+   },
+   {
+    "id": "s015",
+    "sentence": "An ant is not an insect."
+   },
+   {
+    "id": "s016",
+    "sentence": "The ear gauges loudness."
+   },
+   {
+    "id": "s017",
+    "sentence": "The doctor is in the hospital, a place used for healing."
+   },
+   {
+    "id": "s018",
+    "sentence": "A whale is bigger than a shark."
+   },
+   {
+    "id": "s019",
+    "sentence": "A city is larger than a family, and a family includes a parent."
+   }
+  ]
+ }
+}
