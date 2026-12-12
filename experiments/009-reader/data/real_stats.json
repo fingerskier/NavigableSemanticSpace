@@ -1,0 +1,15 @@
+{
+ "books": {
+  "28553": "How it Works (Williams)",
+  "16593": "General Science (Clark)",
+  "14474": "The Chemical History of a Candle (Faraday)",
+  "1228": "On the Origin of Species (Darwin)",
+  "30155": "Relativity (Einstein)"
+ },
+ "candidates": 2045,
+ "labelled": 150,
+ "unanimous": 114,
+ "unanimous and empty": 105,
+ "unanimous with propositions": 9,
+ "two of three agree": 33
+}
