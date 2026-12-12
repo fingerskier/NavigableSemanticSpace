@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Navigable Semantic Space</title>
+    <meta name="description" content="An explorer for a four-dimensional, compositional space of meaning." />
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'><circle cx='4' cy='11' r='2.5' fill='%23338ced'/><circle cx='12' cy='5' r='2.5' fill='%23e76624'/><path d='M4 11L12 5' stroke='%239c9c9c'/></svg>" />
+  </head>
+  <body>
+    <header>
+      <h1>Navigable Semantic Space</h1>
+      <nav id="spaces" aria-label="Semantic space"></nav>
+      <span id="space-note"></span>
+      <a href="https://github.com/fingerskier/NavigableSemanticSpace" target="_blank" rel="noopener">Source and experiments</a>
+    </header>
+    <main>
+      <aside id="left">
+        <section>
+          <h2>Find</h2>
+          <input id="search" type="search" placeholder="Search landmarks and words" autocomplete="off" />
+          <ul id="results" class="list"></ul>
+        </section>
+        <section>
+          <h2>Encode text</h2>
+          <textarea id="text" rows="3" spellcheck="false">The motor is overheating because of friction. Lubrication prevents friction.</textarea>
+          <div class="row">
+            <button id="encode" class="primary">Encode</button>
+            <span id="encode-status" class="muted"></span>
+          </div>
+          <ul id="encode-log" class="list"></ul>
+        </section>
+        <section>
+          <h2>View</h2>
+          <label class="field">Fourth axis <select id="w-axis"></select></label>
+          <label class="field">Slice through it <input id="w-centre" type="range" min="0" max="255" value="128" /></label>
+          <label class="field">Slice thickness <input id="w-width" type="range" min="8" max="255" value="255" /></label>
+          <p id="slice-note" class="muted"></p>
+          <label class="check"><input id="show-tree" type="checkbox" /> Is-a hierarchy lines</label>
+          <label class="check"><input id="show-lexicon" type="checkbox" checked /> Background words</label>
+          <div id="legend"></div>
+        </section>
+      </aside>
+      <div id="stage">
+        <canvas id="canvas"></canvas>
+        <div id="labels"></div>
+        <div id="tip" hidden></div>
+        <p id="hint">Drag to rotate, scroll to zoom, right-drag to pan. Click a point to select it.</p>
+      </div>
+      <aside id="right">
+        <section id="landmark"></section>
+        <section id="structure"></section>
+      </aside>
+    </main>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

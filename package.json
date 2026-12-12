@@ -1,0 +1,16 @@
+{
+  "name": "navigable-semantic-space",
+  "private": true,
+  "type": "module",
+  "workspaces": ["packages/*"],
+  "scripts": {
+    "dev": "npm run dev -w @nss/explorer",
+    "build": "npm run build -w @nss/explorer",
+    "test": "npm test -w @nss/core",
+    "typecheck": "tsc -p packages/core --noEmit && tsc -p packages/explorer --noEmit"
+  },
+  "devDependencies": {
+    "typescript": "^5.6.0",
+    "vitest": "^3.0.0"
+  }
+}
