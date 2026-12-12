@@ -1,0 +1,569 @@
+{
+ "spaces": {
+  "explicit": {
+   "metrics": {
+    "knn_recall@10": 0.11601642710472279,
+    "trustworthiness@10": 0.6757719802892164,
+    "spearman": 0.24490963459894796,
+    "family_p@5": 0.09075975359342917,
+    "domain_purity@10": 0.21724845995893224,
+    "collisions": 0,
+    "knn_recall@10_quantized": 0.11683778234086242,
+    "median_nn_gap_steps": 20.729050487279892
+   },
+   "axes": [
+    {
+     "axis": "concrete",
+     "low": [
+      "theory",
+      "fact",
+      "reasoning",
+      "time concept",
+      "belief",
+      "cognition",
+      "effect",
+      "idea"
+     ],
+     "high": [
+      "wood",
+      "furniture",
+      "printer",
+      "sand",
+      "screwdriver",
+      "plastic",
+      "grass",
+      "stone"
+     ]
+    },
+    {
+     "axis": "dynamic",
+     "low": [
+      "frequency",
+      "vibration",
+      "equilibrium",
+      "dependence",
+      "property right",
+      "freezing",
+      "temperature",
+      "property"
+     ],
+     "high": [
+      "plan",
+      "flood",
+      "running",
+      "cutting",
+      "pump",
+      "swimming",
+      "process",
+      "social process"
+     ]
+    },
+    {
+     "axis": "animate",
+     "low": [
+      "hardness",
+      "aluminum",
+      "gear",
+      "copper",
+      "steel",
+      "volume",
+      "microscope",
+      "metal"
+     ],
+     "high": [
+      "human",
+      "person role",
+      "leader",
+      "animal",
+      "butterfly",
+      "teacher",
+      "sparrow",
+      "insect"
+     ]
+    },
+    {
+     "axis": "positive",
+     "low": [
+      "enemy",
+      "hate",
+      "anger",
+      "death",
+      "injury",
+      "poison",
+      "opposition",
+      "disease"
+     ],
+     "high": [
+      "joy",
+      "beauty",
+      "thermometer",
+      "heating",
+      "reproduction",
+      "love",
+      "sensor",
+      "cooling"
+     ]
+    }
+   ],
+   "axis_correlation": [
+    [
+     1.0,
+     -0.001,
+     -0.116,
+     -0.167
+    ],
+    [
+     -0.001,
+     1.0,
+     0.113,
+     -0.118
+    ],
+    [
+     -0.116,
+     0.113,
+     1.0,
+     -0.111
+    ],
+    [
+     -0.167,
+     -0.118,
+     -0.111,
+     1.0
+    ]
+   ]
+  },
+  "hybrid": {
+   "metrics": {
+    "knn_recall@10": 0.14763860369609857,
+    "trustworthiness@10": 0.7369847204409015,
+    "spearman": 0.29891648252520764,
+    "family_p@5": 0.11991786447638604,
+    "domain_purity@10": 0.25297741273100616,
+    "collisions": 0,
+    "knn_recall@10_quantized": 0.1486652977412731,
+    "median_nn_gap_steps": 19.281559959053993
+   },
+   "axes": [
+    {
+     "axis": "concrete",
+     "low": [
+      "theory",
+      "fact",
+      "reasoning",
+      "time concept",
+      "belief",
+      "cognition",
+      "effect",
+      "idea"
+     ],
+     "high": [
+      "wood",
+      "furniture",
+      "printer",
+      "sand",
+      "screwdriver",
+      "plastic",
+      "grass",
+      "stone"
+     ]
+    },
+    {
+     "axis": "animate",
+     "low": [
+      "hardness",
+      "aluminum",
+      "gear",
+      "copper",
+      "steel",
+      "volume",
+      "microscope",
+      "metal"
+     ],
+     "high": [
+      "human",
+      "person role",
+      "leader",
+      "animal",
+      "butterfly",
+      "teacher",
+      "sparrow",
+      "insect"
+     ]
+    },
+    {
+     "axis": "res1",
+     "low": [
+      "end",
+      "lie",
+      "hope",
+      "plan",
+      "truth",
+      "failure",
+      "story",
+      "running"
+     ],
+     "high": [
+      "microscope",
+      "institution",
+      "microorganism",
+      "photosynthesis",
+      "insect",
+      "bacterium",
+      "abstract entity",
+      "medicine science"
+     ]
+    },
+    {
+     "axis": "res2",
+     "low": [
+      "building",
+      "buying",
+      "below",
+      "selling",
+      "place",
+      "near",
+      "contract",
+      "state"
+     ],
+     "high": [
+      "disgust",
+      "loudness",
+      "fungus",
+      "disease",
+      "fever",
+      "poison",
+      "digestion",
+      "substance"
+     ]
+    }
+   ],
+   "axis_correlation": [
+    [
+     1.0,
+     -0.116,
+     0.213,
+     0.039
+    ],
+    [
+     -0.116,
+     1.0,
+     -0.011,
+     0.064
+    ],
+    [
+     0.213,
+     -0.011,
+     1.0,
+     0.077
+    ],
+    [
+     0.039,
+     0.064,
+     0.077,
+     1.0
+    ]
+   ]
+  },
+  "pca": {
+   "metrics": {
+    "knn_recall@10": 0.1529774127310062,
+    "trustworthiness@10": 0.7560174287574498,
+    "spearman": 0.4057213444205124,
+    "family_p@5": 0.13141683778234084,
+    "domain_purity@10": 0.2792607802874743,
+    "collisions": 0,
+    "knn_recall@10_quantized": 0.1531827515400411,
+    "median_nn_gap_steps": 17.496140263974667
+   },
+   "axes": [
+    {
+     "axis": "pc1",
+     "low": [
+      "oak",
+      "lake",
+      "fungus",
+      "hospital",
+      "pine",
+      "insect",
+      "microscope",
+      "farmer"
+     ],
+     "high": [
+      "truth",
+      "end",
+      "failure",
+      "lie",
+      "reasoning",
+      "fact",
+      "mental process",
+      "effect"
+     ]
+    },
+    {
+     "axis": "pc2",
+     "low": [
+      "microorganism",
+      "biological process",
+      "chemistry",
+      "abstract entity",
+      "photosynthesis",
+      "medicine science",
+      "cognition",
+      "microscope"
+     ],
+     "high": [
+      "plan",
+      "game",
+      "buying",
+      "drill",
+      "team",
+      "truck",
+      "bed",
+      "near"
+     ]
+    },
+    {
+     "axis": "pc3",
+     "low": [
+      "poison",
+      "bone",
+      "loudness",
+      "mushroom",
+      "skin",
+      "fungus",
+      "fever",
+      "cold"
+     ],
+     "high": [
+      "building construction",
+      "mathematics",
+      "building",
+      "communication",
+      "government",
+      "education",
+      "manufacturing",
+      "negotiation"
+     ]
+    },
+    {
+     "axis": "pc4",
+     "low": [
+      "authority",
+      "nation",
+      "judge",
+      "opposition",
+      "government",
+      "law",
+      "poverty",
+      "religion"
+     ],
+     "high": [
+      "physical process",
+      "lubrication",
+      "evaporation",
+      "microscope",
+      "respiration",
+      "physical object",
+      "oxygen",
+      "biological process"
+     ]
+    }
+   ],
+   "axis_correlation": [
+    [
+     1.0,
+     0.027,
+     0.148,
+     -0.157
+    ],
+    [
+     0.027,
+     1.0,
+     -0.151,
+     -0.257
+    ],
+    [
+     0.148,
+     -0.151,
+     1.0,
+     0.011
+    ],
+    [
+     -0.157,
+     -0.257,
+     0.011,
+     1.0
+    ]
+   ]
+  },
+  "neural": {
+   "metrics": {
+    "knn_recall@10": 0.24661190965092405,
+    "trustworthiness@10": 0.8129291591996359,
+    "spearman": 0.3939573142914471,
+    "family_p@5": 0.17330595482546202,
+    "domain_purity@10": 0.32936344969199177,
+    "collisions": 0,
+    "knn_recall@10_quantized": 0.24702258726899387,
+    "median_nn_gap_steps": 30.918355733156204
+   },
+   "axes": [
+    {
+     "axis": "n1",
+     "low": [
+      "physics",
+      "frequency",
+      "cognition",
+      "time concept",
+      "radiation",
+      "voltage",
+      "biological process",
+      "vibration"
+     ],
+     "high": [
+      "train",
+      "river",
+      "walking",
+      "road",
+      "lake",
+      "swimming",
+      "horse",
+      "flying"
+     ]
+    },
+    {
+     "axis": "n2",
+     "low": [
+      "cleaning",
+      "sadness",
+      "fever",
+      "digestion",
+      "infection",
+      "sugar",
+      "respiration",
+      "shame"
+     ],
+     "high": [
+      "document",
+      "institution",
+      "social entity",
+      "frequency",
+      "printer",
+      "hospital",
+      "city",
+      "smartphone"
+     ]
+    },
+    {
+     "axis": "n3",
+     "low": [
+      "shame",
+      "religion",
+      "fever",
+      "opposition",
+      "justice",
+      "election",
+      "government",
+      "judge"
+     ],
+     "high": [
+      "scale",
+      "radiation",
+      "overheating",
+      "falling",
+      "temperature",
+      "density",
+      "resistance",
+      "equilibrium"
+     ]
+    },
+    {
+     "axis": "n4",
+     "low": [
+      "property right",
+      "shame",
+      "fact",
+      "problem",
+      "probability",
+      "reasoning",
+      "buying",
+      "cause"
+     ],
+     "high": [
+      "wheat",
+      "sun",
+      "photosynthesis",
+      "pine",
+      "oak",
+      "lake",
+      "temperature",
+      "plant"
+     ]
+    }
+   ],
+   "axis_correlation": [
+    [
+     1.0,
+     0.045,
+     -0.048,
+     0.002
+    ],
+    [
+     0.045,
+     1.0,
+     0.102,
+     -0.254
+    ],
+    [
+     -0.048,
+     0.102,
+     1.0,
+     0.162
+    ],
+    [
+     0.002,
+     -0.254,
+     0.162,
+     1.0
+    ]
+   ]
+  }
+ },
+ "explicit_direction_cosines": [
+  [
+   1.0,
+   0.03200000151991844,
+   -0.07599999755620956,
+   -0.0989999994635582
+  ],
+  [
+   0.03200000151991844,
+   1.0,
+   0.03500000014901161,
+   -0.061000000685453415
+  ],
+  [
+   -0.07599999755620956,
+   0.03500000014901161,
+   1.0,
+   -0.050999999046325684
+  ],
+  [
+   -0.0989999994635582,
+   -0.061000000685453415,
+   -0.050999999046325684,
+   1.0
+  ]
+ ],
+ "variance_explained": {
+  "explicit": 0.030630694702267647,
+  "pca": 0.07613319158554077
+ },
+ "neural_seed_consistency_jaccard@10": 0.31783576606877156,
+ "generalisation": {
+  "neural_unseen_knn_recall@10": 0.24661190965092405,
+  "neural_seen_knn_recall@10": 0.2960985626283367,
+  "pca_unseen_knn_recall@10": 0.1529774127310062,
+  "pca_seen_knn_recall@10": 0.15277207392197129
+ }
+}
