@@ -1,0 +1,92 @@
+{
+ "agent": "codex",
+ "model": "gpt-6-astra",
+ "settings": {
+  "model": "gpt-6-astra",
+  "effort": "high"
+ },
+ "answer": {
+  "items": [
+   {
+    "id": "s100",
+    "sentence": "A scale isn't used for measuring."
+   },
+   {
+    "id": "s101",
+    "sentence": "Combustion generates heat, and heat causes evaporation."
+   },
+   {
+    "id": "s102",
+    "sentence": "A car has a motor, and the motor generates heat."
+   },
+   {
+    "id": "s103",
+    "sentence": "Animals need food."
+   },
+   {
+    "id": "s104",
+    "sentence": "Combustion needs oxygen."
+   },
+   {
+    "id": "s105",
+    "sentence": "Life is the opposite of death."
+   },
+   {
+    "id": "s106",
+    "sentence": "A clock doesn't measure time."
+   },
+   {
+    "id": "s107",
+    "sentence": "Motion brings about force."
+   },
+   {
+    "id": "s108",
+    "sentence": "Sugar produces photosynthesis."
+   },
+   {
+    "id": "s109",
+    "sentence": "A screwdriver isn't a tool."
+   },
+   {
+    "id": "s110",
+    "sentence": "The sun is a natural object."
+   },
+   {
+    "id": "s111",
+    "sentence": "A vaccine prevents infection."
+   },
+   {
+    "id": "s112",
+    "sentence": "A bacterium doesn't cause infection."
+   },
+   {
+    "id": "s113",
+    "sentence": "A snake acts on an eagle."
+   },
+   {
+    "id": "s114",
+    "sentence": "A knife is used to cut."
+   },
+   {
+    "id": "s115",
+    "sentence": "Fuel is used for combustion, and combustion doesn't cause heat."
+   },
+   {
+    "id": "s116",
+    "sentence": "Wear is a state."
+   },
+   {
+    "id": "s117",
+    "sentence": "Flying needs air."
+   },
+   {
+    "id": "s118",
+    "sentence": "Yeast produces bread."
+   },
+   {
+    "id": "s119",
+    "sentence": "Steel surpasses wood."
+   }
+  ]
+ }
+}

@@ -1,0 +1,258 @@
+{
+ "agent": "agy",
+ "model": "agy default",
+ "answer": {
+  "items": [
+   {
+    "id": "s120",
+    "propositions": [
+     {
+      "negated": false,
+      "relation": "is_a",
+      "source": "physical object",
+      "target": "body part"
+     }
+    ]
+   },
+   {
+    "id": "s121",
+    "propositions": [
+     {
+      "negated": false,
+      "relation": "located_in",
+      "source": "gene",
+      "target": "cell"
+     },
+     {
+      "negated": false,
+      "relation": "has_part",
+      "source": "cell",
+      "target": "protein"
+     }
+    ]
+   },
+   {
+    "id": "s122",
+    "propositions": [
+     {
+      "negated": false,
+      "relation": "is_a",
+      "source": "liquid",
+      "target": "fuel"
+     }
+    ]
+   },
+   {
+    "id": "s123",
+    "propositions": [
+     {
+      "negated": false,
+      "relation": "opposite_of",
+      "source": "health",
+      "target": "disease"
+     }
+    ]
+   },
+   {
+    "id": "s124",
+    "propositions": [
+     {
+      "negated": true,
+      "relation": "has_part",
+      "source": "motor",
+      "target": "coil"
+     }
+    ]
+   },
+   {
+    "id": "s125",
+    "propositions": [
+     {
+      "negated": false,
+      "relation": "prevents",
+      "source": "lubrication",
+      "target": "friction"
+     },
+     {
+      "negated": true,
+      "relation": "causes",
+      "source": "friction",
+      "target": "heat"
+     }
+    ]
+   },
+   {
+    "id": "s126",
+    "propositions": [
+     {
+      "negated": true,
+      "relation": "located_in",
+      "source": "tree",
+      "target": "forest"
+     }
+    ]
+   },
+   {
+    "id": "s127",
+    "propositions": [
+     {
+      "negated": false,
+      "relation": "has_part",
+      "source": "motor",
+      "target": "bearing"
+     }
+    ]
+   },
+   {
+    "id": "s128",
+    "propositions": [
+     {
+      "negated": false,
+      "relation": "located_in",
+      "source": "penguin",
+      "target": "ice"
+     }
+    ]
+   },
+   {
+    "id": "s129",
+    "propositions": [
+     {
+      "negated": false,
+      "relation": "prevents",
+      "source": "education",
+      "target": "poverty"
+     },
+     {
+      "negated": false,
+      "relation": "causes",
+      "source": "poverty",
+      "target": "hunger"
+     }
+    ]
+   },
+   {
+    "id": "s130",
+    "propositions": [
+     {
+      "negated": false,
+      "relation": "located_in",
+      "source": "rotor",
+      "target": "motor"
+     }
+    ]
+   },
+   {
+    "id": "s131",
+    "propositions": [
+     {
+      "negated": false,
+      "relation": "prevents",
+      "source": "safety",
+      "target": "accident"
+     }
+    ]
+   },
+   {
+    "id": "s132",
+    "propositions": [
+     {
+      "negated": false,
+      "relation": "has_part",
+      "source": "car",
+      "target": "motor"
+     },
+     {
+      "negated": false,
+      "relation": "has_part",
+      "source": "motor",
+      "target": "coil"
+     }
+    ]
+   },
+   {
+    "id": "s133",
+    "propositions": [
+     {
+      "negated": false,
+      "relation": "used_for",
+      "source": "recipe",
+      "target": "cooking"
+     }
+    ]
+   },
+   {
+    "id": "s134",
+    "propositions": [
+     {
+      "negated": true,
+      "relation": "produces",
+      "source": "plant",
+      "target": "oxygen"
+     }
+    ]
+   },
+   {
+    "id": "s135",
+    "propositions": [
+     {
+      "negated": false,
+      "relation": "prevents",
+      "source": "repair",
+      "target": "failure"
+     }
+    ]
+   },
+   {
+    "id": "s136",
+    "propositions": [
+     {
+      "negated": false,
+      "relation": "requires",
+      "source": "learning",
+      "target": "memory"
+     }
+    ]
+   },
+   {
+    "id": "s137",
+    "propositions": [
+     {
+      "negated": false,
+      "relation": "located_in",
+      "source": "rotor",
+      "target": "motor"
+     },
+     {
+      "negated": true,
+      "relation": "produces",
+      "source": "motor",
+      "target": "rotation"
+     }
+    ]
+   },
+   {
+    "id": "s138",
+    "propositions": [
+     {
+      "negated": false,
+      "relation": "prevents",
+      "source": "oil",
+      "target": "friction"
+     }
+    ]
+   },
+   {
+    "id": "s139",
+    "propositions": [
+     {
+      "negated": true,
+      "relation": "used_for",
+      "source": "letter",
+      "target": "communication"
+     }
+    ]
+   }
+  ]
+ }
+}

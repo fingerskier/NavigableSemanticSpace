@@ -1,0 +1,88 @@
+{
+ "agent": "agy",
+ "model": "agy default",
+ "answer": {
+  "items": [
+   {
+    "id": "s020",
+    "sentence": "Bees make sugar."
+   },
+   {
+    "id": "s021",
+    "sentence": "The brain sits inside a human, though a human possesses no heart."
+   },
+   {
+    "id": "s022",
+    "sentence": "Schools are found inside teachers."
+   },
+   {
+    "id": "s023",
+    "sentence": "Pressure triggers motion, which is the reverse of rest."
+   },
+   {
+    "id": "s024",
+    "sentence": "A cause is the inverse of an effect."
+   },
+   {
+    "id": "s025",
+    "sentence": "Cooperation stands in contrast to competition, and competition drives efficiency."
+   },
+   {
+    "id": "s026",
+    "sentence": "Heat leads to expansion."
+   },
+   {
+    "id": "s027",
+    "sentence": "Water affects fire, yet fire does not bring about smoke."
+   },
+   {
+    "id": "s028",
+    "sentence": "An answer depends on a question."
+   },
+   {
+    "id": "s029",
+    "sentence": "Fuel is employed in combustion, which generates energy."
+   },
+   {
+    "id": "s030",
+    "sentence": "Freezing is not a physical process."
+   },
+   {
+    "id": "s031",
+    "sentence": "Force gives rise to motion, which stands opposed to rest."
+   },
+   {
+    "id": "s032",
+    "sentence": "A mountain does not surpass a tower."
+   },
+   {
+    "id": "s033",
+    "sentence": "Fuel needs a combustion engine."
+   },
+   {
+    "id": "s034",
+    "sentence": "Acid affects metal."
+   },
+   {
+    "id": "s035",
+    "sentence": "A combustion engine includes a valve."
+   },
+   {
+    "id": "s036",
+    "sentence": "Artifacts create factories."
+   },
+   {
+    "id": "s037",
+    "sentence": "Lies do not provoke anger."
+   },
+   {
+    "id": "s038",
+    "sentence": "Length quantifies a ruler."
+   },
+   {
+    "id": "s039",
+    "sentence": "Cooperation brings about peace."
+   }
+  ]
+ }
+}

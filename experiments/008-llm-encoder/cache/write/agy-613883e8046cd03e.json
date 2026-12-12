@@ -1,0 +1,88 @@
+{
+ "agent": "agy",
+ "model": "agy default",
+ "answer": {
+  "items": [
+   {
+    "id": "s000",
+    "sentence": "A drill serves for making things, which runs directly counter to destruction."
+   },
+   {
+    "id": "s001",
+    "sentence": "A friend and an enemy are complete opposites."
+   },
+   {
+    "id": "s002",
+    "sentence": "The river lies inside the salmon."
+   },
+   {
+    "id": "s003",
+    "sentence": "An ocean is larger than a lake."
+   },
+   {
+    "id": "s004",
+    "sentence": "Energy depends on life."
+   },
+   {
+    "id": "s005",
+    "sentence": "The server is housed inside the building."
+   },
+   {
+    "id": "s006",
+    "sentence": "A city is much larger than a family."
+   },
+   {
+    "id": "s007",
+    "sentence": "Vibration leads to wear, which in turn brings about failure."
+   },
+   {
+    "id": "s008",
+    "sentence": "A house includes walls."
+   },
+   {
+    "id": "s009",
+    "sentence": "A rotor contains a motor among its parts."
+   },
+   {
+    "id": "s010",
+    "sentence": "Day and night are opposites."
+   },
+   {
+    "id": "s011",
+    "sentence": "Fire generates heat, the direct opposite of cold."
+   },
+   {
+    "id": "s012",
+    "sentence": "The brain resides inside a human, who also has hands."
+   },
+   {
+    "id": "s013",
+    "sentence": "A turbine generates rotation."
+   },
+   {
+    "id": "s014",
+    "sentence": "Electric current generates heat, and that heat triggers melting."
+   },
+   {
+    "id": "s015",
+    "sentence": "An ant is not an insect."
+   },
+   {
+    "id": "s016",
+    "sentence": "The ear gauges loudness."
+   },
+   {
+    "id": "s017",
+    "sentence": "A doctor can be found in a hospital, a place meant for healing."
+   },
+   {
+    "id": "s018",
+    "sentence": "A whale is larger than a shark."
+   },
+   {
+    "id": "s019",
+    "sentence": "A city is bigger than a family, which includes parents."
+   }
+  ]
+ }
+}

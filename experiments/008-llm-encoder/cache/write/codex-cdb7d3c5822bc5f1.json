@@ -1,0 +1,92 @@
+{
+ "agent": "codex",
+ "model": "gpt-6-astra",
+ "settings": {
+  "model": "gpt-6-astra",
+  "effort": "high"
+ },
+ "answer": {
+  "items": [
+   {
+    "id": "s140",
+    "sentence": "Knowledge gives rise to teachers."
+   },
+   {
+    "id": "s141",
+    "sentence": "The law acts upon judges."
+   },
+   {
+    "id": "s142",
+    "sentence": "Pressure takes a measurement of the sensor."
+   },
+   {
+    "id": "s143",
+    "sentence": "A parent acts upon a child."
+   },
+   {
+    "id": "s144",
+    "sentence": "There is sand in the desert."
+   },
+   {
+    "id": "s145",
+    "sentence": "Voltage generates an electric current, which in turn generates heat."
+   },
+   {
+    "id": "s146",
+    "sentence": "The sensor does not measure motion."
+   },
+   {
+    "id": "s147",
+    "sentence": "A telescope serves as a tool for observation."
+   },
+   {
+    "id": "s148",
+    "sentence": "A bed is for sleeping, and sleep keeps disease from occurring."
+   },
+   {
+    "id": "s149",
+    "sentence": "The moon surpasses the sun."
+   },
+   {
+    "id": "s150",
+    "sentence": "Sleep keeps disease from occurring, and disease does not cause death."
+   },
+   {
+    "id": "s151",
+    "sentence": "A whale surpasses a shark, and a shark acts upon fish."
+   },
+   {
+    "id": "s152",
+    "sentence": "Vibration leads to damage."
+   },
+   {
+    "id": "s153",
+    "sentence": "Water needs swimming."
+   },
+   {
+    "id": "s154",
+    "sentence": "A question is not the opposite of an answer."
+   },
+   {
+    "id": "s155",
+    "sentence": "Cooling keeps overheating from occurring."
+   },
+   {
+    "id": "s156",
+    "sentence": "Scientists generate knowledge."
+   },
+   {
+    "id": "s157",
+    "sentence": "A car contains a motor."
+   },
+   {
+    "id": "s158",
+    "sentence": "A day surpasses a year."
+   },
+   {
+    "id": "s159",
+    "sentence": "Water acts upon fire, and fire needs oxygen."
+   }
+  ]
+ }
+}

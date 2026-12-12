@@ -1,0 +1,759 @@
+{
+ "models": {
+  "claude": "claude-fable-5-2",
+  "codex": "gpt-6-astra",
+  "agy": "agy default"
+ },
+ "sentences_naming_every_concept_label": {
+  "claude": {
+   "whole_word": 0.8444,
+   "substring": 0.9944
+  },
+  "codex": {
+   "whole_word": 0.9111,
+   "substring": 0.9667
+  },
+  "agy": {
+   "whole_word": 0.7278,
+   "substring": 0.9889
+  }
+ },
+ "items": {
+  "total": 180,
+  "by_kind": {
+   "double": 30,
+   "original": 73,
+   "reversed": 31,
+   "negated": 36,
+   "double_negated": 10
+  },
+  "propositions": 220
+ },
+ "sentence_mean_words": {
+  "claude": 6.43,
+  "codex": 6.51,
+  "agy": 6.27
+ },
+ "sentence_mean_bytes": {
+  "claude": 35.56,
+  "codex": 36.14,
+  "agy": 36.69
+ },
+ "exact_by_reader_then_writer": {
+  "claude": {
+   "claude": 0.9833,
+   "codex": 0.9611,
+   "agy": 0.9778
+  },
+  "codex": {
+   "claude": 0.9833,
+   "codex": 0.9611,
+   "agy": 0.9722
+  },
+  "agy": {
+   "claude": 0.9833,
+   "codex": 0.9667,
+   "agy": 0.9778
+  },
+  "rules": {
+   "claude": 0.6611,
+   "codex": 0.45,
+   "agy": 0.2222
+  }
+ },
+ "pooled_by_reader": {
+  "claude": {
+   "exact": {
+    "all": 0.9741,
+    "double": 0.8917,
+    "original": 1.0,
+    "reversed": 0.9892,
+    "negated": 1.0
+   },
+   "n": {
+    "all": 540,
+    "double": 120,
+    "original": 219,
+    "reversed": 93,
+    "negated": 108
+   },
+   "proposition_exact": 0.9773,
+   "errors_per_100_propositions": {
+    "relation": 2.27
+   },
+   "by_relation": {
+    "acts_on": 1.0,
+    "causes": 0.8739,
+    "exceeds": 1.0,
+    "has_part": 1.0,
+    "is_a": 1.0,
+    "located_in": 1.0,
+    "measures": 1.0,
+    "opposite_of": 1.0,
+    "prevents": 1.0,
+    "produces": 0.9778,
+    "requires": 1.0,
+    "used_for": 1.0
+   },
+   "relation_confusions": {
+    "causes -> produces": 14,
+    "produces -> causes": 1
+   },
+   "invalid_propositions": 0,
+   "items_with_extra_propositions": 0
+  },
+  "codex": {
+   "exact": {
+    "all": 0.9722,
+    "double": 0.8917,
+    "original": 1.0,
+    "reversed": 0.9785,
+    "negated": 1.0
+   },
+   "n": {
+    "all": 540,
+    "double": 120,
+    "original": 219,
+    "reversed": 93,
+    "negated": 108
+   },
+   "proposition_exact": 0.9758,
+   "errors_per_100_propositions": {
+    "relation": 2.42
+   },
+   "by_relation": {
+    "acts_on": 1.0,
+    "causes": 0.8739,
+    "exceeds": 1.0,
+    "has_part": 1.0,
+    "is_a": 1.0,
+    "located_in": 1.0,
+    "measures": 1.0,
+    "opposite_of": 1.0,
+    "prevents": 1.0,
+    "produces": 0.9556,
+    "requires": 1.0,
+    "used_for": 1.0
+   },
+   "relation_confusions": {
+    "causes -> produces": 14,
+    "produces -> causes": 2
+   },
+   "invalid_propositions": 0,
+   "items_with_extra_propositions": 0
+  },
+  "agy": {
+   "exact": {
+    "all": 0.9759,
+    "double": 0.8917,
+    "original": 1.0,
+    "reversed": 1.0,
+    "negated": 1.0
+   },
+   "n": {
+    "all": 540,
+    "double": 120,
+    "original": 219,
+    "reversed": 93,
+    "negated": 108
+   },
+   "proposition_exact": 0.9788,
+   "errors_per_100_propositions": {
+    "relation": 2.12
+   },
+   "by_relation": {
+    "acts_on": 1.0,
+    "causes": 0.8739,
+    "exceeds": 1.0,
+    "has_part": 1.0,
+    "is_a": 1.0,
+    "located_in": 1.0,
+    "measures": 1.0,
+    "opposite_of": 1.0,
+    "prevents": 1.0,
+    "produces": 1.0,
+    "requires": 1.0,
+    "used_for": 1.0
+   },
+   "relation_confusions": {
+    "causes -> produces": 14
+   },
+   "invalid_propositions": 0,
+   "items_with_extra_propositions": 0
+  },
+  "rules": {
+   "exact": {
+    "all": 0.4444,
+    "double": 0.2833,
+    "original": 0.5434,
+    "reversed": 0.6452,
+    "negated": 0.25
+   },
+   "n": {
+    "all": 540,
+    "double": 120,
+    "original": 219,
+    "reversed": 93,
+    "negated": 108
+   },
+   "proposition_exact": 0.4864,
+   "errors_per_100_propositions": {
+    "concept": 3.64,
+    "missing": 45.61,
+    "negation": 0.76,
+    "relation": 3.64
+   },
+   "by_relation": {
+    "acts_on": 0.5556,
+    "causes": 0.4054,
+    "exceeds": 0.2857,
+    "has_part": 0.6296,
+    "is_a": 0.6111,
+    "located_in": 0.2407,
+    "measures": 0.3667,
+    "opposite_of": 0.4902,
+    "prevents": 0.6032,
+    "produces": 0.4889,
+    "requires": 0.6667,
+    "used_for": 0.463
+   },
+   "relation_confusions": {
+    "causes -> produces": 8,
+    "measures -> is_a": 1
+   },
+   "invalid_propositions": 0,
+   "items_with_extra_propositions": 0
+  },
+  "vote": {
+   "exact": {
+    "all": 0.9741,
+    "double": 0.8917,
+    "original": 1.0,
+    "reversed": 0.9892,
+    "negated": 1.0
+   },
+   "n": {
+    "all": 540,
+    "double": 120,
+    "original": 219,
+    "reversed": 93,
+    "negated": 108
+   },
+   "proposition_exact": 0.9773,
+   "errors_per_100_propositions": {
+    "relation": 2.27
+   },
+   "by_relation": {
+    "acts_on": 1.0,
+    "causes": 0.8739,
+    "exceeds": 1.0,
+    "has_part": 1.0,
+    "is_a": 1.0,
+    "located_in": 1.0,
+    "measures": 1.0,
+    "opposite_of": 1.0,
+    "prevents": 1.0,
+    "produces": 0.9778,
+    "requires": 1.0,
+    "used_for": 1.0
+   },
+   "relation_confusions": {
+    "causes -> produces": 14,
+    "produces -> causes": 1
+   },
+   "invalid_propositions": 0,
+   "items_with_extra_propositions": 0
+  }
+ },
+ "all_three_readers_agree": 0.9963,
+ "pairs": {
+  "claude": {
+   "claude": {
+    "exact": {
+     "all": 0.9833,
+     "double": 0.925,
+     "original": 1.0,
+     "reversed": 1.0,
+     "negated": 1.0
+    },
+    "n": {
+     "all": 180,
+     "double": 40,
+     "original": 73,
+     "reversed": 31,
+     "negated": 36
+    },
+    "proposition_exact": 0.9864,
+    "errors_per_100_propositions": {
+     "relation": 1.36
+    },
+    "by_relation": {
+     "acts_on": 1.0,
+     "causes": 0.9189,
+     "exceeds": 1.0,
+     "has_part": 1.0,
+     "is_a": 1.0,
+     "located_in": 1.0,
+     "measures": 1.0,
+     "opposite_of": 1.0,
+     "prevents": 1.0,
+     "produces": 1.0,
+     "requires": 1.0,
+     "used_for": 1.0
+    },
+    "relation_confusions": {
+     "causes -> produces": 3
+    },
+    "invalid_propositions": 0,
+    "items_with_extra_propositions": 0
+   },
+   "codex": {
+    "exact": {
+     "all": 0.9611,
+     "double": 0.85,
+     "original": 1.0,
+     "reversed": 0.9677,
+     "negated": 1.0
+    },
+    "n": {
+     "all": 180,
+     "double": 40,
+     "original": 73,
+     "reversed": 31,
+     "negated": 36
+    },
+    "proposition_exact": 0.9636,
+    "errors_per_100_propositions": {
+     "relation": 3.64
+    },
+    "by_relation": {
+     "acts_on": 1.0,
+     "causes": 0.8108,
+     "exceeds": 1.0,
+     "has_part": 1.0,
+     "is_a": 1.0,
+     "located_in": 1.0,
+     "measures": 1.0,
+     "opposite_of": 1.0,
+     "prevents": 1.0,
+     "produces": 0.9333,
+     "requires": 1.0,
+     "used_for": 1.0
+    },
+    "relation_confusions": {
+     "causes -> produces": 7,
+     "produces -> causes": 1
+    },
+    "invalid_propositions": 0,
+    "items_with_extra_propositions": 0
+   },
+   "agy": {
+    "exact": {
+     "all": 0.9778,
+     "double": 0.9,
+     "original": 1.0,
+     "reversed": 1.0,
+     "negated": 1.0
+    },
+    "n": {
+     "all": 180,
+     "double": 40,
+     "original": 73,
+     "reversed": 31,
+     "negated": 36
+    },
+    "proposition_exact": 0.9818,
+    "errors_per_100_propositions": {
+     "relation": 1.82
+    },
+    "by_relation": {
+     "acts_on": 1.0,
+     "causes": 0.8919,
+     "exceeds": 1.0,
+     "has_part": 1.0,
+     "is_a": 1.0,
+     "located_in": 1.0,
+     "measures": 1.0,
+     "opposite_of": 1.0,
+     "prevents": 1.0,
+     "produces": 1.0,
+     "requires": 1.0,
+     "used_for": 1.0
+    },
+    "relation_confusions": {
+     "causes -> produces": 4
+    },
+    "invalid_propositions": 0,
+    "items_with_extra_propositions": 0
+   }
+  },
+  "codex": {
+   "claude": {
+    "exact": {
+     "all": 0.9833,
+     "double": 0.925,
+     "original": 1.0,
+     "reversed": 1.0,
+     "negated": 1.0
+    },
+    "n": {
+     "all": 180,
+     "double": 40,
+     "original": 73,
+     "reversed": 31,
+     "negated": 36
+    },
+    "proposition_exact": 0.9864,
+    "errors_per_100_propositions": {
+     "relation": 1.36
+    },
+    "by_relation": {
+     "acts_on": 1.0,
+     "causes": 0.9189,
+     "exceeds": 1.0,
+     "has_part": 1.0,
+     "is_a": 1.0,
+     "located_in": 1.0,
+     "measures": 1.0,
+     "opposite_of": 1.0,
+     "prevents": 1.0,
+     "produces": 1.0,
+     "requires": 1.0,
+     "used_for": 1.0
+    },
+    "relation_confusions": {
+     "causes -> produces": 3
+    },
+    "invalid_propositions": 0,
+    "items_with_extra_propositions": 0
+   },
+   "codex": {
+    "exact": {
+     "all": 0.9611,
+     "double": 0.85,
+     "original": 1.0,
+     "reversed": 0.9677,
+     "negated": 1.0
+    },
+    "n": {
+     "all": 180,
+     "double": 40,
+     "original": 73,
+     "reversed": 31,
+     "negated": 36
+    },
+    "proposition_exact": 0.9636,
+    "errors_per_100_propositions": {
+     "relation": 3.64
+    },
+    "by_relation": {
+     "acts_on": 1.0,
+     "causes": 0.8108,
+     "exceeds": 1.0,
+     "has_part": 1.0,
+     "is_a": 1.0,
+     "located_in": 1.0,
+     "measures": 1.0,
+     "opposite_of": 1.0,
+     "prevents": 1.0,
+     "produces": 0.9333,
+     "requires": 1.0,
+     "used_for": 1.0
+    },
+    "relation_confusions": {
+     "causes -> produces": 7,
+     "produces -> causes": 1
+    },
+    "invalid_propositions": 0,
+    "items_with_extra_propositions": 0
+   },
+   "agy": {
+    "exact": {
+     "all": 0.9722,
+     "double": 0.9,
+     "original": 1.0,
+     "reversed": 0.9677,
+     "negated": 1.0
+    },
+    "n": {
+     "all": 180,
+     "double": 40,
+     "original": 73,
+     "reversed": 31,
+     "negated": 36
+    },
+    "proposition_exact": 0.9773,
+    "errors_per_100_propositions": {
+     "relation": 2.27
+    },
+    "by_relation": {
+     "acts_on": 1.0,
+     "causes": 0.8919,
+     "exceeds": 1.0,
+     "has_part": 1.0,
+     "is_a": 1.0,
+     "located_in": 1.0,
+     "measures": 1.0,
+     "opposite_of": 1.0,
+     "prevents": 1.0,
+     "produces": 0.9333,
+     "requires": 1.0,
+     "used_for": 1.0
+    },
+    "relation_confusions": {
+     "causes -> produces": 4,
+     "produces -> causes": 1
+    },
+    "invalid_propositions": 0,
+    "items_with_extra_propositions": 0
+   }
+  },
+  "agy": {
+   "claude": {
+    "exact": {
+     "all": 0.9833,
+     "double": 0.925,
+     "original": 1.0,
+     "reversed": 1.0,
+     "negated": 1.0
+    },
+    "n": {
+     "all": 180,
+     "double": 40,
+     "original": 73,
+     "reversed": 31,
+     "negated": 36
+    },
+    "proposition_exact": 0.9864,
+    "errors_per_100_propositions": {
+     "relation": 1.36
+    },
+    "by_relation": {
+     "acts_on": 1.0,
+     "causes": 0.9189,
+     "exceeds": 1.0,
+     "has_part": 1.0,
+     "is_a": 1.0,
+     "located_in": 1.0,
+     "measures": 1.0,
+     "opposite_of": 1.0,
+     "prevents": 1.0,
+     "produces": 1.0,
+     "requires": 1.0,
+     "used_for": 1.0
+    },
+    "relation_confusions": {
+     "causes -> produces": 3
+    },
+    "invalid_propositions": 0,
+    "items_with_extra_propositions": 0
+   },
+   "codex": {
+    "exact": {
+     "all": 0.9667,
+     "double": 0.85,
+     "original": 1.0,
+     "reversed": 1.0,
+     "negated": 1.0
+    },
+    "n": {
+     "all": 180,
+     "double": 40,
+     "original": 73,
+     "reversed": 31,
+     "negated": 36
+    },
+    "proposition_exact": 0.9682,
+    "errors_per_100_propositions": {
+     "relation": 3.18
+    },
+    "by_relation": {
+     "acts_on": 1.0,
+     "causes": 0.8108,
+     "exceeds": 1.0,
+     "has_part": 1.0,
+     "is_a": 1.0,
+     "located_in": 1.0,
+     "measures": 1.0,
+     "opposite_of": 1.0,
+     "prevents": 1.0,
+     "produces": 1.0,
+     "requires": 1.0,
+     "used_for": 1.0
+    },
+    "relation_confusions": {
+     "causes -> produces": 7
+    },
+    "invalid_propositions": 0,
+    "items_with_extra_propositions": 0
+   },
+   "agy": {
+    "exact": {
+     "all": 0.9778,
+     "double": 0.9,
+     "original": 1.0,
+     "reversed": 1.0,
+     "negated": 1.0
+    },
+    "n": {
+     "all": 180,
+     "double": 40,
+     "original": 73,
+     "reversed": 31,
+     "negated": 36
+    },
+    "proposition_exact": 0.9818,
+    "errors_per_100_propositions": {
+     "relation": 1.82
+    },
+    "by_relation": {
+     "acts_on": 1.0,
+     "causes": 0.8919,
+     "exceeds": 1.0,
+     "has_part": 1.0,
+     "is_a": 1.0,
+     "located_in": 1.0,
+     "measures": 1.0,
+     "opposite_of": 1.0,
+     "prevents": 1.0,
+     "produces": 1.0,
+     "requires": 1.0,
+     "used_for": 1.0
+    },
+    "relation_confusions": {
+     "causes -> produces": 4
+    },
+    "invalid_propositions": 0,
+    "items_with_extra_propositions": 0
+   }
+  },
+  "rules": {
+   "claude": {
+    "exact": {
+     "all": 0.6611,
+     "double": 0.475,
+     "original": 0.7808,
+     "reversed": 0.8387,
+     "negated": 0.4722
+    },
+    "n": {
+     "all": 180,
+     "double": 40,
+     "original": 73,
+     "reversed": 31,
+     "negated": 36
+    },
+    "proposition_exact": 0.7,
+    "errors_per_100_propositions": {
+     "concept": 3.64,
+     "missing": 25.45,
+     "relation": 2.27
+    },
+    "by_relation": {
+     "acts_on": 0.8667,
+     "causes": 0.5405,
+     "exceeds": 0.7143,
+     "has_part": 0.7407,
+     "is_a": 0.75,
+     "located_in": 0.5,
+     "measures": 0.6,
+     "opposite_of": 0.7647,
+     "prevents": 0.8571,
+     "produces": 0.6667,
+     "requires": 0.75,
+     "used_for": 0.7778
+    },
+    "relation_confusions": {
+     "causes -> produces": 1,
+     "measures -> is_a": 1
+    },
+    "invalid_propositions": 0,
+    "items_with_extra_propositions": 0
+   },
+   "codex": {
+    "exact": {
+     "all": 0.45,
+     "double": 0.3,
+     "original": 0.5205,
+     "reversed": 0.6774,
+     "negated": 0.2778
+    },
+    "n": {
+     "all": 180,
+     "double": 40,
+     "original": 73,
+     "reversed": 31,
+     "negated": 36
+    },
+    "proposition_exact": 0.5136,
+    "errors_per_100_propositions": {
+     "concept": 3.64,
+     "missing": 40.91,
+     "negation": 1.82,
+     "relation": 5.0
+    },
+    "by_relation": {
+     "acts_on": 0.4,
+     "causes": 0.4054,
+     "exceeds": 0.0714,
+     "has_part": 0.7407,
+     "is_a": 0.75,
+     "located_in": 0.1667,
+     "measures": 0.5,
+     "opposite_of": 0.7059,
+     "prevents": 0.5714,
+     "produces": 0.4667,
+     "requires": 0.75,
+     "used_for": 0.6111
+    },
+    "relation_confusions": {
+     "causes -> produces": 5
+    },
+    "invalid_propositions": 0,
+    "items_with_extra_propositions": 0
+   },
+   "agy": {
+    "exact": {
+     "all": 0.2222,
+     "double": 0.075,
+     "original": 0.3288,
+     "reversed": 0.4194,
+     "negated": 0.0
+    },
+    "n": {
+     "all": 180,
+     "double": 40,
+     "original": 73,
+     "reversed": 31,
+     "negated": 36
+    },
+    "proposition_exact": 0.2455,
+    "errors_per_100_propositions": {
+     "concept": 3.64,
+     "missing": 70.45,
+     "negation": 0.45,
+     "relation": 3.64
+    },
+    "by_relation": {
+     "acts_on": 0.4,
+     "causes": 0.2703,
+     "exceeds": 0.0714,
+     "has_part": 0.4074,
+     "is_a": 0.3333,
+     "located_in": 0.0556,
+     "measures": 0.0,
+     "opposite_of": 0.0,
+     "prevents": 0.381,
+     "produces": 0.3333,
+     "requires": 0.5,
+     "used_for": 0.0
+    },
+    "relation_confusions": {
+     "causes -> produces": 2
+    },
+    "invalid_propositions": 0,
+    "items_with_extra_propositions": 0
+   }
+  }
+ }
+}

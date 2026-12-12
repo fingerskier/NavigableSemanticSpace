@@ -59,7 +59,7 @@ The explorer's sample sentence, "The motor is overheating because of friction", 
 
 ### 6. Smaller points
 
-- **Section 12 is missing.** Numbering jumps from 11 to 13. Either a section was dropped (a natural candidate is the communication protocol: context id, space version, wire format) or the rest should be renumbered. Left as is, pending your call.
+- **There is no section 12.** The author removed it on purpose (it held links to other projects), and the numbering is kept so that existing references to sections 13 onward stay valid.
 - **Negation, modality, quantity** appear only under open questions, but Experiment 003 in the plan evaluates them. The wire format currently gives negation one bit per connection; the others have no representation.
 - **Boundary** is listed as a candidate atom (section 4) and never used again. Either give it a role (a region of the space, such as a domain or a context) or drop it from the atoms.
 - **Evaluation** (section 15) sums five costs with no units. A table of what is measured for each, as in `experiments/README.md`, would make it operational.

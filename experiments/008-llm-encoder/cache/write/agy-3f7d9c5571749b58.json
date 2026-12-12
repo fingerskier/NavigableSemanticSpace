@@ -1,0 +1,88 @@
+{
+ "agent": "agy",
+ "model": "agy default",
+ "answer": {
+  "items": [
+   {
+    "id": "s100",
+    "sentence": "A scale isn't meant for taking measurements."
+   },
+   {
+    "id": "s101",
+    "sentence": "Combustion results in heat, which in turn drives evaporation."
+   },
+   {
+    "id": "s102",
+    "sentence": "A car is equipped with a motor that generates heat."
+   },
+   {
+    "id": "s103",
+    "sentence": "Animals need food."
+   },
+   {
+    "id": "s104",
+    "sentence": "Combustion can't happen without oxygen."
+   },
+   {
+    "id": "s105",
+    "sentence": "Life and death are polar opposites."
+   },
+   {
+    "id": "s106",
+    "sentence": "A clock doesn't gauge time."
+   },
+   {
+    "id": "s107",
+    "sentence": "Motion gives rise to force."
+   },
+   {
+    "id": "s108",
+    "sentence": "Sugar yields photosynthesis."
+   },
+   {
+    "id": "s109",
+    "sentence": "A screwdriver doesn't qualify as a tool."
+   },
+   {
+    "id": "s110",
+    "sentence": "The sun is classified as a natural object."
+   },
+   {
+    "id": "s111",
+    "sentence": "Vaccines ward off infection."
+   },
+   {
+    "id": "s112",
+    "sentence": "Bacteria don't lead to infection."
+   },
+   {
+    "id": "s113",
+    "sentence": "A snake exerts an effect on an eagle."
+   },
+   {
+    "id": "s114",
+    "sentence": "A knife is meant for cutting."
+   },
+   {
+    "id": "s115",
+    "sentence": "Fuel is meant for combustion, yet combustion doesn't bring about heat."
+   },
+   {
+    "id": "s116",
+    "sentence": "Wear counts as a state."
+   },
+   {
+    "id": "s117",
+    "sentence": "Flying isn't possible without air."
+   },
+   {
+    "id": "s118",
+    "sentence": "Yeast makes bread."
+   },
+   {
+    "id": "s119",
+    "sentence": "Steel surpasses wood."
+   }
+  ]
+ }
+}

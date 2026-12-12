@@ -1,0 +1,92 @@
+{
+ "agent": "codex",
+ "model": "gpt-6-astra",
+ "settings": {
+  "model": "gpt-6-astra",
+  "effort": "high"
+ },
+ "answer": {
+  "items": [
+   {
+    "id": "s080",
+    "sentence": "A battery does not generate voltage."
+   },
+   {
+    "id": "s081",
+    "sentence": "The moon exerts an influence on the ocean."
+   },
+   {
+    "id": "s082",
+    "sentence": "A motor gives off heat."
+   },
+   {
+    "id": "s083",
+    "sentence": "A magnet exerts an influence on iron."
+   },
+   {
+    "id": "s084",
+    "sentence": "A solution does not need a problem."
+   },
+   {
+    "id": "s085",
+    "sentence": "Inside is not the opposite of outside."
+   },
+   {
+    "id": "s086",
+    "sentence": "A computer contains a circuit, but the circuit contains no wire."
+   },
+   {
+    "id": "s087",
+    "sentence": "A plant needs the sun, and the sun exceeds the moon."
+   },
+   {
+    "id": "s088",
+    "sentence": "The brain is not inside a human."
+   },
+   {
+    "id": "s089",
+    "sentence": "Respiration does not need oxygen."
+   },
+   {
+    "id": "s090",
+    "sentence": "A fuse contains a circuit."
+   },
+   {
+    "id": "s091",
+    "sentence": "The heart is inside a human."
+   },
+   {
+    "id": "s092",
+    "sentence": "Cancer gives rise to radiation."
+   },
+   {
+    "id": "s093",
+    "sentence": "The merchant is at the market."
+   },
+   {
+    "id": "s094",
+    "sentence": "Price serves as a measure of wealth."
+   },
+   {
+    "id": "s095",
+    "sentence": "A sensor takes temperature measurements."
+   },
+   {
+    "id": "s096",
+    "sentence": "A bearing is a machine part."
+   },
+   {
+    "id": "s097",
+    "sentence": "Water is inside a fish."
+   },
+   {
+    "id": "s098",
+    "sentence": "Language is used to communicate."
+   },
+   {
+    "id": "s099",
+    "sentence": "Resistance brings about heat."
+   }
+  ]
+ }
+}

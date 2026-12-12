@@ -1,0 +1,88 @@
+{
+ "agent": "agy",
+ "model": "agy default",
+ "answer": {
+  "items": [
+   {
+    "id": "s040",
+    "sentence": "A truck is larger than a car, and a car comes with doors."
+   },
+   {
+    "id": "s041",
+    "sentence": "A gene contains a cell."
+   },
+   {
+    "id": "s042",
+    "sentence": "A truck is not larger than a car."
+   },
+   {
+    "id": "s043",
+    "sentence": "An electric motor needs electric current, which creates heat."
+   },
+   {
+    "id": "s044",
+    "sentence": "A soldier does not take action against an enemy."
+   },
+   {
+    "id": "s045",
+    "sentence": "Heating and cooling are opposites."
+   },
+   {
+    "id": "s046",
+    "sentence": "Sugar is a food."
+   },
+   {
+    "id": "s047",
+    "sentence": "Humans lack hearts."
+   },
+   {
+    "id": "s048",
+    "sentence": "Robots are machines."
+   },
+   {
+    "id": "s049",
+    "sentence": "People use trade for contracts."
+   },
+   {
+    "id": "s050",
+    "sentence": "War leads to migration."
+   },
+   {
+    "id": "s051",
+    "sentence": "Gold does not surpass iron."
+   },
+   {
+    "id": "s052",
+    "sentence": "A motor does not generate rotation."
+   },
+   {
+    "id": "s053",
+    "sentence": "Law does not stop chaos."
+   },
+   {
+    "id": "s054",
+    "sentence": "People use markets for trade."
+   },
+   {
+    "id": "s055",
+    "sentence": "Overheating stops a fuse."
+   },
+   {
+    "id": "s056",
+    "sentence": "People use education for school."
+   },
+   {
+    "id": "s057",
+    "sentence": "Water affects fire."
+   },
+   {
+    "id": "s058",
+    "sentence": "A piston is not found inside a combustion engine."
+   },
+   {
+    "id": "s059",
+    "sentence": "A factory handles manufacturing, which needs energy."
+   }
+  ]
+ }
+}

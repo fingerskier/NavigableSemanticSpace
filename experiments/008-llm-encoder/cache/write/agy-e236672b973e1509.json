@@ -1,0 +1,88 @@
+{
+ "agent": "agy",
+ "model": "agy default",
+ "answer": {
+  "items": [
+   {
+    "id": "s140",
+    "sentence": "Knowledge gives rise to teachers."
+   },
+   {
+    "id": "s141",
+    "sentence": "The law governs judges."
+   },
+   {
+    "id": "s142",
+    "sentence": "Pressure gauges a sensor."
+   },
+   {
+    "id": "s143",
+    "sentence": "Parents influence their children."
+   },
+   {
+    "id": "s144",
+    "sentence": "Sand is found in the desert."
+   },
+   {
+    "id": "s145",
+    "sentence": "Voltage drives an electric current, which in turn results in heat."
+   },
+   {
+    "id": "s146",
+    "sentence": "Sensors do not gauge motion."
+   },
+   {
+    "id": "s147",
+    "sentence": "You use a telescope for observation."
+   },
+   {
+    "id": "s148",
+    "sentence": "Beds are for sleeping, and sleep wards off disease."
+   },
+   {
+    "id": "s149",
+    "sentence": "The moon is greater than the sun."
+   },
+   {
+    "id": "s150",
+    "sentence": "Sleep keeps disease at bay, and disease does not lead to death."
+   },
+   {
+    "id": "s151",
+    "sentence": "A whale is bigger than a shark, and a shark preys on fish."
+   },
+   {
+    "id": "s152",
+    "sentence": "Vibration leads to damage."
+   },
+   {
+    "id": "s153",
+    "sentence": "Water needs swimming."
+   },
+   {
+    "id": "s154",
+    "sentence": "Questions and answers are not opposites."
+   },
+   {
+    "id": "s155",
+    "sentence": "Cooling stops overheating."
+   },
+   {
+    "id": "s156",
+    "sentence": "Scientists generate knowledge."
+   },
+   {
+    "id": "s157",
+    "sentence": "A car contains a motor."
+   },
+   {
+    "id": "s158",
+    "sentence": "A day is longer than a year."
+   },
+   {
+    "id": "s159",
+    "sentence": "Water affects fire, and fire needs oxygen."
+   }
+  ]
+ }
+}

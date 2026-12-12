@@ -1,0 +1,88 @@
+{
+ "agent": "agy",
+ "model": "agy default",
+ "answer": {
+  "items": [
+   {
+    "id": "s160",
+    "sentence": "A coat doesn't keep the cold away."
+   },
+   {
+    "id": "s161",
+    "sentence": "A circuit doesn't include a switch."
+   },
+   {
+    "id": "s162",
+    "sentence": "A heart sits inside a human, and humans come with hands."
+   },
+   {
+    "id": "s163",
+    "sentence": "Disease keeps you from sleeping."
+   },
+   {
+    "id": "s164",
+    "sentence": "Sharks don't affect fish."
+   },
+   {
+    "id": "s165",
+    "sentence": "Combustion doesn't need fuel."
+   },
+   {
+    "id": "s166",
+    "sentence": "Cooperation and competition are opposites."
+   },
+   {
+    "id": "s167",
+    "sentence": "A patient affects the doctor."
+   },
+   {
+    "id": "s168",
+    "sentence": "Oil stops friction, and friction leads to wear."
+   },
+   {
+    "id": "s169",
+    "sentence": "Black and white are opposites."
+   },
+   {
+    "id": "s170",
+    "sentence": "Storms lead to floods."
+   },
+   {
+    "id": "s171",
+    "sentence": "People use bridges for movement."
+   },
+   {
+    "id": "s172",
+    "sentence": "Every artifact is a machine."
+   },
+   {
+    "id": "s173",
+    "sentence": "The eye doesn't gauge brightness."
+   },
+   {
+    "id": "s174",
+    "sentence": "Combustion generates energy."
+   },
+   {
+    "id": "s175",
+    "sentence": "Floods don't result in damage."
+   },
+   {
+    "id": "s176",
+    "sentence": "A car contains a motor, and that motor includes a rotor."
+   },
+   {
+    "id": "s177",
+    "sentence": "Motion keeps a wall away."
+   },
+   {
+    "id": "s178",
+    "sentence": "Above and below aren't opposites."
+   },
+   {
+    "id": "s179",
+    "sentence": "A virus doesn't affect a cell."
+   }
+  ]
+ }
+}
