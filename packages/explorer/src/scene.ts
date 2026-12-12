@@ -59,6 +59,8 @@ export class Scene3D {
   private axes: [number, number, number] = [0, 1, 2];
   onPick: (index: number) => void = () => {};
   onHover: (index: number, x: number, y: number) => void = () => {};
+  /** Fired when the user finishes rotating, panning or zooming. */
+  onViewChange: () => void = () => {};
 
   constructor(private canvas: HTMLCanvasElement, private overlay: HTMLElement) {
     this.renderer = new THREE.WebGLRenderer({ canvas, antialias: true, alpha: true });
@@ -67,6 +69,8 @@ export class Scene3D {
     this.controls = new OrbitControls(this.camera, canvas);
     this.controls.enableDamping = true;
     this.controls.addEventListener("change", () => (this.dirty = true));
+    this.controls.addEventListener("end", () => this.onViewChange());
+    canvas.addEventListener("wheel", () => this.onViewChange(), { passive: true });
     const box = new THREE.LineSegments(
       new THREE.EdgesGeometry(new THREE.BoxGeometry(2, 2, 2)),
       new THREE.LineBasicMaterial({ color: 0x3a3a3a }),
@@ -246,7 +250,8 @@ export class Scene3D {
       if (x < 0 || y < 0 || x > w || y > h) return;
       if (!force && taken.some((t) => box[0] < t[2] && box[2] > t[0] && box[1] < t[3] && box[3] > t[1])) return;
       taken.push(box);
-      html.push(`<span class="lbl ${kind}" style="left:${x.toFixed(1)}px;top:${y.toFixed(1)}px">${text}</span>`);
+      const safe = text.replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[c]!);
+      html.push(`<span class="lbl ${kind}" style="left:${x.toFixed(1)}px;top:${y.toFixed(1)}px">${safe}</span>`);
     };
     const fixedNames = new Set<string>();
     for (const l of this.fixedLabels) {

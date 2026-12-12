@@ -51,6 +51,11 @@ describe("codec", () => {
     expect(() => decodeStructure(Uint8Array.from([2, 1, 0, 0, 0, 0]))).toThrow();
     expect(() => decodeStructure(Uint8Array.from([1, 1, 0, 0, 0, 0, 0, 5, 2]))).toThrow();
     expect(() => encodeStructure({ landmarks: [[0, 0, 0, 0]], connections: [{ source: 0, target: 3, relation: 1 }] })).toThrow();
+    const two = [[0, 0, 0, 0], [1, 1, 1, 1]] as any;
+    for (const relation of [-1, 128, 1.5, NaN]) expect(() => encodeStructure({ landmarks: two, connections: [{ source: 0, target: 1, relation }] })).toThrow();
+    expect(() => encodeStructure({ landmarks: two, connections: [{ source: -1, target: 1, relation: 1 }] })).toThrow();
+    expect(() => encodeStructure({ landmarks: [[0, 0, 0, 256]], connections: [] })).toThrow();
+    expect(() => encodeStructure({ landmarks: [[0, 0, 0.5, 1]], connections: [] })).toThrow();
   });
 });
 
@@ -76,6 +81,13 @@ describe("topology", () => {
     const s1 = chain(A, B, C, 2);
     const s2: SemanticStructure = { landmarks: [[...C], [...A], [...B]], connections: [{ source: 2, target: 0, relation: 2 }, { source: 1, target: 2, relation: 2 }] };
     expect(shapeSignature(s1)).toBe(shapeSignature(s2));
+  });
+  it("separates one four-cycle from two two-cycles", () => {
+    const e = (source: number, target: number) => ({ source, target, relation: 2 });
+    const pts = [[...A], [...B], [...C], [...D]] as any;
+    const ring: SemanticStructure = { landmarks: pts, connections: [e(0, 1), e(1, 2), e(2, 3), e(3, 0)] };
+    const pairs: SemanticStructure = { landmarks: pts, connections: [e(0, 1), e(1, 0), e(2, 3), e(3, 2)] };
+    expect(shapeSignature(ring)).not.toBe(shapeSignature(pairs));
   });
   it("detects cycles", () => {
     expect(hasCycle(chain(A, B, C, 2))).toBe(false);
@@ -103,6 +115,11 @@ describe("language", () => {
     expect(parseText("The motor is overheating because of friction.", relations)).toEqual([
       { source: "friction", relation: code("causes"), target: "motor is overheating", negated: false },
     ]);
+  });
+  it("reads passive causation, with and without negation", () => {
+    expect(parseText("heat is caused by friction", relations)).toEqual([{ source: "friction", relation: code("causes"), target: "heat", negated: false }]);
+    expect(parseText("Heat is not caused by friction.", relations)).toEqual([{ source: "friction", relation: code("causes"), target: "heat", negated: true }]);
+    expect(parseText("failure due to wear", relations)[0]).toMatchObject({ source: "wear", target: "failure", negated: false });
   });
   it("splits several clauses", () => {
     const out = parseText("friction causes heat; heat causes expansion and lubrication prevents friction", relations);

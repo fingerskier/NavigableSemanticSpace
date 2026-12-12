@@ -30,7 +30,7 @@ Grouped by the claim each bears on. Entries marked ★ are in the whitepaper's o
 - Gentner, D. (1983). Structure-mapping: a theoretical framework for analogy. *Cognitive Science.* Analogy as shared relational structure. The theory behind Experiment 006.
 - Weisfeiler, B., Leman, A. (1968). The reduction of a graph to canonical form. The refinement used by `shapeSignature`.
 
-*Established:* graphs preserve role and direction. *NSS hypothesis:* that giving the nodes coordinates adds something. Experiments 003 and 004 say: not yet, beyond unseen words.
+*Established:* graphs preserve role and direction. *NSS hypothesis:* that giving the nodes coordinates adds something. Experiments 003 and 004 say: not yet.
 
 ## Composition in vectors
 

@@ -171,18 +171,18 @@ function drawStructure() {
       <div class="mono wire">${Array.from(wire, (b) => b.toString(16).padStart(2, "0")).join(" ")}</div>
       <h4>Shape</h4>
       <div class="mono wire">${esc(shapeSignature(s, world.relations))}${hasCycle(s) ? " · has a cycle" : ""}</div>
-      <p class="muted">Two structures with the same shape string have the same relational form, whatever they are about.</p>
+      <p class="muted">Structures with the same relational form always get the same shape string, whatever they are about. A matching string is strong evidence of the same form, not proof.</p>
       <div class="row"><button id="copy">Copy link</button><button id="clear">Clear</button><span id="copied" class="muted"></span></div>`
       : `<p class="muted">Nothing yet. Encode a sentence, press + beside a known relation, or connect two landmarks below.</p>`}
     <h4>Connect two landmarks</h4>
     <div class="connect">
-      <input id="c-source" type="text" list="labels" value="${esc(label(state.selected))}" aria-label="Source landmark" />
-      <input id="c-target" type="text" list="labels" placeholder="target" aria-label="Target landmark" />
+      <input id="c-source" type="text" list="label-options" value="${esc(label(state.selected))}" aria-label="Source landmark" />
+      <input id="c-target" type="text" list="label-options" placeholder="target" aria-label="Target landmark" />
       <div class="wide"><select id="c-relation" aria-label="Relation">${options}</select>
         <label class="check"><input id="c-not" type="checkbox" /> not</label><button id="c-add">Add</button></div>
     </div>
     <p id="c-error" class="muted"></p>
-    <datalist id="labels">${world.landmarks.map((l) => `<option value="${esc(l.label)}">`).join("")}</datalist>`;
+    <datalist id="label-options">${world.landmarks.map((l) => `<option value="${esc(l.label)}">`).join("")}</datalist>`;
 }
 
 function saveHash() {
@@ -209,10 +209,14 @@ function select(i: number, fly = true) {
 }
 
 // ------------------------------------------------------------------ encode
-async function locate(phrase: string, status: (m: string) => void): Promise<{ address: Address; exact: boolean }> {
+class SpaceChanged extends Error {}
+
+/** Text -> address in `space`. Throws if the user switched space while the encoder was working. */
+async function locate(phrase: string, space: string, status: (m: string) => void): Promise<{ address: Address; exact: boolean }> {
   const hit = world.byLabel.get(phrase);
   if (hit !== undefined) return { address: addr(hit), exact: true };
-  const [vector, projector] = await Promise.all([embed(phrase, status), world.projector(state.space)]);
+  const [vector, projector] = await Promise.all([embed(phrase, status), world.projector(space)]);
+  if (state.space !== space) throw new SpaceChanged();
   return { address: quantize(projector.encode(vector)), exact: false };
 }
 
@@ -220,6 +224,7 @@ async function encodeText() {
   const text = $<HTMLTextAreaElement>("text").value.trim();
   const status = (m: string) => ($("encode-status").textContent = m);
   const log: string[] = [];
+  const space = state.space;
   if (!text) return;
   $<HTMLButtonElement>("encode").disabled = true;
   try {
@@ -231,8 +236,10 @@ async function encodeText() {
     };
     if (clauses.length) {
       state.probe = null;
-      for (const c of clauses) {
-        const [s, t] = [await locate(c.source, status), await locate(c.target, status)];
+      // Locate everything first, commit afterwards: addresses from two spaces must never mix.
+      const found = [];
+      for (const c of clauses) found.push({ c, s: await locate(c.source, space, status), t: await locate(c.target, space, status) });
+      for (const { c, s, t } of found) {
         note(c.source, s);
         note(c.target, t);
         connect(s.address, c.relation, t.address, c.negated);
@@ -240,7 +247,7 @@ async function encodeText() {
       status(`${clauses.length} relation${clauses.length > 1 ? "s" : ""} added to the structure.`);
     } else {
       // No relation phrase: treat the whole text as one concept and show where it lands.
-      const found = await locate(text.toLowerCase().replace(/[.!?]+$/, ""), status);
+      const found = await locate(text.toLowerCase().replace(/[.!?]+$/, ""), space, status);
       state.probe = found.exact ? null : { text, address: found.address };
       const lex = nearest(world.lexTables[state.space], found.address, 5).map((n) => world.lexicon[n.index]);
       select(note(text, found), true);
@@ -248,7 +255,8 @@ async function encodeText() {
       status("No relation phrase found, so this was located as a single concept.");
     }
   } catch (e) {
-    status(`Could not load the sentence encoder (${(e as Error).message}). Exact landmark names still work.`);
+    if (e instanceof SpaceChanged) status("The space was switched while encoding. Nothing was added; press Encode again.");
+    else status(`Could not load the sentence encoder (${(e as Error).message}). Exact landmark names still work.`);
   }
   $("encode-log").innerHTML = log.join("");
   $<HTMLButtonElement>("encode").disabled = false;
@@ -335,6 +343,7 @@ function search(query: string) {
 }
 
 scene.onPick = (i) => select(i, false);
+scene.onViewChange = () => drawLandmark(); // on-screen distances depend on the camera
 scene.onHover = (i, x, y) => {
   const tip = $("tip");
   tip.hidden = i < 0;

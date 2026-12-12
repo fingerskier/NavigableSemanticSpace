@@ -24,12 +24,12 @@ All four start from the same 384-d sentence embedding and are fitted on a backgr
 |---|---|---|---:|---|
 | **Learned** | n1–n4 | Autoencoder with a neighbour-preserving loss | 24.7% | No |
 | **PCA** | pc1–pc4 | Directions of greatest variance | 15.3% | First one, roughly |
-| **Hybrid** | concrete, animate, res1, res2 | Two named, two fitted to the remainder | 14.5% | Two of four |
-| **Explicit** | concrete, dynamic, animate, positive | Each axis is the difference between two sets of pole words | 12.5% | Yes |
+| **Hybrid** | concrete, animate, res1, res2 | Two named, two fitted to the remainder | 14.8% | Two of four |
+| **Explicit** | concrete, dynamic, animate, positive | Each axis is the difference between two sets of pole words | 11.6% | Mostly |
 
 ### Explicit axes
 
-An axis is defined by twenty words: ten for each end. Its direction in embedding space is the difference of the two means. A concept's coordinate is its projection on that direction, scaled so three standard deviations of the lexicon span the axis. To add or change an axis, edit `EXPLICIT_AXES` in `python/nss/project.py` and re-run the export.
+An axis is defined by twenty words: ten for each end. Its direction in embedding space is the difference of the two means. A concept's coordinate is its projection on that direction, scaled so three standard deviations of the lexicon span the axis. Pole words must not be vocabulary labels, or the vocabulary is no longer held out; the code asserts this. To add or change an axis, edit `EXPLICIT_AXES` in `python/nss/project.py` and re-run the export.
 
 ### The learned space
 

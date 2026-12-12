@@ -28,9 +28,9 @@ Embeddings, the WordNet lexicon and the trained 4-D model are cached in `.cache/
 | # | Question | Status | One-line result |
 |---|---|---|---|
 | [001](001-dimensionality/README.md) | How many dimensions does the geometry need? | First pass done | Four dimensions keep about a quarter of each concept's neighbours. No collisions, but the geometry is coarse. |
-| [002](002-axes/README.md) | Explicit, learned or hybrid axes? | First pass done | Named axes are readable and hold 3% of the variance. Learned axes keep twice the neighbours and cannot be named. |
+| [002](002-axes/README.md) | Explicit, learned or hybrid axes? | First pass done | Named axes are mostly readable and hold 3% of the variance. Learned axes keep twice the neighbours and cannot be named. |
 | [003](003-compositionality/README.md) | One point or a structure? | First pass done | A sentence vector's nearest neighbour is its own reversal 86% of the time. A 72-bit structure decodes exactly. |
-| [004](004-compression/README.md) | Is it smaller, and what do coordinates buy over ids? | First pass done | Smaller in bytes, larger in LLM tokens. Coordinates beat ids only for words the dictionary lacks. |
+| [004](004-compression/README.md) | Is it smaller, and what do coordinates buy over ids? | First pass done | Smaller in bytes, larger in LLM tokens. Coordinates have not yet beaten integer ids on any measure. |
 | 005 | Can people navigate it? | Not started | Needs the explorer in front of users. |
 | 006 | Does shape find analogies? | Not started | `shapeSignature` in `@nss/core` is the first tool for it. |
 | 007 | Do nested spaces help? | Not started | 001 and 004 are the motivation. |

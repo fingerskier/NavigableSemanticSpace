@@ -8,12 +8,12 @@ The whitepaper is a sound research plan. Its best property is that it says how i
 
 - **Structure is confirmed.** Representing a proposition as landmarks and typed, directed connections preserves direction and negation that a single embedding blurs, at a small fraction of the bits (Experiment 003).
 - **Four-dimensional global geometry is not.** Four dimensions give every concept a distinct address but keep only about a quarter of its neighbours (Experiment 001).
-- **The paper does not yet separate what geometry does from what a dictionary does.** In every experiment so far, a knowledge graph with integer ids matches or beats coordinates, except for words outside the dictionary (Experiment 004). This is the most important gap, and the paper should confront it directly.
+- **The paper does not yet separate what geometry does from what a dictionary does.** In every measurement so far, a knowledge graph with integer ids matches or beats coordinates (Experiment 004). This is the most important gap, and the paper should confront it directly.
 
 ## What the paper gets right
 
 1. **It separates address capacity from semantic capacity** (section 5.2). Experiment 001 bears this out: no collisions among 487 concepts at 32 bits, and 16 bits would do, yet the geometry is coarse.
-2. **It refuses to fix the axes early** (section 5.1). Experiment 002 shows a real trade: named axes are readable and hold 3% of the variance; learned axes keep twice the neighbours and have no names.
+2. **It refuses to fix the axes early** (section 5.1). Experiment 002 shows a real trade: named axes are mostly readable and hold 3% of the variance; learned axes keep twice the neighbours and have no names.
 3. **It separates identity from position** (section 13.1). Two trainings of the same model agree on 32% of neighbour sets, so positions must be free to change under stable identities.
 4. **It insists on counting the dictionary** (Experiment 004 in the plan). The dictionary is 5.9 kB and is repaid after about 570 propositions.
 5. **It plans for failure** (section 18).
@@ -31,10 +31,11 @@ The experiments confirm the first and find the second idle for known concepts. A
 
 | Coordinates give | Evidence |
 |---|---|
-| An address for a concept the dictionary lacks | 004 D: decodes to a related landmark, cosine 0.38 against 0.24 chance and 0.54 best possible |
+| An address for a concept the dictionary lacks | Partly. 004 D: decodes to a related landmark (cosine 0.38 against 0.24 chance), but a sender holding the dictionary does better by choosing a landmark and sending its id (0.54) |
+| An address that needs no dictionary on the sending side | True by construction; value not measured |
 | A space a person can look at and move through | Explorer; not yet measured (Experiment 005) |
-| Graceful loss of precision | Not shown. A hierarchy-ordered id degrades more gracefully (004 B) |
-| Robustness to noise | Not shown. Equal to ids (004 C) |
+| Graceful loss of precision | Not shown. A hierarchy-ordered id stays in the right family far more often (004 B) |
+| Robustness to noise | Not shown. Ids are slightly better: 39% against 35% exact at 10% bit errors (004 C) |
 
 Suggested revision to section 3: split the hypothesis in two (H1 structure, H2 low-dimensional addressing) and give each its own test. See [theory.md](theory.md).
 
@@ -50,7 +51,7 @@ A side effect worth noting for the opening epigraph: the orthographic shorthand 
 
 ### 4. Variable resolution has a simpler rival
 
-Section 7 proposes nested subspaces for abstraction. Experiment 004 B shows that numbering concepts in tree order and dropping low bits already gives abstraction that degrades well (93% same family at 8 of 9 bits). Nested spaces need to beat that baseline, not flat coordinates. The suggestion that follows is to combine them: let the high bits of an address name a region of the tree and the low bits be a learned local coordinate.
+Section 7 proposes nested subspaces for abstraction. Experiment 004 B shows that numbering concepts in tree order and dropping low bits keeps the receiver in the right family (93% at 8 of 9 bits), where a learned coordinate at equal bits manages 44%. Neither returns the more general concept: truncating *motor*'s id gives *electric motor*. So nested spaces have a baseline to beat on locality and an open field on abstraction. The suggestion that follows is to combine them: let the high bits of an address name the parent region and the low bits be a learned local coordinate, so that a prefix is the abstraction.
 
 ### 5. Phrases need structure too
 
@@ -67,7 +68,7 @@ The explorer's sample sentence, "The motor is overheating because of friction", 
 
 ## Suggested next steps, in order
 
-1. **Experiment 007, hierarchical addresses.** It answers the two weakest results (coarse 4-d geometry; ids beating coordinates on resolution) with one design.
+1. **Experiment 007, hierarchical addresses.** It answers the two weakest results (coarse 4-d geometry; truncation that does not abstract) with one design.
 2. **Reified structures** in the data model and wire format, so a connection can take a structure as an end.
 3. **Experiment 006, structural analogy**, which uses only topology, the part that works. `shapeSignature` in `@nss/core` is ready for it.
 4. **A frontier-model encoder** (text to structure) behind the same interface as the current rule-based reader, to measure real parsing error, which Experiment 003 leaves out.

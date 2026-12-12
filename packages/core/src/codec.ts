@@ -16,13 +16,15 @@ export function encodeStructure(s: SemanticStructure): Uint8Array {
   const L = s.landmarks.length;
   const C = s.connections.length;
   if (L > 255 || C > 255) throw new Error("structure too large for wire format v0");
+  const byte = (v: number) => Number.isInteger(v) && v >= 0 && v <= 255;
+  for (const a of s.landmarks) if (a.length !== 4 || !a.every(byte)) throw new Error("address components must be integers 0..255");
   const out = new Uint8Array(2 + 4 * L + 3 * C);
   out[0] = L;
   out[1] = C;
   s.landmarks.forEach((a, i) => out.set(a, 2 + 4 * i));
   s.connections.forEach((c, i) => {
-    if (c.relation > 127) throw new Error("relation code out of range");
-    if (c.source >= L || c.target >= L) throw new Error("connection refers to a missing landmark");
+    if (!Number.isInteger(c.relation) || c.relation < 0 || c.relation > 127) throw new Error("relation code must be an integer 0..127");
+    if (![c.source, c.target].every((v) => Number.isInteger(v) && v >= 0 && v < L)) throw new Error("connection refers to a missing landmark");
     out.set([c.source, c.target, (c.negated ? 0x80 : 0) | c.relation], 2 + 4 * L + 3 * i);
   });
   return out;

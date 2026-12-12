@@ -23,7 +23,7 @@ What the first experiments say, in brief:
 
 - **Structure works.** A proposition stored as two landmarks and a typed connection is read back exactly from 72 bits. A sentence embedding squeezed to 72 bits gives 2.5%, and at full size 54%; its nearest neighbour is its own reversal 86% of the time.
 - **Four dimensions give addresses, not geometry.** Every concept gets a distinct 32-bit address, but only about a quarter of its neighbours stay near.
-- **Coordinates have yet to beat plain identifiers**, except for words outside the dictionary. A knowledge-graph triple is smaller, and a tree-ordered id abstracts more gracefully.
+- **Coordinates have yet to beat plain identifiers** on size, resolution, noise or unseen words. What remains in their favour, a space people can navigate, is not yet measured.
 - **It saves bytes, not tokens.** NSS binary is 56% the size of English; written as text for a language model it costs seven times the tokens.
 
 ```sh

@@ -61,27 +61,33 @@ def fit_random(x: np.ndarray, d: int, seed: int = SEED) -> Linear:
 # Explicit, human-named axes: each is the difference between two pole-word centroids.
 EXPLICIT_AXES: dict[str, tuple[list[str], list[str]]] = {
     "concrete": (
-        ["rock", "table", "hand", "tree", "metal", "water", "physical object", "body", "tool", "building"],
-        ["idea", "truth", "justice", "theory", "freedom", "meaning", "concept", "thought", "principle", "quality"],
+        ["boulder", "desk", "finger", "shrub", "brick", "puddle", "tangible thing", "body", "utensil", "pebble"],
+        ["notion", "honesty", "fairness", "hypothesis", "liberty", "significance", "concept", "thought", "principle", "essence"],
     ),
     "dynamic": (
-        ["motion", "running", "explosion", "change", "action", "flow", "event", "activity", "process", "moving"],
-        ["rest", "stillness", "stable", "permanent", "fixed", "static", "thing", "structure", "constant", "unchanging"],
+        ["moving", "sprinting", "eruption", "change", "activity", "flow", "happening", "surge", "transition", "rushing"],
+        ["stillness", "stable", "permanent", "fixed", "static", "thing", "constant", "unchanging", "motionless", "stationary"],
     ),
     "animate": (
-        ["person", "animal", "alive", "human", "creature", "agent", "people", "organism", "someone", "living being"],
-        ["object", "mineral", "inanimate", "material", "machine", "device", "substance", "something", "lifeless", "equipment"],
+        ["person", "creature", "alive", "people", "agent", "organism", "someone", "living being", "beast", "villager"],
+        ["object", "mineral", "inanimate", "material", "device", "something", "lifeless", "equipment", "gadget", "item"],
     ),
     "positive": (
-        ["good", "joy", "health", "safe", "love", "benefit", "success", "pleasant", "peace", "beautiful"],
-        ["bad", "pain", "disease", "danger", "hate", "harm", "failure", "unpleasant", "war", "ugly"],
+        ["good", "delight", "wellbeing", "safe", "affection", "benefit", "success", "pleasant", "harmony", "beautiful"],
+        ["bad", "pain", "illness", "hazard", "hatred", "harm", "defeat", "unpleasant", "conflict", "ugly"],
     ),
 }
+# None of these pole words is in the controlled vocabulary, so the vocabulary stays held out.
 
 
 def explicit_directions(names: list[str]) -> np.ndarray:
+    from .data import load_vocabulary
+
+    held_out = set(load_vocabulary().labels)
     dirs = []
     for name in names:
+        leaked = held_out & set(sum(EXPLICIT_AXES[name], []))
+        assert not leaked, f"pole words in the held-out vocabulary: {leaked}"
         pos, neg = EXPLICIT_AXES[name]
         v = embed(pos, f"pole_{name}_p").mean(0) - embed(neg, f"pole_{name}_n").mean(0)
         dirs.append(v / np.linalg.norm(v))

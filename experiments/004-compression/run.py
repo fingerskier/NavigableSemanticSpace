@@ -72,6 +72,7 @@ X = embed(vocab.labels, "vocab")
 cos = X @ X.T
 dom = np.array([vocab.domain(i) for i in range(N)])
 fam = [vocab.family(i) | {i} for i in range(N)]
+anc = [set(vocab.ancestors(i)) | {i} for i in range(N)]
 A = addr.astype(np.int32)
 
 
@@ -90,7 +91,9 @@ ids = {"ids, random order": rng.permutation(N), "ids, hierarchy order": dfs_orde
 def score(true: np.ndarray, got: np.ndarray) -> dict:
     return {"exact": float(np.mean(true == got)), "mean_cosine": float(cos[true, got].mean()),
             "same_family": float(np.mean([g in fam[t] for t, g in zip(true, got)])),
-            "same_domain": float(np.mean(dom[true] == dom[got]))}
+            "same_domain": float(np.mean(dom[true] == dom[got])),
+            # abstraction proper: the receiver got the concept itself or something more general
+            "self_or_ancestor": float(np.mean([g in anc[t] for t, g in zip(true, got)]))}
 
 
 # ---- Part B: resolution by truncation --------------------------------------------------
@@ -126,8 +129,11 @@ out["C_noise"] = noise
 out["chance"] = score(everyone, rng.permutation(N))
 
 # ---- Part D: concepts the dictionary has never seen ------------------------------------
-# An id scheme cannot address a word outside its table. A coordinate scheme can: encode the
-# word, send 4 bytes, and the receiver takes the nearest landmark it does know.
+# Two senders, both holding the sentence encoder, meet a word that is not a landmark.
+#   coordinate sender: projects the word to 4-D and sends the address (no landmark table needed);
+#                      the receiver takes the nearest landmark.
+#   id sender:         also holds the landmark table, picks the nearest landmark in the full
+#                      384-d space, and sends its 9-bit id. This is "best_possible" below.
 lex = load_lexicon(20000, set(vocab.labels))[:3000]
 XL = embed(lex, "lex3000")
 sim = XL @ X.T

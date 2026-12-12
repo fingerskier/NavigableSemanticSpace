@@ -55,7 +55,13 @@ export function parseText(text: string, relations: Relation[]): ParsedClause[] {
     .filter(Boolean);
   const out: ParsedClause[] = [];
   for (const clause of clauses) {
-    const because = causes && clause.match(/^(.+?)\s+(?:because of|due to|caused by|because)\s+(.+)$/);
+    // "heat is caused by friction", "heat is not caused by friction": passive, optional copula and negation.
+    const passive = causes && clause.match(/^(.+?)\s+(?:(?:is|are|was|were)\s+)?(not\s+)?(?:caused by|due to)\s+(.+)$/);
+    if (passive) {
+      out.push({ source: cleanPhrase(passive[3]), relation: causes.code, target: cleanPhrase(passive[1]), negated: !!passive[2] });
+      continue;
+    }
+    const because = causes && clause.match(/^(.+?)\s+(?:because of|because)\s+(.+)$/);
     if (because) {
       out.push({ source: cleanPhrase(because[2]), relation: causes.code, target: cleanPhrase(because[1]), negated: false });
       continue;

@@ -31,11 +31,13 @@ The whitepaper (section 9) lists twelve candidate operators. This maps each to w
 
 ## Shape
 
-`shapeSignature` runs Weisfeiler-Leman colour refinement over the typed, directed graph and returns a canonical string. Two structures with the same string have the same form:
+`shapeSignature` runs Weisfeiler-Leman colour refinement over the typed, directed graph and returns a string. Structures with the same form always get the same string:
 
 ```
 friction → causes → heat → causes → expansion
 poverty  → causes → hunger → causes → death
 ```
 
-Both are `3[c0,c1,c2]{c1>2>c0,c2>2>c1}`. This is the starting point for Experiment 006. It answers "same or different"; a graded measure of structural similarity (graph edit distance, or a kernel) is still to do.
+Both are `3/1[c0,c1,c2]{c1>2>c0,c2>2>c1}`: three landmarks, one connected piece, a chain of two *causes*. The converse is not guaranteed. Colour refinement cannot separate some regular graphs, so equal strings are strong evidence of the same form and not proof; the component count in the string removes the commonest collisions. A real isomorphism check should confirm any match that matters.
+
+This is the starting point for Experiment 006. It answers "probably same or certainly different"; a graded measure of structural similarity (graph edit distance, or a kernel) is still to do.

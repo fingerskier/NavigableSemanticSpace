@@ -1,10 +1,23 @@
 import type { Relation, SemanticStructure } from "./types.ts";
 
+/** Number of connected components, ignoring edge direction. */
+export function componentCount(s: SemanticStructure): number {
+  const root = s.landmarks.map((_, i) => i);
+  const find = (v: number): number => (root[v] === v ? v : (root[v] = find(root[v])));
+  for (const e of s.connections) root[find(e.source)] = find(e.target);
+  return new Set(root.map((_, i) => find(i))).size;
+}
+
 /**
- * Shape signature: a label that is equal for two structures with the same relational form,
- * whatever landmarks they mention. Weisfeiler-Leman colour refinement over typed, directed
- * edges. Equal signatures do not prove isomorphism in general, but for the small graphs
- * propositions produce they are a reliable test. (README 6.2; Experiment 006.)
+ * Shape signature: a label that is equal for any two structures with the same relational
+ * form, whatever landmarks they mention. Weisfeiler-Leman colour refinement over typed,
+ * directed edges, plus the component count.
+ *
+ * It is a filter, not a proof. Different signatures mean different forms. Equal signatures
+ * mean "probably the same form": colour refinement cannot separate some regular graphs
+ * (two triangles from one hexagon would collide without the component count, and other
+ * such pairs remain). Confirm a match with a real isomorphism test when it matters.
+ * (README 6.2; Experiment 006.)
  */
 export function shapeSignature(s: SemanticStructure, relations?: Relation[]): string {
   const n = s.landmarks.length;
@@ -35,7 +48,7 @@ export function shapeSignature(s: SemanticStructure, relations?: Relation[]): st
     if (sym) ends.sort();
     return `${ends[0]}${sym ? "~" : ">"}${e.relation}${e.negated ? "!" : ""}>${ends[1]}`;
   });
-  return `${n}[${[...colour].sort().join(",")}]{${edges.sort().join(",")}}`;
+  return `${n}/${componentCount(s)}[${[...colour].sort().join(",")}]{${edges.sort().join(",")}}`;
 }
 
 /** Same form with the relation types erased: "a chain of three", "a fork", "a cycle". */

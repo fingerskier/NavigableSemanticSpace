@@ -56,7 +56,8 @@
    "exact": 1.0,
    "mean_cosine": 1.0,
    "same_family": 1.0,
-   "same_domain": 1.0
+   "same_domain": 1.0,
+   "self_or_ancestor": 1.0
   },
   {
    "scheme": "4-D address",
@@ -64,7 +65,8 @@
    "exact": 1.0,
    "mean_cosine": 1.0,
    "same_family": 1.0,
-   "same_domain": 1.0
+   "same_domain": 1.0,
+   "self_or_ancestor": 1.0
   },
   {
    "scheme": "4-D address",
@@ -72,7 +74,8 @@
    "exact": 0.9938398357289527,
    "mean_cosine": 0.9955875277519226,
    "same_family": 0.997946611909651,
-   "same_domain": 0.997946611909651
+   "same_domain": 0.997946611909651,
+   "self_or_ancestor": 0.9938398357289527
   },
   {
    "scheme": "4-D address",
@@ -80,7 +83,8 @@
    "exact": 0.9815195071868583,
    "mean_cosine": 0.9887427091598511,
    "same_family": 0.9876796714579056,
-   "same_domain": 0.9917864476386037
+   "same_domain": 0.9917864476386037,
+   "self_or_ancestor": 0.9815195071868583
   },
   {
    "scheme": "4-D address",
@@ -88,7 +92,8 @@
    "exact": 0.8316221765913757,
    "mean_cosine": 0.9050905108451843,
    "same_family": 0.8809034907597536,
-   "same_domain": 0.9014373716632443
+   "same_domain": 0.9014373716632443,
+   "self_or_ancestor": 0.8357289527720739
   },
   {
    "scheme": "4-D address",
@@ -96,7 +101,8 @@
    "exact": 0.3347022587268994,
    "mean_cosine": 0.5874183773994446,
    "same_family": 0.44353182751540043,
-   "same_domain": 0.5852156057494866
+   "same_domain": 0.5852156057494866,
+   "self_or_ancestor": 0.351129363449692
   },
   {
    "scheme": "4-D address",
@@ -104,7 +110,8 @@
    "exact": 0.03285420944558522,
    "mean_cosine": 0.3610078990459442,
    "same_family": 0.13141683778234087,
-   "same_domain": 0.2546201232032854
+   "same_domain": 0.2546201232032854,
+   "self_or_ancestor": 0.07392197125256673
   },
   {
    "scheme": "ids, random order",
@@ -112,7 +119,8 @@
    "exact": 1.0,
    "mean_cosine": 1.0,
    "same_family": 1.0,
-   "same_domain": 1.0
+   "same_domain": 1.0,
+   "self_or_ancestor": 1.0
   },
   {
    "scheme": "ids, random order",
@@ -120,7 +128,8 @@
    "exact": 0.5010266940451745,
    "mean_cosine": 0.6341793537139893,
    "same_family": 0.5133470225872689,
-   "same_domain": 0.5482546201232033
+   "same_domain": 0.5482546201232033,
+   "self_or_ancestor": 0.5092402464065708
   },
   {
    "scheme": "ids, random order",
@@ -128,7 +137,8 @@
    "exact": 0.25051334702258726,
    "mean_cosine": 0.44875627756118774,
    "same_family": 0.2731006160164271,
-   "same_domain": 0.33675564681724846
+   "same_domain": 0.33675564681724846,
+   "self_or_ancestor": 0.2587268993839836
   },
   {
    "scheme": "ids, random order",
@@ -136,7 +146,8 @@
    "exact": 0.12525667351129363,
    "mean_cosine": 0.35334593057632446,
    "same_family": 0.1457905544147844,
-   "same_domain": 0.19301848049281314
+   "same_domain": 0.19301848049281314,
+   "self_or_ancestor": 0.12525667351129363
   },
   {
    "scheme": "ids, random order",
@@ -144,7 +155,8 @@
    "exact": 0.06365503080082136,
    "mean_cosine": 0.3068854510784149,
    "same_family": 0.08008213552361396,
-   "same_domain": 0.1375770020533881
+   "same_domain": 0.1375770020533881,
+   "self_or_ancestor": 0.07597535934291581
   },
   {
    "scheme": "ids, random order",
@@ -152,7 +164,8 @@
    "exact": 0.03285420944558522,
    "mean_cosine": 0.27843594551086426,
    "same_family": 0.057494866529774126,
-   "same_domain": 0.10677618069815195
+   "same_domain": 0.10677618069815195,
+   "self_or_ancestor": 0.045174537987679675
   },
   {
    "scheme": "ids, random order",
@@ -160,7 +173,8 @@
    "exact": 0.01642710472279261,
    "mean_cosine": 0.2701140344142914,
    "same_family": 0.043121149897330596,
-   "same_domain": 0.14168377823408623
+   "same_domain": 0.14168377823408623,
+   "self_or_ancestor": 0.01642710472279261
   },
   {
    "scheme": "ids, hierarchy order",
@@ -168,7 +182,8 @@
    "exact": 1.0,
    "mean_cosine": 1.0,
    "same_family": 1.0,
-   "same_domain": 1.0
+   "same_domain": 1.0,
+   "self_or_ancestor": 1.0
   },
   {
    "scheme": "ids, hierarchy order",
@@ -176,7 +191,8 @@
    "exact": 0.5010266940451745,
    "mean_cosine": 0.7084586024284363,
    "same_family": 0.9322381930184805,
-   "same_domain": 0.9774127310061602
+   "same_domain": 0.9774127310061602,
+   "self_or_ancestor": 0.5010266940451745
   },
   {
    "scheme": "ids, hierarchy order",
@@ -184,7 +200,8 @@
    "exact": 0.25051334702258726,
    "mean_cosine": 0.5504087805747986,
    "same_family": 0.864476386036961,
-   "same_domain": 0.9568788501026694
+   "same_domain": 0.9568788501026694,
+   "self_or_ancestor": 0.28952772073921973
   },
   {
    "scheme": "ids, hierarchy order",
@@ -192,7 +209,8 @@
    "exact": 0.12525667351129363,
    "mean_cosine": 0.44980236887931824,
    "same_family": 0.731006160164271,
-   "same_domain": 0.917864476386037
+   "same_domain": 0.917864476386037,
+   "self_or_ancestor": 0.16837782340862423
   },
   {
    "scheme": "ids, hierarchy order",
@@ -200,7 +218,8 @@
    "exact": 0.06365503080082136,
    "mean_cosine": 0.38442471623420715,
    "same_family": 0.5441478439425051,
-   "same_domain": 0.8829568788501027
+   "same_domain": 0.8829568788501027,
+   "self_or_ancestor": 0.09240246406570841
   },
   {
    "scheme": "ids, hierarchy order",
@@ -208,7 +227,8 @@
    "exact": 0.03285420944558522,
    "mean_cosine": 0.3449814021587372,
    "same_family": 0.30390143737166325,
-   "same_domain": 0.7946611909650924
+   "same_domain": 0.7946611909650924,
+   "self_or_ancestor": 0.045174537987679675
   },
   {
    "scheme": "ids, hierarchy order",
@@ -216,7 +236,8 @@
    "exact": 0.01642710472279261,
    "mean_cosine": 0.2926798164844513,
    "same_family": 0.24229979466119098,
-   "same_domain": 0.5010266940451745
+   "same_domain": 0.5010266940451745,
+   "self_or_ancestor": 0.06365503080082136
   }
  ],
  "C_noise": [
@@ -226,7 +247,8 @@
    "exact": 0.9502464065708419,
    "mean_cosine": 0.9674921631813049,
    "same_family": 0.9555441478439425,
-   "same_domain": 0.9643018480492813
+   "same_domain": 0.9643018480492813,
+   "self_or_ancestor": 0.9513860369609857
   },
   {
    "scheme": "ids, random order (9 bits)",
@@ -234,7 +256,8 @@
    "exact": 0.9552566735112936,
    "mean_cosine": 0.9671326279640198,
    "same_family": 0.9566221765913757,
-   "same_domain": 0.959917864476386
+   "same_domain": 0.959917864476386,
+   "self_or_ancestor": 0.9556365503080082
   },
   {
    "scheme": "ids, hierarchy order (9 bits)",
@@ -242,7 +265,8 @@
    "exact": 0.9558418891170432,
    "mean_cosine": 0.9694380164146423,
    "same_family": 0.9679158110882957,
-   "same_domain": 0.9772484599589323
+   "same_domain": 0.9772484599589323,
+   "self_or_ancestor": 0.9571252566735113
   },
   {
    "scheme": "4-D address (32 bits)",
@@ -250,7 +274,8 @@
    "exact": 0.8155133470225873,
    "mean_cosine": 0.8795464634895325,
    "same_family": 0.8353490759753593,
-   "same_domain": 0.8671663244353183
+   "same_domain": 0.8671663244353183,
+   "self_or_ancestor": 0.8193223819301848
   },
   {
    "scheme": "ids, random order (9 bits)",
@@ -258,7 +283,8 @@
    "exact": 0.8332340862422998,
    "mean_cosine": 0.8777599334716797,
    "same_family": 0.8377104722792608,
-   "same_domain": 0.84935318275154
+   "same_domain": 0.84935318275154,
+   "self_or_ancestor": 0.8344558521560574
   },
   {
    "scheme": "ids, hierarchy order (9 bits)",
@@ -266,7 +292,8 @@
    "exact": 0.8330390143737166,
    "mean_cosine": 0.8840987682342529,
    "same_family": 0.8751232032854209,
-   "same_domain": 0.9111909650924025
+   "same_domain": 0.9111909650924025,
+   "self_or_ancestor": 0.8381827515400411
   },
   {
    "scheme": "4-D address (32 bits)",
@@ -274,7 +301,8 @@
    "exact": 0.5921252566735113,
    "mean_cosine": 0.7308439612388611,
    "same_family": 0.6322895277207392,
-   "same_domain": 0.699876796714579
+   "same_domain": 0.699876796714579,
+   "self_or_ancestor": 0.6001950718685831
   },
   {
    "scheme": "ids, random order (9 bits)",
@@ -282,7 +310,8 @@
    "exact": 0.6306262833675564,
    "mean_cosine": 0.7288335561752319,
    "same_family": 0.6401334702258726,
-   "same_domain": 0.667135523613963
+   "same_domain": 0.667135523613963,
+   "self_or_ancestor": 0.6338398357289527
   },
   {
    "scheme": "ids, hierarchy order (9 bits)",
@@ -290,7 +319,8 @@
    "exact": 0.6311909650924025,
    "mean_cosine": 0.7424600720405579,
    "same_family": 0.7145379876796715,
-   "same_domain": 0.7931930184804928
+   "same_domain": 0.7931930184804928,
+   "self_or_ancestor": 0.6416837782340863
   },
   {
    "scheme": "4-D address (32 bits)",
@@ -298,7 +328,8 @@
    "exact": 0.34671457905544145,
    "mean_cosine": 0.5617372989654541,
    "same_family": 0.4028952772073922,
-   "same_domain": 0.5041478439425051
+   "same_domain": 0.5041478439425051,
+   "self_or_ancestor": 0.35829568788501026
   },
   {
    "scheme": "ids, random order (9 bits)",
@@ -306,7 +337,8 @@
    "exact": 0.3867453798767967,
    "mean_cosine": 0.5494267344474792,
    "same_family": 0.40263860369609855,
-   "same_domain": 0.44637577002053386
+   "same_domain": 0.44637577002053386,
+   "self_or_ancestor": 0.3918069815195072
   },
   {
    "scheme": "ids, hierarchy order (9 bits)",
@@ -314,14 +346,16 @@
    "exact": 0.39016427104722795,
    "mean_cosine": 0.570201575756073,
    "same_family": 0.5081519507186858,
-   "same_domain": 0.6291683778234086
+   "same_domain": 0.6291683778234086,
+   "self_or_ancestor": 0.4054722792607803
   }
  ],
  "chance": {
   "exact": 0.0,
   "mean_cosine": 0.26396793127059937,
   "same_family": 0.01642710472279261,
-  "same_domain": 0.08213552361396304
+  "same_domain": 0.08213552361396304,
+  "self_or_ancestor": 0.004106776180698152
  },
  "D_open_vocabulary": {
   "n_unseen_words": 3000,

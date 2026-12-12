@@ -31,6 +31,7 @@ Placing a concept is neural: sentence encoder, then projection. Reading the rela
 | `friction causes heat` | exact |
 | `the vaccine does not prevent infection` | exact, negated |
 | `friction causes heat; heat causes expansion` | two connections sharing a landmark |
+| `heat is not caused by friction` | *friction* does not cause *heat* |
 | `the motor is overheating because of friction` | *friction* causes [*motor is overheating*], and the bracketed phrase lands on the nearest landmark, which is *voltage* |
 | `despite the heat, the motor ran` | no relation phrase found, so the whole text is located as one concept |
 

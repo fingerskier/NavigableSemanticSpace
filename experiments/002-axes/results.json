@@ -2,83 +2,83 @@
  "spaces": {
   "explicit": {
    "metrics": {
-    "knn_recall@10": 0.12484599589322383,
-    "trustworthiness@10": 0.6785574458726464,
-    "spearman": 0.21089972530921597,
-    "family_p@5": 0.1162217659137577,
-    "domain_purity@10": 0.23675564681724845,
+    "knn_recall@10": 0.11601642710472279,
+    "trustworthiness@10": 0.6757719802892164,
+    "spearman": 0.24490963459894796,
+    "family_p@5": 0.09075975359342917,
+    "domain_purity@10": 0.21724845995893224,
     "collisions": 0,
-    "knn_recall@10_quantized": 0.12566735112936347,
-    "median_nn_gap_steps": 21.72845385968685
+    "knn_recall@10_quantized": 0.11683778234086242,
+    "median_nn_gap_steps": 20.729050487279892
    },
    "axes": [
     {
      "axis": "concrete",
      "low": [
-      "meaning",
       "theory",
-      "truth",
-      "idea",
       "fact",
-      "freedom",
+      "reasoning",
       "time concept",
-      "justice"
+      "belief",
+      "cognition",
+      "effect",
+      "idea"
      ],
      "high": [
-      "physical object",
-      "wrench",
+      "wood",
+      "furniture",
+      "printer",
+      "sand",
       "screwdriver",
-      "table",
       "plastic",
-      "metal",
-      "steel",
-      "tree"
+      "grass",
+      "stone"
      ]
     },
     {
      "axis": "dynamic",
      "low": [
       "frequency",
-      "shelf",
+      "vibration",
+      "equilibrium",
       "dependence",
-      "structure",
-      "rest",
-      "strength",
-      "sleep",
-      "shame"
+      "property right",
+      "freezing",
+      "temperature",
+      "property"
      ],
      "high": [
-      "process",
-      "dance",
-      "motion",
+      "plan",
+      "flood",
       "running",
-      "physical process",
-      "movement",
-      "walking",
-      "swimming"
+      "cutting",
+      "pump",
+      "swimming",
+      "process",
+      "social process"
      ]
     },
     {
      "axis": "animate",
      "low": [
-      "gear",
       "hardness",
-      "steel",
       "aluminum",
-      "volume",
-      "machine part",
+      "gear",
       "copper",
-      "shaft"
+      "steel",
+      "volume",
+      "microscope",
+      "metal"
      ],
      "high": [
-      "person role",
       "human",
-      "bird",
-      "insect",
-      "lizard",
-      "dog",
+      "person role",
+      "leader",
       "animal",
-      "reptile"
+      "butterfly",
+      "teacher",
+      "sparrow",
+      "insect"
      ]
     },
     {
@@ -86,153 +86,153 @@
      "low": [
       "enemy",
       "hate",
-      "disease",
-      "injury",
-      "failure",
-      "death",
       "anger",
-      "disgust"
+      "death",
+      "injury",
+      "poison",
+      "opposition",
+      "disease"
      ],
      "high": [
-      "love",
       "joy",
       "beauty",
-      "peace",
-      "transfer",
-      "hope",
-      "curiosity",
-      "rest"
+      "thermometer",
+      "heating",
+      "reproduction",
+      "love",
+      "sensor",
+      "cooling"
      ]
     }
    ],
    "axis_correlation": [
     [
      1.0,
-     0.043,
-     -0.197,
-     -0.113
+     -0.001,
+     -0.116,
+     -0.167
     ],
     [
-     0.043,
+     -0.001,
      1.0,
-     0.033,
-     -0.073
+     0.113,
+     -0.118
     ],
     [
-     -0.197,
-     0.033,
+     -0.116,
+     0.113,
      1.0,
-     0.027
+     -0.111
     ],
     [
-     -0.113,
-     -0.073,
-     0.027,
+     -0.167,
+     -0.118,
+     -0.111,
      1.0
     ]
    ]
   },
   "hybrid": {
    "metrics": {
-    "knn_recall@10": 0.1449691991786448,
-    "trustworthiness@10": 0.723111394670772,
-    "spearman": 0.26864646290891125,
-    "family_p@5": 0.12443531827515399,
-    "domain_purity@10": 0.26262833675564684,
+    "knn_recall@10": 0.14763860369609857,
+    "trustworthiness@10": 0.7369847204409015,
+    "spearman": 0.29891648252520764,
+    "family_p@5": 0.11991786447638604,
+    "domain_purity@10": 0.25297741273100616,
     "collisions": 0,
-    "knn_recall@10_quantized": 0.14640657084188913,
-    "median_nn_gap_steps": 19.651365615427494
+    "knn_recall@10_quantized": 0.1486652977412731,
+    "median_nn_gap_steps": 19.281559959053993
    },
    "axes": [
     {
      "axis": "concrete",
      "low": [
-      "meaning",
       "theory",
-      "truth",
-      "idea",
       "fact",
-      "freedom",
+      "reasoning",
       "time concept",
-      "justice"
+      "belief",
+      "cognition",
+      "effect",
+      "idea"
      ],
      "high": [
-      "physical object",
-      "wrench",
+      "wood",
+      "furniture",
+      "printer",
+      "sand",
       "screwdriver",
-      "table",
       "plastic",
-      "metal",
-      "steel",
-      "tree"
+      "grass",
+      "stone"
      ]
     },
     {
      "axis": "animate",
      "low": [
-      "gear",
       "hardness",
-      "steel",
       "aluminum",
-      "volume",
-      "machine part",
+      "gear",
       "copper",
-      "shaft"
+      "steel",
+      "volume",
+      "microscope",
+      "metal"
      ],
      "high": [
-      "person role",
       "human",
-      "bird",
-      "insect",
-      "lizard",
-      "dog",
+      "person role",
+      "leader",
       "animal",
-      "reptile"
+      "butterfly",
+      "teacher",
+      "sparrow",
+      "insect"
      ]
     },
     {
      "axis": "res1",
      "low": [
       "end",
-      "plan",
       "lie",
-      "running",
       "hope",
-      "rest",
-      "game",
-      "breaking"
+      "plan",
+      "truth",
+      "failure",
+      "story",
+      "running"
      ],
      "high": [
       "microscope",
       "institution",
-      "medicine science",
       "microorganism",
       "photosynthesis",
       "insect",
+      "bacterium",
       "abstract entity",
-      "fungus"
+      "medicine science"
      ]
     },
     {
      "axis": "res2",
      "low": [
       "building",
+      "buying",
       "below",
+      "selling",
       "place",
-      "state",
       "near",
-      "market",
-      "city",
-      "building construction"
+      "contract",
+      "state"
      ],
      "high": [
       "disgust",
       "loudness",
-      "disease",
       "fungus",
-      "digestion",
+      "disease",
       "fever",
       "poison",
+      "digestion",
       "substance"
      ]
     }
@@ -240,26 +240,26 @@
    "axis_correlation": [
     [
      1.0,
-     -0.197,
-     0.244,
-     0.037
+     -0.116,
+     0.213,
+     0.039
     ],
     [
-     -0.197,
+     -0.116,
      1.0,
-     0.039,
-     0.059
-    ],
-    [
-     0.244,
-     0.039,
-     1.0,
+     -0.011,
      0.064
     ],
     [
-     0.037,
-     0.059,
+     0.213,
+     -0.011,
+     1.0,
+     0.077
+    ],
+    [
+     0.039,
      0.064,
+     0.077,
      1.0
     ]
    ]
@@ -532,31 +532,31 @@
  "explicit_direction_cosines": [
   [
    1.0,
-   0.0689999982714653,
+   0.03200000151991844,
    -0.07599999755620956,
-   -0.05299999937415123
+   -0.0989999994635582
   ],
   [
-   0.0689999982714653,
+   0.03200000151991844,
    1.0,
-   0.028999999165534973,
-   -0.03799999877810478
+   0.03500000014901161,
+   -0.061000000685453415
   ],
   [
    -0.07599999755620956,
-   0.028999999165534973,
+   0.03500000014901161,
    1.0,
-   0.04699999839067459
+   -0.050999999046325684
   ],
   [
-   -0.05299999937415123,
-   -0.03799999877810478,
-   0.04699999839067459,
+   -0.0989999994635582,
+   -0.061000000685453415,
+   -0.050999999046325684,
    1.0
   ]
  ],
  "variance_explained": {
-  "explicit": 0.028541330248117447,
+  "explicit": 0.030630694702267647,
   "pca": 0.07613319158554077
  },
  "neural_seed_consistency_jaccard@10": 0.31783576606877156,
