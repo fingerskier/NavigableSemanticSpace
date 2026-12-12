@@ -543,7 +543,31 @@ NSS does not presently claim novelty for geometric semantics, compositional grap
 - Can humans acquire fluency in navigating and composing semantic structures?
 - Can AI models learn to communicate through NSS more efficiently than through natural language?
 
-18. 
+18. Initial milestone
+The first milestone is not a universal semantic language.
+It is a functioning experimental laboratory containing:
+- A controlled vocabulary of approximately 100–500 concepts.
+- A configurable four-dimensional semantic space.
+- Explicit semantic relationships.
+- An interactive landmark and structure editor.
+- Natural-language encoding and decoding through an NN.
+- Reproducible comparison against conventional embeddings.
+- Quantitative and qualitative evaluation tools.
 
+The laboratory should allow the central hypothesis to fail.
+If four-dimensional geometry proves insufficient, dimensionality should increase or the space should become hierarchical.  If topology contributes little beyond conventional knowledge graphs, that result should inform the project's direction.
 
+19. Vision
+Language ordinarily requires meaning to be serialized.
+NSS explores whether meaning can instead be inhabited, navigated, arranged and transformed.
+A sentence becomes a structure.
+A vocabulary becomes a space.
+An argument becomes a traversal.
+An analogy becomes a correspondence between shapes.
+Abstraction becomes a change in resolution.
+Communication becomes the reconstruction of a semantic structure within a shared or alignable space.
+
+The long-term ambition is not to replace natural language, but to establish a complementary medium in which meaning can be manipulated directly by both humans and artificial intelligence.
+
+Meaning as geometry. Expression as topology. Understanding as navigation.
 
