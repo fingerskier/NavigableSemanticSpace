@@ -7,16 +7,40 @@ App demonstrating a NSS
 > I kanot fathym a mor frynytic kakofony of grafymc tan tyz,
 > To a cyrtin potry yxysts yn yts complyxty- arysng and rysydyng yn ty mynd of bot atr an redr.
 
-## Treatise 
+## Status
+
+A first laboratory exists. **[Open the explorer](https://fingerskier.github.io/NavigableSemanticSpace/)** · [Documentation](docs/README.md) · [Experiments](experiments/README.md) · [Review of this whitepaper](docs/review.md)
+
+| Piece | Where | State |
+|---|---|---|
+| Controlled vocabulary: 487 concepts, 12 relation types, 284 relations | [`datasets/vocabulary/`](datasets/vocabulary) | First version |
+| Numerical lab: embeddings, four ways of building a 4-D space, metrics | [`python/nss/`](python/nss) | Working |
+| Experiments 001–004 | [`experiments/`](experiments/README.md) | First pass, with results |
+| Core library: data model, geometry, wire format, shape, controlled-English reader | [`packages/core/`](packages/core) | Working, tested |
+| Explorer: 3-D view with a fourth-axis slice, search, encode, structure editor | [`packages/explorer/`](packages/explorer) | Working |
+
+What the first experiments say, in brief:
+
+- **Structure works.** A proposition stored as two landmarks and a typed connection is read back exactly from 72 bits. A sentence embedding squeezed to 72 bits gives 2.5%, and at full size 54%; its nearest neighbour is its own reversal 86% of the time.
+- **Four dimensions give addresses, not geometry.** Every concept gets a distinct 32-bit address, but only about a quarter of its neighbours stay near.
+- **Coordinates have yet to beat plain identifiers**, except for words outside the dictionary. A knowledge-graph triple is smaller, and a tree-ordered id abstracts more gracefully.
+- **It saves bytes, not tokens.** NSS binary is 56% the size of English; written as text for a language model it costs seven times the tokens.
+
+```sh
+npm install && npm run dev                            # explorer at localhost:5173
+npm test                                              # core library tests
+uv sync && uv run python experiments/001-dimensionality/run.py
+```
+
+## Treatise
 
 A compositional, low-dimensional geometry of meaning
 
-Preliminary whitepaper
-
-Status: Exploratory research
+Preliminary whitepaper  
+Status: Exploratory research  
 Scope: Semantic representation, information geometry, graph theory, human–AI communication
 
-1. Abstract
+## 1. Abstract
 
 NavigableSemanticSpace (NSS) proposes a system for representing, navigating, composing and communicating meaning through low-dimensional geometric spaces and topological structures.
 
@@ -28,7 +52,7 @@ The initial research target is a four-dimensional semantic space, with provision
 
 The ultimate objective is a shared semantic substrate that humans can navigate, machines can manipulate and artificial intelligence can interpret.
 
-2. Motivation
+## 2. Motivation
 
 Human language is simultaneously expressive, redundant, ambiguous and computationally expensive.
 
@@ -46,7 +70,7 @@ Each representation transfers some responsibility from the encoder to the decode
 
 NSS investigates whether meaning can be encoded directly into a navigable structure, reducing dependence on conventional linguistic representations without sacrificing essential distinctions.
 
-3. Central hypothesis
+## 3. Central hypothesis
 
 Complex meaning may be represented more effectively through complex topology in a low-dimensional semantic space than through individual points in a high-dimensional space.
 
@@ -60,31 +84,34 @@ NSS distinguishes between:
 - Semantic trajectory: how meaning develops through an ordered traversal.
 - Semantic resolution: how precisely meaning is specified.
 
-4. Foundational primitives
+## 4. Foundational primitives
 
 NSS begins with a small collection of structural primitives.
 
-Primitive| Function
-Point| Addressable semantic landmark
-Connection| Relationship between landmarks
-Boundary| Delimitation of a semantic region
-Path| Ordered traversal of landmarks
-Structure| Composition of points and connections
-Space| Coordinate domain containing structures
-Projection| Mapping between semantic spaces
-Context| Information constraining interpretation
+| Primitive | Function |
+|---|---|
+| Point | Addressable semantic landmark |
+| Connection | Relationship between landmarks |
+| Boundary | Delimitation of a semantic region |
+| Path | Ordered traversal of landmarks |
+| Structure | Composition of points and connections |
+| Space | Coordinate domain containing structures |
+| Projection | Mapping between semantic spaces |
+| Context | Information constraining interpretation |
 
 Points, connections and boundaries are candidates for the fundamental atoms from which the remaining structures emerge.
 
 The minimality of this alphabet should be investigated experimentally rather than assumed.
 
-5. Four-dimensional semantic space
+## 5. Four-dimensional semantic space
 
 The initial implementation shall investigate a semantic space of the form:
 
+```
 S ⊆ R⁴
 
 p = (x, y, z, w)
+```
 
 A point represents a semantic landmark or a location within a semantic continuum.
 
@@ -97,7 +124,7 @@ Four dimensions are proposed as a practical experimental starting point because 
 
 Four dimensions are not presumed to be sufficient for universal semantic representation.
 
-5.1 Axis construction
+### 5.1 Axis construction
 
 Three approaches should be compared:
 
@@ -115,11 +142,13 @@ Some dimensions are explicitly constrained while others emerge through training.
 
 The project should avoid prematurely committing to a universal set of semantic axes.
 
-5.2 Quantization
+### 5.2 Quantization
 
 With eight bits per dimension, a four-dimensional space contains:
 
+```
 256⁴ = 4,294,967,296 addressable positions
+```
 
 A position can therefore be represented using 32 bits.
 
@@ -127,7 +156,7 @@ This establishes address capacity, not semantic capacity. The number of reliably
 
 Quantization should be configurable.
 
-6. Meaning as structure
+## 6. Meaning as structure
 
 A semantic point need not contain the entirety of a proposition.
 
@@ -135,6 +164,7 @@ Instead, propositions may emerge from arrangements of semantic landmarks.
 
 For example:
 
+```
 Motor ──has──────────► Temperature
                             │
                      exceeds threshold
@@ -146,23 +176,28 @@ Motor ──has──────────► Temperature
                        caused by
                             │
                          Friction
+```
 
 The coordinates of these landmarks express semantic location.  Their connections express the relationships necessary to construct the proposition.
 
 Two structures containing identical landmarks may have different meanings.
 
+```
 A causes B
 B causes A
+```
 
 Their vocabulary is identical. Their topology and directionality are not.
 
 Consequently, NSS must preserve relational structure rather than treating meaning exclusively as a collection of nearby points.
 
-6.1 Semantic trajectories
+### 6.1 Semantic trajectories
 
 An ordered sequence of points can represent the development of a concept, action, argument or process.
 
+```
 P = [p₀, p₁, p₂, ..., pₙ]
+```
 
 Potential applications include:
 - Narratives
@@ -174,7 +209,7 @@ Potential applications include:
 
 A trajectory is not necessarily equivalent to a proposition.  Branching, cycles, nested structures and higher-order relationships may be required.
 
-6.2 Semantic shape
+### 6.2 Semantic shape
 
 A collection of landmarks and connections possesses geometric and topological properties.
 
@@ -195,37 +230,43 @@ For example, two propositions concerning entirely different subjects might share
 
 This could permit comparison by conceptual form independently of vocabulary.
 
-7. Variable semantic resolution
+## 7. Variable semantic resolution
 
 Meaning need not always be represented at maximum precision.
 
 Consider:
 
+```
 Entity
   └── Artifact
        └── Machine
             └── Motor
                  └── Electric motor
                       └── Brushless DC motor
+```
 
 Each successive level increases specificity.
 
 NSS should investigate representing semantic regions as navigable subspaces, potentially with their own local coordinate systems.
 
+```
 Global semantic space
     └── Mechanical space
          └── Motor space
               └── BLDC space
+```
 
 A concept could therefore be represented by:
 
+```
 (space_id, coordinate, resolution)
+```
 
 A user or agent may navigate toward greater specificity when necessary and retreat toward abstraction when detail becomes irrelevant.
 
 This introduces a potential mechanism for semantic compression: transmit only the resolution required by the receiving context.
 
-8. Context as a compression dictionary
+## 8. Context as a compression dictionary
 
 Meaning is not always recoverable from an isolated representation.
 
@@ -249,31 +290,32 @@ The associated risk is semantic drift: the sender and receiver may operate with 
 
 Context identity and versioning are therefore essential.
 
-9. Semantic operators
+## 9. Semantic operators
 
 NSS should investigate a compositional algebra of meaning.
 
 Candidate operations include:
 
-Operator| Intended function
-Locate| Resolve a concept to a semantic position
-Navigate| Traverse a semantic space
-Relate| Connect concepts
-Compose| Combine semantic structures
-Abstract| Reduce semantic specificity
-Refine| Increase semantic specificity
-Project| Map between spaces
-Compare| Evaluate semantic or structural similarity
-Transform| Modify a semantic structure
-Resolve| Interpret an ambiguous representation
-Encode| Translate an external representation into NSS
-Decode| Translate NSS into an external representation
+| Operator | Intended function |
+|---|---|
+| Locate | Resolve a concept to a semantic position |
+| Navigate | Traverse a semantic space |
+| Relate | Connect concepts |
+| Compose | Combine semantic structures |
+| Abstract | Reduce semantic specificity |
+| Refine | Increase semantic specificity |
+| Project | Map between spaces |
+| Compare | Evaluate semantic or structural similarity |
+| Transform | Modify a semantic structure |
+| Resolve | Interpret an ambiguous representation |
+| Encode | Translate an external representation into NSS |
+| Decode | Translate NSS into an external representation |
 
 These operators are provisional. Their formal definitions should emerge from experiments.
 
 Particular attention should be given to closure, reversibility, composition, invariance and information loss.
 
-10. Human navigation
+## 10. Human navigation
 
 A principal distinction between NSS and conventional embedding systems is its emphasis on direct human interaction.
 
@@ -301,7 +343,7 @@ Potential visualization methods include:
 
 Visualization must distinguish actual geometric relationships from layout artifacts.
 
-11. Artificial intelligence integration
+## 11. Artificial intelligence integration
 
 NSS should initially operate independently of model architecture.
 
@@ -326,8 +368,9 @@ Later research may investigate:
 
 Raw numerical coordinates are not presumed to be inherently intelligible to existing language models. A shared mapping, schema or learned projection is required.
 
-13. Preliminary architecture
+## 13. Preliminary architecture
 
+```
 NavigableSemanticSpace/
 ├── README.md
 ├── docs/
@@ -354,6 +397,7 @@ NavigableSemanticSpace/
 │   ├── compression/
 │   └── structural-similarity/
 └── benchmarks/
+```
 
 The initial implementation should favor modularity, reproducibility and inspectability over production performance.
 
@@ -361,8 +405,9 @@ A TypeScript core, browser-based explorer and SQLite-compatible persistence laye
 
 Python may be used for numerical experiments, optimization and model training.
 
-13.1 Preliminary data model
+### 13.1 Preliminary data model
 
+```ts
 type Coordinate = [number, number, number, number];
 
 interface SemanticSpace {
@@ -397,14 +442,15 @@ interface SemanticStructure {
   connectionIds: string[];
   contextId?: string;
 }
+```
 
 This schema is illustrative, not normative.
 
 Landmark identity is deliberately separated from position so that coordinates can evolve without invalidating existing references.
 
-14. Research program
+## 14. Research program
 
-Experiment 001 — Dimensional sufficiency
+### Experiment 001 — Dimensional sufficiency
 
 Construct a controlled vocabulary and compare semantic representations in 2, 4, 8, 16 and higher-dimensional spaces.
 
@@ -417,13 +463,13 @@ Measure:
 
 Determine what is gained and lost through dimensional reduction.
 
-Experiment 002 — Explicit versus learned geometry
+### Experiment 002 — Explicit versus learned geometry
 
 Construct equivalent semantic spaces using manually defined, learned and hybrid coordinates.
 
 Evaluate interpretability, consistency and generalization to previously unseen concepts.
 
-Experiment 003 — Compositional meaning
+### Experiment 003 — Compositional meaning
 
 Encode a controlled corpus of propositions using both conventional sentence embeddings and NSS structures.
 
@@ -438,7 +484,7 @@ Evaluate preservation of:
 
 Determine whether explicit structure compensates for reduced dimensionality.
 
-Experiment 004 — Semantic compression
+### Experiment 004 — Semantic compression
 
 Compare four communication formats:
 1. Conventional natural language.
@@ -450,7 +496,7 @@ Measure serialized size, model token consumption, reconstruction accuracy, compu
 
 Include shared dictionary and context overhead when calculating compression efficiency.
 
-Experiment 005 — Human semantic navigation
+### Experiment 005 — Human semantic navigation
 
 Build an interactive semantic explorer.
 
@@ -458,30 +504,32 @@ Evaluate whether users can locate concepts, construct propositions and discover 
 
 Measure navigation time, error rates, learnability and subjective cognitive load.
 
-Experiment 006 — Structural analogy
+### Experiment 006 — Structural analogy
 
 Construct propositions with different vocabularies but equivalent relational structures.
 
 Investigate whether geometric and topological comparison can identify meaningful analogies.
 
-Experiment 007 — Nested semantic spaces
+### Experiment 007 — Nested semantic spaces
 
 Compare flat and hierarchical semantic representations.
 
 Evaluate whether nested spaces improve local semantic resolution without introducing excessive navigation, storage or contextual complexity.
 
-15. Evaluation criteria
+## 15. Evaluation criteria
 
 NSS should not be evaluated exclusively through embedding similarity.
 
 A useful semantic representation must balance multiple objectives.
 
+```
 Total cost =
     encoding cost
   + representation cost
   + decoding cost
   + interpretation error
   + navigation cost
+```
 
 The project should seek Pareto improvements rather than optimize a single metric prematurely.
 
@@ -495,24 +543,25 @@ A successful result might be:
 
 Negative results should be documented alongside successful experiments.
 
-16. Prior art and intellectual foundations
+## 16. Prior art and intellectual foundations
 
 NSS draws upon several established research traditions:
 
-Research area| Relevance
-Conceptual spaces| Geometric representation of concepts
-Distributional semantics| Meaning inferred from linguistic context
-Vector embeddings| Learned semantic geometry
-Knowledge graphs| Explicit relational representation
-Abstract Meaning Representation| Graph-based sentence semantics
-Formal concept analysis| Concept hierarchies and shared attributes
-Information theory| Compression and recoverability
-Vector symbolic architectures| Compositional distributed representations
-Manifold learning| Low-dimensional representations
-Hyperbolic embeddings| Geometric representation of hierarchies
-Topological data analysis| Structural properties of data
-Category theory| Composition and structural relationships
-Interlingua systems| Language-independent meaning representation
+| Research area | Relevance |
+|---|---|
+| Conceptual spaces | Geometric representation of concepts |
+| Distributional semantics | Meaning inferred from linguistic context |
+| Vector embeddings | Learned semantic geometry |
+| Knowledge graphs | Explicit relational representation |
+| Abstract Meaning Representation | Graph-based sentence semantics |
+| Formal concept analysis | Concept hierarchies and shared attributes |
+| Information theory | Compression and recoverability |
+| Vector symbolic architectures | Compositional distributed representations |
+| Manifold learning | Low-dimensional representations |
+| Hyperbolic embeddings | Geometric representation of hierarchies |
+| Topological data analysis | Structural properties of data |
+| Category theory | Composition and structural relationships |
+| Interlingua systems | Language-independent meaning representation |
 
 An especially relevant starting point is Peter Gärdenfors' Conceptual Spaces: The Geometry of Thought (2000).
 
@@ -527,7 +576,7 @@ A dedicated bibliography should track prior art, related implementations and dis
 
 NSS does not presently claim novelty for geometric semantics, compositional graphs or semantic compression individually.  Its potential contribution lies in their integration into a navigable, variable-resolution semantic system.
 
-17. Open questions
+## 17. Open questions
 
 - Can a small number of dimensions support useful global semantic geometry?
 - Are semantic axes universal, domain-specific or observer-dependent?
@@ -543,7 +592,7 @@ NSS does not presently claim novelty for geometric semantics, compositional grap
 - Can humans acquire fluency in navigating and composing semantic structures?
 - Can AI models learn to communicate through NSS more efficiently than through natural language?
 
-18. Initial milestone
+## 18. Initial milestone
 The first milestone is not a universal semantic language.
 It is a functioning experimental laboratory containing:
 - A controlled vocabulary of approximately 100–500 concepts.
@@ -557,7 +606,7 @@ It is a functioning experimental laboratory containing:
 The laboratory should allow the central hypothesis to fail.
 If four-dimensional geometry proves insufficient, dimensionality should increase or the space should become hierarchical.  If topology contributes little beyond conventional knowledge graphs, that result should inform the project's direction.
 
-19. Vision
+## 19. Vision
 Language ordinarily requires meaning to be serialized.
 NSS explores whether meaning can instead be inhabited, navigated, arranged and transformed.
 A sentence becomes a structure.
