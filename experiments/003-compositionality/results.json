@@ -1,0 +1,117 @@
+{
+ "A_cosine_to_original": {
+  "reversed": {
+   "mean": 0.9703124165534973,
+   "p05": 0.9322308897972107,
+   "p95": 0.9903910160064697
+  },
+  "negated": {
+   "mean": 0.8992648720741272,
+   "p05": 0.8252257704734802,
+   "p95": 0.9739113450050354
+  },
+  "negated_reversed": {
+   "mean": 0.8736806511878967,
+   "p05": 0.8047242164611816,
+   "p95": 0.9303556084632874
+  },
+  "unrelated": {
+   "mean": 0.09065228700637817,
+   "p05": -0.05188998579978943,
+   "p95": 0.35074564814567566
+  }
+ },
+ "A_nearest_neighbour_is": {
+  "reversed": 0.8626760563380281,
+  "negated": 0.13380281690140844,
+  "negated_reversed": 0.0,
+  "other_proposition": 0.0035211267605633804
+ },
+ "B_probe": {
+  "n_train": 60000,
+  "n_test": 1066,
+  "rows": [
+   {
+    "representation": "sentence vector, 384 x float32",
+    "bits": 12288,
+    "subject": 0.8339587450027466,
+    "relation": 1.0,
+    "object": 0.6013132929801941,
+    "polarity": 1.0,
+    "exact": 0.5365853905677795
+   },
+   {
+    "representation": "sentence vector, 4 PCs x 8 bit",
+    "bits": 32,
+    "subject": 0.054409004747867584,
+    "relation": 0.4333958625793457,
+    "object": 0.03658536449074745,
+    "polarity": 0.8508442640304565,
+    "exact": 0.0
+   },
+   {
+    "representation": "sentence vector, 9 PCs x 8 bit",
+    "bits": 72,
+    "subject": 0.27016884088516235,
+    "relation": 0.7204502820968628,
+    "object": 0.21013133227825165,
+    "polarity": 0.9427767395973206,
+    "exact": 0.02532833069562912
+   },
+   {
+    "representation": "sentence vector, 16 PCs x 8 bit",
+    "bits": 128,
+    "subject": 0.47748592495918274,
+    "relation": 0.8958724141120911,
+    "object": 0.3658536672592163,
+    "polarity": 0.9746716618537903,
+    "exact": 0.10131332278251648
+   },
+   {
+    "representation": "sentence vector, 32 PCs x 8 bit",
+    "bits": 256,
+    "subject": 0.6566604375839233,
+    "relation": 0.9831144213676453,
+    "object": 0.4343339502811432,
+    "polarity": 0.99343341588974,
+    "exact": 0.2476547807455063
+   },
+   {
+    "representation": "sentence vector, 64 PCs x 8 bit",
+    "bits": 512,
+    "subject": 0.7420262694358826,
+    "relation": 0.9962476491928101,
+    "object": 0.49155721068382263,
+    "polarity": 0.9990619421005249,
+    "exact": 0.36960601806640625
+   },
+   {
+    "representation": "sentence vector, 128 PCs x 8 bit",
+    "bits": 1024,
+    "subject": 0.8189493417739868,
+    "relation": 1.0,
+    "object": 0.5440900325775146,
+    "polarity": 1.0,
+    "exact": 0.4953095614910126
+   },
+   {
+    "representation": "NSS structure, 2 x 4-D 8-bit address + relation byte",
+    "bits": 72,
+    "subject": 1.0,
+    "relation": 1.0,
+    "object": 1.0,
+    "polarity": 1.0,
+    "exact": 1.0
+   },
+   {
+    "representation": "knowledge-graph triple, integer ids",
+    "bits": 23,
+    "subject": 1.0,
+    "relation": 1.0,
+    "object": 1.0,
+    "polarity": 1.0,
+    "exact": 1.0
+   }
+  ]
+ }
+}

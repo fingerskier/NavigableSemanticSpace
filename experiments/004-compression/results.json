@@ -1,0 +1,396 @@
+{
+ "A_size": {
+  "table": [
+   {
+    "format": "natural language",
+    "bytes": 23.306338028169016,
+    "tokens": 4.28169014084507
+   },
+   {
+    "format": "orthographic shorthand",
+    "bytes": 13.841549295774648,
+    "tokens": 6.102112676056338
+   },
+   {
+    "format": "semantic shorthand",
+    "bytes": 24.633802816901408,
+    "tokens": 6.545774647887324
+   },
+   {
+    "format": "NSS as JSON text",
+    "bytes": 53.92253521126761,
+    "tokens": 31.0
+   },
+   {
+    "format": "sentence embedding, 384 x float32",
+    "bytes": 1536.0,
+    "tokens": null
+   },
+   {
+    "format": "sentence embedding, 384 x int8",
+    "bytes": 384.0,
+    "tokens": null
+   },
+   {
+    "format": "NSS binary (2 counts + 2 x 4-byte address + 3-byte connection)",
+    "bytes": 13.0,
+    "tokens": null
+   },
+   {
+    "format": "knowledge-graph ids (bit-packed)",
+    "bytes": 2.875,
+    "tokens": null
+   }
+  ],
+  "dictionary_bytes": 5889,
+  "break_even_messages_vs_natural_language": 571.3959685685,
+  "example": {
+   "text": "friction causes heat",
+   "shorthand": "frctn css ht"
+  }
+ },
+ "B_resolution": [
+  {
+   "scheme": "4-D address",
+   "bits_per_concept": 32,
+   "exact": 1.0,
+   "mean_cosine": 1.0,
+   "same_family": 1.0,
+   "same_domain": 1.0
+  },
+  {
+   "scheme": "4-D address",
+   "bits_per_concept": 24,
+   "exact": 1.0,
+   "mean_cosine": 1.0,
+   "same_family": 1.0,
+   "same_domain": 1.0
+  },
+  {
+   "scheme": "4-D address",
+   "bits_per_concept": 20,
+   "exact": 0.9938398357289527,
+   "mean_cosine": 0.9955875277519226,
+   "same_family": 0.997946611909651,
+   "same_domain": 0.997946611909651
+  },
+  {
+   "scheme": "4-D address",
+   "bits_per_concept": 16,
+   "exact": 0.9815195071868583,
+   "mean_cosine": 0.9887427091598511,
+   "same_family": 0.9876796714579056,
+   "same_domain": 0.9917864476386037
+  },
+  {
+   "scheme": "4-D address",
+   "bits_per_concept": 12,
+   "exact": 0.8316221765913757,
+   "mean_cosine": 0.9050905108451843,
+   "same_family": 0.8809034907597536,
+   "same_domain": 0.9014373716632443
+  },
+  {
+   "scheme": "4-D address",
+   "bits_per_concept": 8,
+   "exact": 0.3347022587268994,
+   "mean_cosine": 0.5874183773994446,
+   "same_family": 0.44353182751540043,
+   "same_domain": 0.5852156057494866
+  },
+  {
+   "scheme": "4-D address",
+   "bits_per_concept": 4,
+   "exact": 0.03285420944558522,
+   "mean_cosine": 0.3610078990459442,
+   "same_family": 0.13141683778234087,
+   "same_domain": 0.2546201232032854
+  },
+  {
+   "scheme": "ids, random order",
+   "bits_per_concept": 9,
+   "exact": 1.0,
+   "mean_cosine": 1.0,
+   "same_family": 1.0,
+   "same_domain": 1.0
+  },
+  {
+   "scheme": "ids, random order",
+   "bits_per_concept": 8,
+   "exact": 0.5010266940451745,
+   "mean_cosine": 0.6341793537139893,
+   "same_family": 0.5133470225872689,
+   "same_domain": 0.5482546201232033
+  },
+  {
+   "scheme": "ids, random order",
+   "bits_per_concept": 7,
+   "exact": 0.25051334702258726,
+   "mean_cosine": 0.44875627756118774,
+   "same_family": 0.2731006160164271,
+   "same_domain": 0.33675564681724846
+  },
+  {
+   "scheme": "ids, random order",
+   "bits_per_concept": 6,
+   "exact": 0.12525667351129363,
+   "mean_cosine": 0.35334593057632446,
+   "same_family": 0.1457905544147844,
+   "same_domain": 0.19301848049281314
+  },
+  {
+   "scheme": "ids, random order",
+   "bits_per_concept": 5,
+   "exact": 0.06365503080082136,
+   "mean_cosine": 0.3068854510784149,
+   "same_family": 0.08008213552361396,
+   "same_domain": 0.1375770020533881
+  },
+  {
+   "scheme": "ids, random order",
+   "bits_per_concept": 4,
+   "exact": 0.03285420944558522,
+   "mean_cosine": 0.27843594551086426,
+   "same_family": 0.057494866529774126,
+   "same_domain": 0.10677618069815195
+  },
+  {
+   "scheme": "ids, random order",
+   "bits_per_concept": 3,
+   "exact": 0.01642710472279261,
+   "mean_cosine": 0.2701140344142914,
+   "same_family": 0.043121149897330596,
+   "same_domain": 0.14168377823408623
+  },
+  {
+   "scheme": "ids, hierarchy order",
+   "bits_per_concept": 9,
+   "exact": 1.0,
+   "mean_cosine": 1.0,
+   "same_family": 1.0,
+   "same_domain": 1.0
+  },
+  {
+   "scheme": "ids, hierarchy order",
+   "bits_per_concept": 8,
+   "exact": 0.5010266940451745,
+   "mean_cosine": 0.7084586024284363,
+   "same_family": 0.9322381930184805,
+   "same_domain": 0.9774127310061602
+  },
+  {
+   "scheme": "ids, hierarchy order",
+   "bits_per_concept": 7,
+   "exact": 0.25051334702258726,
+   "mean_cosine": 0.5504087805747986,
+   "same_family": 0.864476386036961,
+   "same_domain": 0.9568788501026694
+  },
+  {
+   "scheme": "ids, hierarchy order",
+   "bits_per_concept": 6,
+   "exact": 0.12525667351129363,
+   "mean_cosine": 0.44980236887931824,
+   "same_family": 0.731006160164271,
+   "same_domain": 0.917864476386037
+  },
+  {
+   "scheme": "ids, hierarchy order",
+   "bits_per_concept": 5,
+   "exact": 0.06365503080082136,
+   "mean_cosine": 0.38442471623420715,
+   "same_family": 0.5441478439425051,
+   "same_domain": 0.8829568788501027
+  },
+  {
+   "scheme": "ids, hierarchy order",
+   "bits_per_concept": 4,
+   "exact": 0.03285420944558522,
+   "mean_cosine": 0.3449814021587372,
+   "same_family": 0.30390143737166325,
+   "same_domain": 0.7946611909650924
+  },
+  {
+   "scheme": "ids, hierarchy order",
+   "bits_per_concept": 3,
+   "exact": 0.01642710472279261,
+   "mean_cosine": 0.2926798164844513,
+   "same_family": 0.24229979466119098,
+   "same_domain": 0.5010266940451745
+  }
+ ],
+ "C_noise": [
+  {
+   "scheme": "4-D address (32 bits)",
+   "bit_error_rate": 0.005,
+   "exact": 0.9502464065708419,
+   "mean_cosine": 0.9674921631813049,
+   "same_family": 0.9555441478439425,
+   "same_domain": 0.9643018480492813
+  },
+  {
+   "scheme": "ids, random order (9 bits)",
+   "bit_error_rate": 0.005,
+   "exact": 0.9552566735112936,
+   "mean_cosine": 0.9671326279640198,
+   "same_family": 0.9566221765913757,
+   "same_domain": 0.959917864476386
+  },
+  {
+   "scheme": "ids, hierarchy order (9 bits)",
+   "bit_error_rate": 0.005,
+   "exact": 0.9558418891170432,
+   "mean_cosine": 0.9694380164146423,
+   "same_family": 0.9679158110882957,
+   "same_domain": 0.9772484599589323
+  },
+  {
+   "scheme": "4-D address (32 bits)",
+   "bit_error_rate": 0.02,
+   "exact": 0.8155133470225873,
+   "mean_cosine": 0.8795464634895325,
+   "same_family": 0.8353490759753593,
+   "same_domain": 0.8671663244353183
+  },
+  {
+   "scheme": "ids, random order (9 bits)",
+   "bit_error_rate": 0.02,
+   "exact": 0.8332340862422998,
+   "mean_cosine": 0.8777599334716797,
+   "same_family": 0.8377104722792608,
+   "same_domain": 0.84935318275154
+  },
+  {
+   "scheme": "ids, hierarchy order (9 bits)",
+   "bit_error_rate": 0.02,
+   "exact": 0.8330390143737166,
+   "mean_cosine": 0.8840987682342529,
+   "same_family": 0.8751232032854209,
+   "same_domain": 0.9111909650924025
+  },
+  {
+   "scheme": "4-D address (32 bits)",
+   "bit_error_rate": 0.05,
+   "exact": 0.5921252566735113,
+   "mean_cosine": 0.7308439612388611,
+   "same_family": 0.6322895277207392,
+   "same_domain": 0.699876796714579
+  },
+  {
+   "scheme": "ids, random order (9 bits)",
+   "bit_error_rate": 0.05,
+   "exact": 0.6306262833675564,
+   "mean_cosine": 0.7288335561752319,
+   "same_family": 0.6401334702258726,
+   "same_domain": 0.667135523613963
+  },
+  {
+   "scheme": "ids, hierarchy order (9 bits)",
+   "bit_error_rate": 0.05,
+   "exact": 0.6311909650924025,
+   "mean_cosine": 0.7424600720405579,
+   "same_family": 0.7145379876796715,
+   "same_domain": 0.7931930184804928
+  },
+  {
+   "scheme": "4-D address (32 bits)",
+   "bit_error_rate": 0.1,
+   "exact": 0.34671457905544145,
+   "mean_cosine": 0.5617372989654541,
+   "same_family": 0.4028952772073922,
+   "same_domain": 0.5041478439425051
+  },
+  {
+   "scheme": "ids, random order (9 bits)",
+   "bit_error_rate": 0.1,
+   "exact": 0.3867453798767967,
+   "mean_cosine": 0.5494267344474792,
+   "same_family": 0.40263860369609855,
+   "same_domain": 0.44637577002053386
+  },
+  {
+   "scheme": "ids, hierarchy order (9 bits)",
+   "bit_error_rate": 0.1,
+   "exact": 0.39016427104722795,
+   "mean_cosine": 0.570201575756073,
+   "same_family": 0.5081519507186858,
+   "same_domain": 0.6291683778234086
+  }
+ ],
+ "chance": {
+  "exact": 0.0,
+  "mean_cosine": 0.26396793127059937,
+  "same_family": 0.01642710472279261,
+  "same_domain": 0.08213552361396304
+ },
+ "D_open_vocabulary": {
+  "n_unseen_words": 3000,
+  "cosine_to_decoded_landmark": 0.38355115056037903,
+  "cosine_to_best_possible_landmark": 0.5427381992340088,
+  "cosine_to_random_landmark": 0.23931558430194855,
+  "decoded_is_best_landmark": 0.137,
+  "decoded_in_top10_landmarks": 0.3913333333333333,
+  "examples": [
+   {
+    "word": "person",
+    "decoded": "enemy",
+    "best": "human"
+   },
+   {
+    "word": "history",
+    "decoded": "nation",
+    "best": "past"
+   },
+   {
+    "word": "means",
+    "decoded": "meaning",
+    "best": "meaning"
+   },
+   {
+    "word": "chapter",
+    "decoded": "group",
+    "best": "book"
+   },
+   {
+    "word": "species",
+    "decoded": "insect",
+    "best": "animal"
+   },
+   {
+    "word": "winter",
+    "decoded": "tree",
+    "best": "cold"
+   },
+   {
+    "word": "govern",
+    "decoded": "government",
+    "best": "government"
+   },
+   {
+    "word": "motive",
+    "decoded": "purpose",
+    "best": "purpose"
+   },
+   {
+    "word": "selection",
+    "decoded": "process",
+    "best": "decision"
+   },
+   {
+    "word": "mouse",
+    "decoded": "inside",
+    "best": "computer"
+   },
+   {
+    "word": "prisoner",
+    "decoded": "parent",
+    "best": "justice"
+   },
+   {
+    "word": "primitive",
+    "decoded": "sentence",
+    "best": "freedom"
+   }
+  ]
+ }
+}
