@@ -50,10 +50,18 @@ By kind of item, all writers pooled:
 - **Readers follow the text, not their priors.** Reversed and negated claims, most of them false, were recovered as written.
 - **The rule-based reader fails on ordinary wording.** It recovered 44% overall and returned nothing for 46 of every 100 propositions. It does best on Claude's sentences, which stay closest to the relation phrases it knows, and worst on Gemini's.
 
+## Follow-up: a rule for *causes* against *produces*
+
+The wording cannot separate the two relations, but the target can. The shared relation set now applies one rule (`normalize_relation` in `python/nss/data.py`): a physical thing that gets made is *produced*; an event, state, quantity or anything else abstract is *caused*. Fourteen asserted triples changed sides under it (*motor produces heat* became *motor causes heat*).
+
+Applying the rule to both the gold structures and the cached readings, with no new model calls, all three model readers recover **540 of 540** sentences exactly. The rule-based reader moves from 44.4% to 45.2%.
+
+This experiment's own inputs are frozen as they were when the models ran: `relations.snapshot.json` and `items.json`. The tables above are the original scores.
+
 ## What it means
 
 - For clear, short statements, the English ↔ structure step is not where meaning is lost. A large model can be the encoder, and three unrelated models converge on the same structure.
-- The relation inventory is now the measured weak point. *causes* and *produces* overlap, and no reader can fix that. Either merge them, or define each by the kind of thing on the target side (an event or state against a substance or artefact) and say so in the relation list.
+- The relation inventory was the measured weak point. *causes* and *produces* overlap in wording, and no reader can fix that from the sentence. Defining each by the kind of thing on the target side removes every error seen here.
 - The rule-based reader is adequate only for controlled English. The explorer should say that about its text box.
 
 ## Limits
@@ -66,6 +74,6 @@ By kind of item, all writers pooled:
 
 ## Next
 
-1. Fix or merge *causes* and *produces*, then rescore.
+1. ~~Fix or merge *causes* and *produces*, then rescore.~~ Done; see the follow-up above.
 2. A harder set: sentences taken from real text (manuals, encyclopaedia entries), hand-labelled, with concepts that must be mapped rather than copied.
 3. Reified structures, then phrases such as "the motor is overheating because of friction".

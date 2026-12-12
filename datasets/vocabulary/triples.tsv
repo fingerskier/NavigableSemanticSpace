@@ -13,8 +13,8 @@ vibration	causes	damage
 corrosion	causes	damage
 corrosion	causes	failure
 combustion	causes	heat
-combustion	causes	smoke
-fire	causes	smoke
+combustion	produces	smoke
+fire	produces	smoke
 fire	causes	damage
 fire	causes	heat
 explosion	causes	damage
@@ -167,24 +167,24 @@ swimming	requires	water
 manufacturing	requires	energy
 solution	requires	problem
 answer	requires	question
-generator	produces	electric current
-motor	produces	motion
-motor	produces	rotation
-motor	produces	heat
-turbine	produces	rotation
-battery	produces	voltage
-sun	produces	heat
-sun	produces	energy
+generator	causes	electric current
+motor	causes	motion
+motor	causes	rotation
+motor	causes	heat
+turbine	causes	rotation
+battery	causes	voltage
+sun	causes	heat
+sun	causes	energy
 plant	produces	oxygen
 photosynthesis	produces	sugar
 cow	produces	milk
 bee	produces	sugar
 factory	produces	artifact
 farmer	produces	food
-artist	produces	art
-scientist	produces	knowledge
-teacher	produces	knowledge
-combustion	produces	energy
+artist	causes	art
+scientist	causes	knowledge
+teacher	causes	knowledge
+combustion	causes	energy
 yeast	produces	bread
 cloud	produces	water
 evaporation	produces	steam
