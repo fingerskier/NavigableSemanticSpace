@@ -1,6 +1,10 @@
 {
  "agent": "codex",
  "model": "gpt-6-astra",
+ "settings": {
+  "model": "gpt-6-astra",
+  "effort": "high"
+ },
  "answer": {
   "items": [
    {

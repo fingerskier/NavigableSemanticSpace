@@ -14,6 +14,7 @@ their own logins; see python/nss/agents.py. Their answers are cached in ./cache,
 rescoring from the cache makes no model calls. Delete ./cache to run the models again.
 """
 import json
+import re
 import subprocess
 import sys
 import tempfile
@@ -179,7 +180,9 @@ def run_models(items: list[dict]):
                     jobs.append((reader, writer, pool.submit(ask, reader, read_prompt(b), READ_SCHEMA, CACHE / "read", ids_match([i for i, _ in b]))))
         readings: dict[str, dict[str, dict[str, list]]] = {r: {w: {} for w in AGENTS} for r in AGENTS}
         for n, (reader, writer, job) in enumerate(jobs):
-            for it in job.result()["answer"]["items"]:
+            out = job.result()
+            assert out["model"] == models[reader], f"{reader} read with {out['model']} but wrote with {models[reader]}"
+            for it in out["answer"]["items"]:
                 readings[reader][writer][it["id"]] = [[p["source"], p["relation"], p["target"], p["negated"]] for p in it["propositions"]]
             if n % 9 == 8:
                 print(f"read {n + 1}/{len(jobs)} batches", flush=True)
@@ -220,24 +223,37 @@ def canon(p) -> tuple:
     return (s, r, t, bool(neg))
 
 
-def classify(gold: tuple, preds: list[tuple]) -> list[str]:
-    """What went wrong for one gold proposition; [] when it was recovered exactly."""
-    if gold in preds:
-        return []
-    if not preds:
-        return ["missing"]
-    gs, gr, gt, gn = gold
-    best = max(preds, key=lambda p: ({p[0], p[2]} == {gs, gt}) * 4 + (p[0] == gs) + (p[2] == gt) + (p[1] == gr) + (p[3] == gn))
-    ps, pr, pt, pn = best
-    out = []
-    if {ps, pt} != {gs, gt}:
-        out.append("concept")
-    elif (ps, pt) != (gs, gt):
-        out.append("direction")
-    if pr != gr:
-        out.append("relation")
-    if pn != gn:
-        out.append("negation")
+def classify(gold: list[tuple], preds: list[tuple]) -> list[tuple[list[str], tuple | None]]:
+    """For each gold proposition: (what went wrong, the prediction it was compared with).
+
+    Gold and predictions are paired one to one: exact matches first, then each remaining gold
+    with the closest remaining prediction. A gold with no prediction left is "missing".
+    """
+    left = list(preds)
+    out: list = [None] * len(gold)
+    for k, g in enumerate(gold):
+        if g in left:
+            left.remove(g)
+            out[k] = ([], g)
+    for k, (gs, gr, gt, gn) in enumerate(gold):
+        if out[k] is not None:
+            continue
+        if not left:
+            out[k] = (["missing"], None)
+            continue
+        best = max(left, key=lambda p: ({p[0], p[2]} == {gs, gt}) * 4 + (p[0] == gs) + (p[2] == gt) + (p[1] == gr) + (p[3] == gn))
+        left.remove(best)
+        ps, pr, pt, pn = best
+        why = []
+        if {ps, pt} != {gs, gt}:
+            why.append("concept")
+        elif (ps, pt) != (gs, gt):
+            why.append("direction")
+        if pr != gr:
+            why.append("relation")
+        if pn != gn:
+            why.append("negation")
+        out[k] = (why, best)
     return out
 
 
@@ -259,15 +275,13 @@ def score(items: list[dict], reading: dict[str, list]) -> dict:
             total[g] += 1
             exact[g] += ok
         extra += len(preds) > len(gold)
-        for g in gold:
+        for g, (why, got) in zip(gold, classify(gold, preds)):
             n_props += 1
-            why = classify(g, preds)
             by_relation[g[1]][0] += not why
             by_relation[g[1]][1] += 1
             for w in why:
                 errors[w] += 1
             if "relation" in why and "concept" not in why:
-                got = next(p for p in preds if {p[0], p[2]} == {g[0], g[2]})
                 confusions[f"{g[1]} -> {got[1]}"] += 1
     return {
         "exact": {g: round(exact[g] / total[g], 4) for g in total},
@@ -307,8 +321,15 @@ def main():
 
     words = {w: round(float(np.mean([len(s.split()) for s in sentences[w].values()])), 2) for w in AGENTS}
     nbytes = {w: round(float(np.mean([len(s.encode()) for s in sentences[w].values()])), 2) for w in AGENTS}
+    def names_all(sentence: str, it: dict, whole: bool) -> bool:
+        text = sentence.lower()
+        return all(re.search(rf"\b{re.escape(c)}\b", text) if whole else c in text for p in it["props"] for c in (p[0], p[2]))
+
+    coverage = {w: {k: round(float(np.mean([names_all(sentences[w][it["id"]], it, whole) for it in items])), 4)
+                    for k, whole in (("whole_word", True), ("substring", False))} for w in AGENTS}
     out = {
         "models": models,
+        "sentences_naming_every_concept_label": coverage,
         "items": {"total": len(items), "by_kind": dict(Counter(it["kind"] for it in items)), "propositions": sum(len(it["props"]) for it in items)},
         "sentence_mean_words": words,
         "sentence_mean_bytes": nbytes,

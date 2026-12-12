@@ -18,6 +18,8 @@ from pathlib import Path
 AGENTS = ["claude", "codex", "agy"]
 # Codex runs without the user's config (its hooks can replace the final message), so the model is pinned here.
 CODEX_MODEL, CODEX_EFFORT = "gpt-6-astra", "high"
+# Settings this module pins, per agent. They are stored with each cached answer and checked on reuse.
+SETTINGS = {"codex": {"model": CODEX_MODEL, "effort": CODEX_EFFORT}}
 _KEY_VARS = ("ANTHROPIC_API_KEY", "OPENAI_API_KEY", "GEMINI_API_KEY", "GOOGLE_API_KEY")
 
 
@@ -79,8 +81,11 @@ def ask(agent: str, prompt: str, schema: dict, cache: Path, check=None, timeout:
     """
     key = hashlib.sha1(json.dumps([agent, prompt, schema], sort_keys=True).encode()).hexdigest()[:16]
     path = cache / f"{agent}-{key}.json"
+    settings = SETTINGS.get(agent, {})
     if path.exists():
-        return json.loads(path.read_text())
+        hit = json.loads(path.read_text())
+        if hit.get("settings", {}) == settings:  # an answer made under other settings is not reused
+            return hit
     last: Exception | None = None
     for _ in range(tries):
         try:
@@ -88,7 +93,7 @@ def ask(agent: str, prompt: str, schema: dict, cache: Path, check=None, timeout:
             complaint = check(answer) if check else None
             if complaint:
                 raise RuntimeError(complaint)
-            out = {"agent": agent, "model": model, "answer": answer}
+            out = {"agent": agent, "model": model, "settings": settings, "answer": answer}
             cache.mkdir(parents=True, exist_ok=True)
             path.write_text(json.dumps(out, indent=1))
             return out

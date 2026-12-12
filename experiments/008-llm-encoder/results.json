@@ -4,6 +4,20 @@
   "codex": "gpt-6-astra",
   "agy": "agy default"
  },
+ "sentences_naming_every_concept_label": {
+  "claude": {
+   "whole_word": 0.8444,
+   "substring": 0.9944
+  },
+  "codex": {
+   "whole_word": 0.9111,
+   "substring": 0.9667
+  },
+  "agy": {
+   "whole_word": 0.7278,
+   "substring": 0.9889
+  }
+ },
  "items": {
   "total": 180,
   "by_kind": {
@@ -184,10 +198,10 @@
    },
    "proposition_exact": 0.4864,
    "errors_per_100_propositions": {
-    "concept": 11.06,
-    "missing": 38.03,
-    "negation": 2.58,
-    "relation": 8.48
+    "concept": 3.64,
+    "missing": 45.61,
+    "negation": 0.76,
+    "relation": 3.64
    },
    "by_relation": {
     "acts_on": 0.5556,
@@ -631,10 +645,9 @@
     },
     "proposition_exact": 0.7,
     "errors_per_100_propositions": {
-     "concept": 10.45,
-     "missing": 18.64,
-     "negation": 1.82,
-     "relation": 7.73
+     "concept": 3.64,
+     "missing": 25.45,
+     "relation": 2.27
     },
     "by_relation": {
      "acts_on": 0.8667,
@@ -674,10 +687,10 @@
     },
     "proposition_exact": 0.5136,
     "errors_per_100_propositions": {
-     "concept": 11.36,
-     "missing": 32.73,
-     "negation": 3.64,
-     "relation": 10.91
+     "concept": 3.64,
+     "missing": 40.91,
+     "negation": 1.82,
+     "relation": 5.0
     },
     "by_relation": {
      "acts_on": 0.4,
@@ -716,10 +729,10 @@
     },
     "proposition_exact": 0.2455,
     "errors_per_100_propositions": {
-     "concept": 11.36,
-     "missing": 62.73,
-     "negation": 2.27,
-     "relation": 6.82
+     "concept": 3.64,
+     "missing": 70.45,
+     "negation": 0.45,
+     "relation": 3.64
     },
     "by_relation": {
      "acts_on": 0.4,

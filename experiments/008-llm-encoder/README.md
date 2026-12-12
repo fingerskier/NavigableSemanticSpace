@@ -48,7 +48,7 @@ By kind of item, all writers pooled:
 - **The error starts with the writer.** Given *electric current causes heat*, the writers wrote "generates heat", "gives off heat", "creates heat". All three readers then returned *produces*. The sentence fits both relations; the relation set does not separate them. Thirteen of the fifteen sentences are in two-proposition items, which is the whole of that column's shortfall: the chains were drawn from asserted triples and *causes heat* is common among them.
 - **The readers agree with each other.** All three returned the same structure for 99.6% of sentences, so a majority vote of readers changes nothing (97.4%).
 - **Readers follow the text, not their priors.** Reversed and negated claims, most of them false, were recovered as written.
-- **The rule-based reader fails on ordinary wording.** It recovered 44% overall and found no relation at all for 38 of every 100 propositions. It does best on Claude's sentences, which stay closest to the relation phrases it knows, and worst on Gemini's.
+- **The rule-based reader fails on ordinary wording.** It recovered 44% overall and returned nothing for 46 of every 100 propositions. It does best on Claude's sentences, which stay closest to the relation phrases it knows, and worst on Gemini's.
 
 ## What it means
 
@@ -58,9 +58,10 @@ By kind of item, all writers pooled:
 
 ## Limits
 
-- **This is close to a best case.** Sentences average 6.4 words, and 97–99% of them contain both concept labels word for word. Mapping a paraphrased concept onto the vocabulary, long sentences, hedging, quantity and modality are barely tested.
+- **This is close to a best case.** Sentences average 6.4 words. Every concept label appears as a whole word in 84% of Claude's sentences, 91% of Codex's and 73% of Gemini's, and in 97–99% once plurals and other inflections are counted. Mapping a paraphrased concept onto the vocabulary, long sentences, hedging, quantity and modality are barely tested.
 - **Writers and readers are the same three models**, given the same relation list. A sentence one model finds natural is likely to be one the others parse well. Human-written sentences are the real test.
 - **No nested phrases.** "The motor is overheating" still has no representation; that needs reified structures first.
+- **The readers were told not to read files, not prevented.** Claude ran with its tools off. Codex and Gemini ran sandboxed in an empty directory but could still have read `items.json` elsewhere on disk, and their tool traces were not kept. The errors argue against a leak: where a writer drifted from *causes* to "generates", all three readers followed the sentence and returned *produces*, against the gold answer. A rerun should isolate the files or keep the traces.
 - **One run, one sample of 180 items.** Model output is not reproducible; the cache is the record. Codex ran without the user's configuration because one of its hooks was replacing answers, so its model is pinned in `agents.py`.
 
 ## Next
