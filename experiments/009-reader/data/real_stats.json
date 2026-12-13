@@ -1,0 +1,16 @@
+{
+ "books": {
+  "28553": "How it Works (Williams)",
+  "16593": "General Science (Clark)",
+  "14474": "The Chemical History of a Candle (Faraday)",
+  "1228": "On the Origin of Species (Darwin)",
+  "30155": "Relativity (Einstein)"
+ },
+ "candidates": 2045,
+ "labelled": 2045,
+ "unanimous": 1623,
+ "unanimous and empty": 1451,
+ "unanimous with propositions": 172,
+ "two of three agree": 375,
+ "a reader used a label outside the vocabulary": 8
+}

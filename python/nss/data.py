@@ -65,6 +65,23 @@ def load_vocabulary() -> Vocabulary:
     return Vocabulary(labels, parent, depth)
 
 
+MAKES = {"causes", "produces"}
+
+
+def normalize_relation(vocab: Vocabulary, s: str, r: str, t: str) -> str:
+    """Settle causes against produces by what the target is (Experiment 008).
+
+    English uses "generates", "creates", "gives off" for both, so the wording cannot separate
+    them. The target can: a physical thing that gets made is *produced*; an event, state,
+    quantity or anything else abstract is *caused*. Labels outside the vocabulary are left alone.
+    """
+    if r not in MAKES or t not in vocab.index:
+        return r
+    i = vocab.index[t]
+    chain = {vocab.labels[j] for j in [i, *vocab.ancestors(i)]}
+    return "produces" if "physical object" in chain else "causes"
+
+
 def load_relations() -> list[dict]:
     return json.loads((DATA / "vocabulary" / "relations.json").read_text())["relations"]
 
@@ -75,6 +92,10 @@ def load_triples() -> list[tuple[str, str, str]]:
         if line and not line.startswith("#"):
             s, r, t = line.split("\t")
             out.append((s, r, t))
+    vocab = load_vocabulary()
+    bad = [x for x in out if normalize_relation(vocab, *x) != x[1]]
+    assert not bad, f"causes/produces must follow the target-type rule: {bad}"
+    assert len(set(out)) == len(out), "duplicate triples"
     return out
 
 

@@ -3,11 +3,11 @@
   "relations": [
     {"id": "is_a",        "code": 0,  "directed": true,  "template": "{s} is a kind of {t}",   "negated": "{s} is not a kind of {t}", "phrases": ["is a", "is a kind of", "is a type of"]},
     {"id": "has_part",    "code": 1,  "directed": true,  "template": "{s} has {t}",            "negated": "{s} does not have {t}",    "phrases": ["has", "has a", "contains", "includes"]},
-    {"id": "causes",      "code": 2,  "directed": true,  "template": "{s} causes {t}",         "negated": "{s} does not cause {t}",   "phrases": ["causes", "leads to", "results in", "produces the effect"]},
+    {"id": "causes",      "code": 2,  "directed": true,  "template": "{s} causes {t}",         "negated": "{s} does not cause {t}",   "phrases": ["causes", "leads to", "results in", "produces the effect"], "note": "the target is an event, state, quantity or other abstract thing; use this even when the wording is generates or creates"},
     {"id": "prevents",    "code": 3,  "directed": true,  "template": "{s} prevents {t}",       "negated": "{s} does not prevent {t}", "phrases": ["prevents", "stops", "reduces", "protects against"]},
     {"id": "used_for",    "code": 4,  "directed": true,  "template": "{s} is used for {t}",    "negated": "{s} is not used for {t}",  "phrases": ["is used for", "is used to", "is for"]},
     {"id": "requires",    "code": 5,  "directed": true,  "template": "{s} requires {t}",       "negated": "{s} does not require {t}", "phrases": ["requires", "needs", "depends on"]},
-    {"id": "produces",    "code": 6,  "directed": true,  "template": "{s} produces {t}",       "negated": "{s} does not produce {t}", "phrases": ["produces", "makes", "generates", "creates"]},
+    {"id": "produces",    "code": 6,  "directed": true,  "template": "{s} produces {t}",       "negated": "{s} does not produce {t}", "phrases": ["produces", "makes", "generates", "creates"], "note": "the target is a physical thing or substance that gets made"},
     {"id": "located_in",  "code": 7,  "directed": true,  "template": "{s} is located in {t}",  "negated": "{s} is not located in {t}", "phrases": ["is located in", "is in", "lives in", "is found in"]},
     {"id": "measures",    "code": 8,  "directed": true,  "template": "{s} measures {t}",       "negated": "{s} does not measure {t}", "phrases": ["measures", "detects", "senses"]},
     {"id": "opposite_of", "code": 9,  "directed": false, "template": "{s} is the opposite of {t}", "negated": "{s} is not the opposite of {t}", "phrases": ["is the opposite of", "opposes", "is contrary to"]},

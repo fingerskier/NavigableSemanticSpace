@@ -1,0 +1,17 @@
+{
+  "version": "0.1",
+  "relations": [
+    {"id": "is_a",        "code": 0,  "directed": true,  "template": "{s} is a kind of {t}",   "negated": "{s} is not a kind of {t}", "phrases": ["is a", "is a kind of", "is a type of"]},
+    {"id": "has_part",    "code": 1,  "directed": true,  "template": "{s} has {t}",            "negated": "{s} does not have {t}",    "phrases": ["has", "has a", "contains", "includes"]},
+    {"id": "causes",      "code": 2,  "directed": true,  "template": "{s} causes {t}",         "negated": "{s} does not cause {t}",   "phrases": ["causes", "leads to", "results in", "produces the effect"]},
+    {"id": "prevents",    "code": 3,  "directed": true,  "template": "{s} prevents {t}",       "negated": "{s} does not prevent {t}", "phrases": ["prevents", "stops", "reduces", "protects against"]},
+    {"id": "used_for",    "code": 4,  "directed": true,  "template": "{s} is used for {t}",    "negated": "{s} is not used for {t}",  "phrases": ["is used for", "is used to", "is for"]},
+    {"id": "requires",    "code": 5,  "directed": true,  "template": "{s} requires {t}",       "negated": "{s} does not require {t}", "phrases": ["requires", "needs", "depends on"]},
+    {"id": "produces",    "code": 6,  "directed": true,  "template": "{s} produces {t}",       "negated": "{s} does not produce {t}", "phrases": ["produces", "makes", "generates", "creates"]},
+    {"id": "located_in",  "code": 7,  "directed": true,  "template": "{s} is located in {t}",  "negated": "{s} is not located in {t}", "phrases": ["is located in", "is in", "lives in", "is found in"]},
+    {"id": "measures",    "code": 8,  "directed": true,  "template": "{s} measures {t}",       "negated": "{s} does not measure {t}", "phrases": ["measures", "detects", "senses"]},
+    {"id": "opposite_of", "code": 9,  "directed": false, "template": "{s} is the opposite of {t}", "negated": "{s} is not the opposite of {t}", "phrases": ["is the opposite of", "opposes", "is contrary to"]},
+    {"id": "exceeds",     "code": 10, "directed": true,  "template": "{s} exceeds {t}",        "negated": "{s} does not exceed {t}",  "phrases": ["exceeds", "is greater than", "is more than"]},
+    {"id": "acts_on",     "code": 11, "directed": true,  "template": "{s} acts on {t}",        "negated": "{s} does not act on {t}",  "phrases": ["acts on", "affects", "changes"]}
+  ]
+}

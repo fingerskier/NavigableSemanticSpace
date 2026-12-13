@@ -24,11 +24,11 @@ A point is anywhere. A landmark is a point someone has named and both parties kn
 |---|---|---|
 | is a | yes | *motor* is a kind of *machine* (from the vocabulary tree) |
 | has part | yes | *motor* has *rotor* |
-| causes | yes | *friction* causes *heat* |
+| causes | yes | *friction* causes *heat*. The target is an event, state, quantity or other abstract thing |
 | prevents | yes | *lubrication* prevents *friction* |
 | used for | yes | *thermometer* is used for *measurement* |
 | requires | yes | *combustion* requires *oxygen* |
-| produces | yes | *generator* produces *electric current* |
+| produces | yes | *cow* produces *milk*. The target is a physical thing or substance that gets made |
 | located in | yes | *rotor* is located in *motor* |
 | measures | yes | *thermometer* measures *temperature* |
 | opposite of | no | *heat* is the opposite of *cold* |

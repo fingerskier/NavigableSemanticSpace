@@ -1,0 +1,20 @@
+{
+ "training_rows": 13368,
+ "seed": 7,
+ "synthetic": {
+  "exact": 0.955,
+  "returned nothing": 0.002
+ },
+ "real_stated": {
+  "exact": 0.1453,
+  "returned nothing": 0.093
+ },
+ "real_nothing": {
+  "exact": 0.1212,
+  "returned nothing": 0.1212
+ },
+ "exp008": {
+  "exact": 0.9389,
+  "returned nothing": 0.0074
+ }
+}

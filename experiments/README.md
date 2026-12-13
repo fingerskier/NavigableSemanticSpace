@@ -9,6 +9,7 @@ uv run python experiments/002-axes/run.py
 uv run python experiments/003-compositionality/run.py
 uv run python experiments/004-compression/run.py
 uv run python experiments/008-llm-encoder/run.py     # rescored from cached model answers; no model calls
+uv run python experiments/009-reader/train.py        # trains on the corpus in data/; no model calls
 uv run python -m nss.export                          # refresh the explorer's data
 ```
 
@@ -36,3 +37,4 @@ Embeddings, the WordNet lexicon and the trained 4-D model are cached in `.cache/
 | 006 | Does shape find analogies? | Not started | `shapeSignature` in `@nss/core` is the first tool for it. |
 | 007 | Do nested spaces help? | Not started | 001 and 004 are the motivation. |
 | [008](008-llm-encoder/README.md) | Can a large model be the text ↔ structure encoder? | First pass done | Claude, Codex and Gemini each recover 97% of structures from each other's sentences; the rule-based reader recovers 44%. Every model error is *causes* against *produces*. |
+| [009](009-reader/README.md) | Can a small model be trained as the reader, and output 4-D addresses? | First pass done | A 27.5M-parameter reader recovers 92% of structures from model-written sentences, 90% when it outputs the 4-D address, and 12% from real book sentences. |

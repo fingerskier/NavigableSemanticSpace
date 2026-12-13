@@ -26,7 +26,7 @@ import numpy as np
 
 from nss import ROOT, SEED
 from nss.agents import AGENTS, ask
-from nss.data import load_relations, load_triples, load_vocabulary
+from nss.data import load_triples, load_vocabulary, normalize_relation
 from nss.embed import embed
 
 HERE = Path(__file__).parent
@@ -36,7 +36,8 @@ PER_RELATION = 12
 N_DOUBLE = 40
 
 vocab = load_vocabulary()
-relations = load_relations()
+# The relation set as it was when the models ran. The shared set has since changed (see README).
+relations = json.loads((HERE / "relations.snapshot.json").read_text())["relations"]
 rel = {r["id"]: r for r in relations}
 labels = set(vocab.labels)
 
@@ -296,8 +297,12 @@ def score(items: list[dict], reading: dict[str, list]) -> dict:
 
 
 def main():
-    items = build_items()
-    (HERE / "items.json").write_text(json.dumps(items, indent=1))
+    # The gold items are frozen with the cached answers; they are rebuilt only for a fresh run.
+    if (HERE / "items.json").exists():
+        items = json.loads((HERE / "items.json").read_text())
+    else:
+        items = build_items()
+        (HERE / "items.json").write_text(json.dumps(items, indent=1))
     models, sentences, readings = run_models(items)
     readings["rules"] = rule_reader(sentences)
     (HERE / "sentences.json").write_text(json.dumps(sentences, indent=1))
@@ -319,6 +324,13 @@ def main():
                            {f"{w}/{i}": v for w in AGENTS for i, v in vote[w].items()})
     agree = np.mean([len({frozenset(canon(p) for p in readings[r][w].get(it["id"], [])) for r in AGENTS}) == 1 for w in AGENTS for it in items])
 
+    # The same readings, with causes/produces settled by the target-type rule on both sides.
+    def ruled(props):
+        return [[p[0], normalize_relation(vocab, p[0].strip().lower(), p[1], p[2].strip().lower()), p[2], p[3]] for p in props]
+
+    with_rule = {r: score([{**it, "id": f"{w}/{it['id']}", "props": ruled(it["props"])} for w in AGENTS for it in items],
+                          {f"{w}/{i}": ruled(v) for w in AGENTS for i, v in readings[r][w].items()})["exact"] for r in readers}
+
     words = {w: round(float(np.mean([len(s.split()) for s in sentences[w].values()])), 2) for w in AGENTS}
     nbytes = {w: round(float(np.mean([len(s.encode()) for s in sentences[w].values()])), 2) for w in AGENTS}
     def names_all(sentence: str, it: dict, whole: bool) -> bool:
@@ -335,6 +347,7 @@ def main():
         "sentence_mean_bytes": nbytes,
         "exact_by_reader_then_writer": {r: {w: pair[r][w]["exact"]["all"] for w in AGENTS} for r in readers},
         "pooled_by_reader": pooled,
+        "exact_with_target_type_rule": with_rule,
         "all_three_readers_agree": round(float(agree), 4),
         "pairs": pair,
     }
