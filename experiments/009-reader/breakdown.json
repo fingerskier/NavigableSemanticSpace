@@ -1,26 +1,26 @@
 {
  "synthetic": {
-  "exact": 0.953,
+  "exact": 0.893,
   "returned nothing": 0.001,
-  "returned something, at least one proposition right": 0.968,
-  "returned something, none right": 0.031
+  "returned something, at least one proposition right": 0.934,
+  "returned something, none right": 0.065
  },
  "real_stated": {
-  "exact": 0.1337,
-  "returned nothing": 0.7151,
-  "returned something, at least one proposition right": 0.1628,
-  "returned something, none right": 0.1221
+  "exact": 0.093,
+  "returned nothing": 0.6802,
+  "returned something, at least one proposition right": 0.1279,
+  "returned something, none right": 0.1919
  },
  "real_nothing": {
-  "exact": 0.9063,
-  "returned nothing": 0.9063,
+  "exact": 0.8884,
+  "returned nothing": 0.8884,
   "returned something, at least one proposition right": 0.0,
-  "returned something, none right": 0.0937
+  "returned something, none right": 0.1116
  },
  "exp008": {
-  "exact": 0.9185,
-  "returned nothing": 0.0111,
-  "returned something, at least one proposition right": 0.9741,
-  "returned something, none right": 0.0148
+  "exact": 0.8704,
+  "returned nothing": 0.0037,
+  "returned something, at least one proposition right": 0.9444,
+  "returned something, none right": 0.0519
  }
 }

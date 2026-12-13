@@ -15,6 +15,7 @@ four ways from the same slot vector, so they can be compared on equal terms:
 """
 import importlib.util
 import json
+import re
 import sys
 from collections import defaultdict
 from pathlib import Path
@@ -69,7 +70,6 @@ def load_sets():
     test = [rows[k] for k in order[:1000]]
     dev = [rows[k] for k in order[1000:1500]]
     train = [rows[k] for k in order[1500:]]
-    seen = {canon(p)[:3] for r in train for p in r["props"]}
 
     real = [json.loads(l) for l in (DATA / "real.jsonl").read_text().splitlines()]
     real_pos = [r for r in real if r["props"]]
@@ -88,11 +88,22 @@ def load_sets():
     sents = json.loads((E8 / "sentences.json").read_text())
     e8 = [{"id": f"{w}/{i}", "text": s, "props": items[i]["props"]} for w, m in sents.items() for i, s in m.items()]
     tests = {"synthetic": test, "real_stated": real_pos, "real_nothing": empties[half:], "exp008": e8}
-    seen |= {canon(p)[:3] for r in silver for p in r["props"]}
+    # No test sentence may be trained on: the same short sentence is sometimes written for two items.
+    key = lambda r: re.sub(r"\W+", " ", r["text"].lower()).strip()
+    held = {key(r) for rows_ in tests.values() for r in rows_}
+    n_train, n_dev = len(train), len(dev)
+    train = [r for r in train if key(r) not in held]
+    dev = [r for r in dev if key(r) not in held]
+    dropped = {"training rows dropped as copies of a test sentence": n_train - len(train), "development rows dropped likewise": n_dev - len(dev)}
+    seen = {canon(p)[:3] for r in train for p in r["props"][:K]}  # only what the loss is given
     for rows_ in tests.values():  # novel: none of the sentence's (source, relation, target) triples occurs in training
         for r in rows_:
             r["novel"] = not any(canon(p)[:3] in seen for p in r["props"])
-    return train, dev, tests, {"synthetic_train": len(rows) - 1500, "real_nothing_train": half, "real_two_of_three_train": len(silver)}
+    count = lambda f: sum(1 for r in train if f(r))
+    return train, dev, tests, {"synthetic_train": count(lambda r: r["id"].startswith("y")),
+                               "real_train_stating_nothing": count(lambda r: r["id"].startswith("r") and not r["props"]),
+                               "real_train_with_propositions": count(lambda r: r["id"].startswith("r") and bool(r["props"])),
+                               "development": len(dev), **dropped}
 
 
 tok = AutoTokenizer.from_pretrained(MODEL)
